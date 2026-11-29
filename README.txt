@@ -1,0 +1,6 @@
+NATALIA & MARTIN — WEBSITE STARTER
+Open index.html in a browser to preview. Keep all files together.
+To connect RSVPs: create a Google Form with guest name, attendance, guest names (if invited), dietary needs, optional Thanksgiving attendance and any other questions. In Responses choose Link to Sheets. Publish the form and copy its responder link (not edit link). Paste it into config.js as rsvpUrl. Test in a private browser window. Avoid collecting unnecessary personal data; restrict access to the response sheet.
+Edit index.html for text, photos, and colors (CSS variables at top). Replace photo placeholder divs with img tags pointing to your own photos. The botanical SVG is original simple vector artwork, not a detailed vintage engraving.
+Hosting: upload all files to a static hosting provider, e.g. GitHub Pages or Netlify. For GitHub Pages, create a repository, upload the files at its root, then enable Pages from Settings using the main branch/root. A public repository and website expose their contents, so avoid private guest information. Custom domain optional. No hosting or Google Form has been created yet.
+Countdown is to midnight Miami time on the wedding date; calendar is all-day until ceremony time is confirmed. All unknown logistics are placeholders.
