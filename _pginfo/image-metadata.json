@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "assets": {
+    "image-mx2sggkb-09s5mg5fy7ao": {
+      "id": "image-mx2sggkb-09s5mg5fy7ao",
+      "source": "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20%20Loose%20Botanical%20Cluster%20%E2%80%94%20Small%20Bouquet.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mx2sq7cf-sk2o9a48ghj": {
+      "id": "image-mx2sq7cf-sk2o9a48ghj",
+      "source": "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Dark%20Anthurium%20With%20Leaf.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mx2svl4p-vxq6xxx3o6f": {
+      "id": "image-mx2svl4p-vxq6xxx3o6f",
+      "source": "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Deep%20Burgundy%20Velvet%20Ribbon%20Bow.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mx2t1if3-v5qjc7lny7": {
+      "id": "image-mx2t1if3-v5qjc7lny7",
+      "source": "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Trailing%20Amaranthus%20Strand%20%E2%80%94%20Short%20Curl.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mx2t48qw-my6whpqg7mr": {
+      "id": "image-mx2t48qw-my6whpqg7mr",
+      "source": "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Fig%20%E2%80%94%20Cut%20Open%20Showing%20Ruby%20Interior.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    },
+    "image-mx2uctwx-6vcuuj8zn0w": {
+      "id": "image-mx2uctwx-6vcuuj8zn0w",
+      "source": "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20%20White%20Phalaenopsis%20Orchid%20%E2%80%94%20Full%20Stem.png",
+      "remembered": {},
+      "suggestions": {},
+      "revision": null,
+      "available": false
+    }
+  },
+  "sources": {
+    "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20%20Loose%20Botanical%20Cluster%20%E2%80%94%20Small%20Bouquet.png": {
+      "asset": "image-mx2sggkb-09s5mg5fy7ao",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Dark%20Anthurium%20With%20Leaf.png": {
+      "asset": "image-mx2sq7cf-sk2o9a48ghj",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Deep%20Burgundy%20Velvet%20Ribbon%20Bow.png": {
+      "asset": "image-mx2svl4p-vxq6xxx3o6f",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Trailing%20Amaranthus%20Strand%20%E2%80%94%20Short%20Curl.png": {
+      "asset": "image-mx2t1if3-v5qjc7lny7",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20Fig%20%E2%80%94%20Cut%20Open%20Showing%20Ruby%20Interior.png": {
+      "asset": "image-mx2t48qw-my6whpqg7mr",
+      "kind": "original",
+      "cropToken": null
+    },
+    "project:etsy_floral_art/Fig%20%26%20Olive%20Botanical%20Collection%20-%20%20White%20Phalaenopsis%20Orchid%20%E2%80%94%20Full%20Stem.png": {
+      "asset": "image-mx2uctwx-6vcuuj8zn0w",
+      "kind": "original",
+      "cropToken": null
+    }
+  }
+}
