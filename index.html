@@ -170,5 +170,16 @@
         <script>
         const intro = document.querySelector('#intro'), site = document.querySelector('#site'), env = document.querySelector('#envelope'); let busy = false, revealTimer, fadeTimer; function reveal() { clearTimeout(revealTimer); clearTimeout(fadeTimer); intro.hidden = true; site.hidden = false; window.scrollTo(0, 0); document.querySelector('#home').setAttribute('tabindex', '-1'); document.querySelector('#home').focus({ preventScroll: true }) } env.onclick = () => { if (busy) return; busy = true; env.classList.add('opening'); if (matchMedia('(prefers-reduced-motion: reduce)').matches) { reveal(); return; } fadeTimer = setTimeout(() => env.classList.add('departing'), 3600); revealTimer = setTimeout(reveal, 4050) }; document.querySelector('#skip').onclick = reveal; document.querySelector('#replay').onclick = () => { site.hidden = true; intro.hidden = false; env.classList.remove('opening', 'departing'); busy = false; window.scrollTo(0, 0); env.focus() }; function tick() { let t = Math.max(0, Math.floor((new Date('2027-11-26T00:00:00-05:00') - Date.now()) / 1000)); let vals = [Math.floor(t / 86400), Math.floor(t / 3600) % 24, Math.floor(t / 60) % 60, t % 60]; document.querySelector('#count').innerHTML = vals.map((v, i) => `<div><strong>${v}</strong><span>${['Days', 'Hours', 'Minutes', 'Seconds'][i]}</span></div>`).join('') } tick(); setInterval(tick, 1000); const link = document.querySelector('#rsvpLink'); if (window.WEDDING?.rsvpUrl) { link.href = window.WEDDING.rsvpUrl; link.textContent = 'RSVP here'; link.target = '_blank'; link.rel = 'noopener'; document.querySelector('#formNote').textContent = 'Opens our response form in a new tab.' } else { link.setAttribute('aria-disabled', 'true'); link.onclick = e => e.preventDefault() }
     </script>
+    <script>
+    document.querySelectorAll('img.floral-edge').forEach(img => {
+        const removeBroken = () => img.remove();
+
+        img.addEventListener('error', removeBroken);
+
+        if (img.complete && img.naturalWidth === 0) {
+            removeBroken();
+        }
+    });
+    </script>
     </body>
 </html>
