@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Natalia + Martin site guide</title>
-<meta name="claude:search" content="An outline and checklist of a wedding website: every section in page order with what is done, what is still to do and what is broken, plus the key facts, fonts, colours, files and moodboard themes. A tidy one-column checklist with a progress bar, in wine and green on paper. Also a content checklist, site outline or to-do list.">
+<meta name="claude:search" content="An outline and checklist of a wedding website, built live from its WEDDING.md file: the Save the Date wave and the full website wave, every section with what is done, to do and broken, plus key facts, fonts, colours, files and moodboard themes. A tidy one-column checklist with progress bars, in wine and green on paper.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Karla:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
@@ -23,45 +23,46 @@ p{margin:0 0 .6rem}
 a{color:var(--wine)}
 code{font-size:14px;background:var(--track);padding:1px 5px;border-radius:5px;overflow-wrap:anywhere}
 .sub{color:var(--soft);margin-top:6px}
-
 .prog{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:24px}
-.prog .nums{display:flex;flex-wrap:wrap;gap:6px 28px;margin-bottom:12px}
-.prog b{font:400 34px/1 "DM Serif Display",serif;display:block}
-.prog span{font-size:14px;color:var(--soft)}
+.nums{display:flex;flex-wrap:wrap;gap:6px 28px;margin-bottom:12px}
+.nums b{font:400 34px/1 "DM Serif Display",serif;display:block}
+.nums span{font-size:14px;color:var(--soft)}
 .bar{display:flex;height:12px;border-radius:99px;overflow:hidden;background:var(--track)}
 .bar i{display:block;height:100%}
 .d{color:var(--green)}.t{color:var(--rust)}.x{color:var(--red)}
-
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:4px 24px;margin:0}
 .facts div{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line)}
 .facts dt{color:var(--soft);flex:none;width:96px;font-size:15px}
-.facts dd{margin:0;font-weight:600}
-
-ol.secs{list-style:none;margin:0;padding:0;counter-reset:s}
-.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;counter-increment:s}
+.facts dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.wave{margin-top:36px}
+.wave header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin-bottom:10px}
+.wave .tag{font:700 13px Karla,sans-serif;color:#fff;background:var(--wine);border-radius:99px;padding:2px 10px}
+.wave h3{font:400 26px/1.1 "DM Serif Display",serif;color:var(--wine);margin:0}
+.wave .pct{color:var(--soft);font-size:15px}
+.wave .bar{height:8px;margin-bottom:14px}
+.secs{list-style:none;margin:0;padding:0}
+.sec{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
 .sec>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 18px}
 .sec>summary::-webkit-details-marker{display:none}
-.sec>summary::before{content:counter(s);font:400 22px/1 "DM Serif Display",serif;color:var(--soft);width:24px;flex:none}
 .sec>summary:focus-visible{outline:2px solid var(--wine);outline-offset:2px;border-radius:14px}
-.sec h3{margin:0;font-size:18px;font-weight:700;flex:1}
+.sec .num{font:400 22px/1 "DM Serif Display",serif;color:var(--soft);width:24px;flex:none}
+.sec h4{margin:0;font-size:18px;font-weight:700;flex:1}
 .sec .id{font-size:13px;color:var(--soft);font-weight:400;margin-left:6px}
-.mini{display:flex;gap:4px;flex:none}
+.mini{display:flex;gap:4px;flex:none;flex-wrap:wrap;justify-content:flex-end;max-width:40%}
 .mini i{width:10px;height:10px;border-radius:50%}
 .sec ul{list-style:none;margin:0;padding:0 18px 14px 54px}
 .sec li{display:flex;gap:10px;padding:5px 0;align-items:flex-start}
-.sec li small{display:block;color:var(--soft);font-size:14px}
+small{display:block;color:var(--soft);font-size:14px}
 .box{flex:none;width:20px;height:20px;border-radius:5px;margin-top:2px;display:grid;place-items:center;font:700 13px/1 Karla,sans-serif;color:#fff}
 .box.d{background:light-dark(#3d6b23,#5f9c3a)}
 .box.t{border:2px solid var(--rust)}
 .box.x{background:light-dark(#b3122e,#c43b55)}
-.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin-bottom:12px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--soft);margin-top:12px}
 .key span{display:flex;gap:6px;align-items:center}
-
 .list{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px}
 .list li{display:flex;gap:10px;padding:10px 18px;border-bottom:1px solid var(--line)}
 .list li:last-child{border-bottom:0}
-.list li small{color:var(--soft);display:block;font-size:14px}
-
+.list .w{color:var(--soft);font-size:13px;font-weight:700;flex:none;margin-left:auto;padding-left:8px}
 .sw{display:flex;flex-wrap:wrap;gap:10px}
 .sw div{display:flex;align-items:center;gap:8px;font-size:14px;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 12px 4px 4px}
 .sw i{width:24px;height:24px;border-radius:50%;box-shadow:inset 0 0 0 1px #0002}
@@ -70,43 +71,17 @@ ol.secs{list-style:none;margin:0;padding:0;counter-reset:s}
 .ref h3{margin:0 0 8px;font-size:16px}
 .ref ul{margin:0;padding-left:1.1em;font-size:15px}
 .ref li{margin-bottom:3px}
+h3.s{font-size:16px;margin:20px 0 8px}
+.msg{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-top:24px}
 footer{color:var(--soft);font-size:14px;margin-top:40px}
 </style>
 </head>
 <body>
 <main>
   <h1>Natalia + Martin site guide</h1>
-  <p class="sub">An outline of <code>WEDDING.md</code>, the source of truth for www.natimartinwedding.com. Synced with the live site on December 15, 2026.<br>Share this page: <a href="https://www.natimartinwedding.com/guide.html">www.natimartinwedding.com/guide.html</a></p>
+  <p class="sub">Built live from <a href="https://github.com/n7gonzalez/natimartinwedding/blob/main/WEDDING.md"><code>WEDDING.md</code></a>, the source of truth for www.natimartinwedding.com. Tick a box there and this page follows.<br><span id="synced"></span>Share this page: <a href="https://www.natimartinwedding.com/guide.html">www.natimartinwedding.com/guide.html</a></p>
 
-  <div class="prog">
-    <div class="nums" id="nums"></div>
-    <div class="bar" id="bar"></div>
-  </div>
-
-  <h2>The facts</h2>
-  <dl class="facts" id="facts"></dl>
-
-  <h2>Site outline</h2>
-  <p class="sub" style="margin-bottom:12px">In page order. Tap a section to open or close it.</p>
-  <div class="key"><span><i class="box d">✓</i>Done</span><span><i class="box t"></i>To do</span><span><i class="box x">!</i>Broken</span></div>
-  <ol class="secs" id="secs"></ol>
-
-  <h2>Fix first</h2>
-  <ul class="list" id="fix"></ul>
-
-  <h2>Still needed from Natalia + Martin</h2>
-  <ul class="list" id="need"></ul>
-
-  <h2>Reference</h2>
-  <div class="ref">
-    <div><h3>Fonts</h3><ul><li>DM Serif Display: headings, dates, address</li><li>Karla: body, buttons, labels</li><li>Caveat: polaroid captions</li><li>Mr Dafoe: “Will you join us?”, N &amp; M monogram</li><li>Georgia: opening screen and Home heading</li></ul></div>
-    <div><h3>Moodboard</h3><p style="font-size:15px"><a href="https://www.pinterest.com/natalia73455/wedding/">Natalia's Pinterest board</a>, 119 pins. First 10 are in WEDDING.md.</p><ul><li>Burgundy + olive green</li><li>Candlelit garden dinners</li><li>White calla lilies</li><li>Botanical stationery</li><li>Eco touches: seed-paper favours, leaf confetti</li><li>Chartreuse + soft blue accents</li></ul></div>
-    <div><h3>Files</h3><ul><li><code>index.html</code>: the whole site</li><li><code>WEDDING.md</code>: the source of truth</li><li><code>guide.html</code>: this checklist</li><li><code>CNAME</code>: custom domain</li><li><code>assets/</code>: swan photo, backgrounds</li><li><code>etsy_floral_art/web/</code>: 12 web-sized flowers</li></ul></div>
-  </div>
-  <h3 style="font-size:16px;margin:20px 0 8px">Site colours</h3>
-  <div class="sw" id="pal"></div>
-  <h3 style="font-size:16px;margin:20px 0 8px">Dress code swatches</h3>
-  <div class="sw" id="att"></div>
+  <div id="out"><p class="msg">Loading WEDDING.md…</p></div>
 
   <footer>Natalia &amp; Martin · 11.26.2027 · repo <code>n7gonzalez/natimartinwedding</code>, branch <code>main</code></footer>
 </main>
@@ -114,43 +89,118 @@ footer{color:var(--soft);font-size:14px;margin-top:40px}
 <script>
 {
 const $ = s => document.querySelector(s);
-const facts = [['Date','Fri, Nov 26, 2027'],['Venue','Secret Gardens Miami'],['Address','14450 SW 248th St, Homestead, FL 33032'],['Ceremony','Time to be announced'],['Dress code','Garden party formal'],['Thanksgiving','Thu, Nov 25 (to be confirmed)'],['RSVP','Not open yet'],['Registry','Coming soon']];
-$('#facts').innerHTML = facts.map(f => `<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join('');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// inline markdown: `code`, **bold**, *em*, [text](https://…)
+const md = s => esc(s)
+  .replace(/`([^`]+)`/g, '<code>$1</code>')
+  .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+  .replace(/\*([^*]+)\*/g, '<em>$1</em>')
+  .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '<a href="$2">$1</a>')
+  .replace(/(^|[\s(])(https?:\/\/[^\s<)]+)/g, (m, a, u) => `${a}<a href="${u}">${u.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}</a>`);
+const color = k => k === 'd' ? 'green' : k === 't' ? 'rust' : 'red';
+const mark = {d:'✓', t:'', x:'!'};
 
-// d = done, t = to do, x = broken
-const secs = [
-  ['Opening screen','intro',[['d','“A love letter from” · Natalia + Martin'],['d','Lace envelope, tap to open'],['d','Skip animation link']]],
-  ['Home','home',[['d','Natalia & Martin · ARE GETTING MARRIED!'],['d','Friday, November 26, 2027 · Secret Gardens Miami · Florida'],['d','Live countdown'],['d','Explore the weekend button'],['x','Add to calendar','wedding.ics is missing'],['x','Corner art','botanical.svg is missing']]],
-  ['Our love story','story',[['d','Intro: From Gainesville to a garden in Miami.'],['d','Six moments written','Distanced acquaintances · The first hello · Home for the holidays · Phoenix to San Diego · Back where it began · Our wedding day'],['t','Six story photos','All polaroids are placeholders']]],
-  ['A weekend of love','weekend',[['d','Ceremony & reception card'],['t','Ceremony time'],['t','Confirm Thanksgiving gathering, Thu Nov 25'],['x','Add to calendar','wedding.ics is missing']]],
-  ['Meet us in the garden','venue',[['d','Swan photo'],['d','Address'],['d','Map and Directions button']]],
-  ['What to wear','attire',[['d','Garden party formal'],['d','Seven earthy colour swatches'],['d','“Wear something already loved” note']]],
-  ['Getting here','travel',[['d','Tips: Flying in · Book early · Getting around'],['t','Hotel, accommodation and parking recommendations'],['x','Intro still says “coming soon”','Sits above the three filled-in tips']]],
-  ['Little moments','gallery',[['t','Four gallery photos','sunday mornings · us · road trip · family'],['x','Not in the menu']]],
-  ['Will you join us?','rsvp',[['d','Heading and message'],['t','RSVP Google Form link'],['t','RSVP deadline'],['x','Nowhere to add the form link','config.js is missing']]],
-  ['Registry','registry',[['t','Registry link'],['x','Not in the menu']]],
-  ['A few little details','faq',[['d','When is the wedding?'],['d','Where is the wedding?'],['d','Will there be a Thanksgiving gathering?'],['d','When should I RSVP?','Answer updates once the deadline is set']]],
-  ['Footer','footer',[['d','N & M monogram'],['d','Natalia & Martin · 11.26.2027'],['d','Open our invitation again']]]
-];
-const mark = {d:'✓',t:'',x:'!'};
-const esc = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const row = i => `<li><i class="box ${i[0]}">${mark[i[0]]}</i><div>${esc(i[1])}${i[2]?`<small>${esc(i[2])}</small>`:''}</div></li>`;
-$('#secs').innerHTML = secs.map(s => {
-  const open = s[2].some(i => i[0] !== 'd');
-  return `<li><details class="sec"${open?' open':''}><summary><h3>${s[0]}<span class="id">#${s[1]}</span></h3><span class="mini">${s[2].map(i=>`<i style="background:var(--${i[0]==='d'?'green':i[0]==='t'?'rust':'red'})"></i>`).join('')}</span></summary><ul>${s[2].map(row).join('')}</ul></details></li>`;
-}).join('');
+// split text into {heading: body} by a heading prefix such as "## "
+const split = (text, h) => {
+  const out = [];
+  text.split('\n').forEach(line => {
+    if (line.startsWith(h)) out.push({title: line.slice(h.length).trim(), body: []});
+    else if (out.length) out[out.length - 1].body.push(line);
+  });
+  return out.map(o => ({title: o.title, body: o.body.join('\n')}));
+};
+const tables = body => {
+  const res = []; let cur = null;
+  body.split('\n').forEach(l => {
+    if (/^\s*\|/.test(l)) {
+      const cells = l.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+      if (cells.every(c => /^:?-+:?$/.test(c) || c === '')) { if (cells.some(c => c)) return; }
+      (cur ||= []).push(cells);
+    } else if (cur) { res.push(cur); cur = null; }
+  });
+  if (cur) res.push(cur);
+  return res.map(t => t.filter(r => r.some(c => c)));
+};
+const item = line => {
+  const m = line.match(/^\s*[-*] \[( |x|X)\] (.*)$/); if (!m) return null;
+  let text = m[2], kind = m[1] === ' ' ? 't' : 'd';
+  if (/^\*\*Broken:\*\*\s*/.test(text) && kind === 't') { kind = 'x'; text = text.replace(/^\*\*Broken:\*\*\s*/, ''); }
+  const [main, ...note] = text.split(' — ');
+  return {kind, text: main, note: note.join(' — ')};
+};
+const counts = items => ({d: items.filter(i => i.kind === 'd').length, t: items.filter(i => i.kind === 't').length, x: items.filter(i => i.kind === 'x').length, n: items.length});
+const bar = c => ['d','t','x'].map(k => `<i style="width:${c.n ? c[k]/c.n*100 : 0}%;background:var(--${color(k)})"></i>`).join('');
+const row = i => `<li><i class="box ${i.kind}">${mark[i.kind]}</i><div>${md(i.text)}${i.note ? `<small>${md(i.note)}</small>` : ''}</div></li>`;
 
-const all = secs.flatMap(s => s[2]);
-const n = k => all.filter(i => i[0] === k).length;
-const tot = all.length;
-$('#nums').innerHTML = [['d','done'],['t','to do'],['x','broken']].map(([k,l]) => `<div class="${k}"><b>${n(k)}</b><span>${l}</span></div>`).join('') + `<div><b>${Math.round(n('d')/tot*100)}%</b><span>of ${tot} items done</span></div>`;
-$('#bar').innerHTML = ['d','t','x'].map(k => `<i style="width:${n(k)/tot*100}%;background:var(--${k==='d'?'green':k==='t'?'rust':'red'})"></i>`).join('');
+function render(text) {
+  const secs = Object.fromEntries(split(text, '## ').map(s => [s.title, s.body]));
+  const synced = text.match(/Last synced with the live site: (.*)/);
+  if (synced) $('#synced').innerHTML = 'Last synced with the live site: ' + md(synced[1]) + '<br>';
 
-$('#fix').innerHTML = [['Add wedding.ics','Fixes both Add to calendar links'],['Add config.js','So the RSVP form link has a home'],['Add botanical.svg, or remove it','Home corner art'],['Drop “coming soon” from Getting here','Or reword it to “hotels and parking coming soon”'],['Add Gallery and Registry to the menu','']].map(i => `<li><i class="box x">!</i><div>${esc(i[0])}${i[1]?`<small>${esc(i[1])}</small>`:''}</div></li>`).join('');
-$('#need').innerHTML = ['Ceremony time','Thanksgiving gathering: yes or no, time and place','Six love story photos','Four gallery photos','Hotel, accommodation and parking recommendations','RSVP Google Form link and RSVP deadline','Registry link'].map(x => `<li><i class="box t"></i><div>${x}</div></li>`).join('');
+  // facts
+  const facts = (tables(secs['The facts'] || '')[0] || []).filter(r => r[0]);
+  // checklist: ### waves, #### sections
+  const waves = split(secs['Checklist'] || '', '### ').map(w => ({
+    title: w.title,
+    sections: split(w.body, '#### ').map(s => {
+      const m = s.title.match(/^(?:(\d+)\.\s*)?(.*?)\s*(?:\(`(#[^`]+)`\))?$/);
+      return {num: m[1] || '', name: m[2], id: m[3] || '', items: s.body.split('\n').map(item).filter(Boolean)};
+    })
+  })).filter(w => w.sections.length);
+  const all = waves.flatMap(w => w.sections.flatMap(s => s.items));
+  const c = counts(all);
 
-$('#pal').innerHTML = [['Wine','#701232'],['Deep wine','#4a0c22'],['Forest','#1f3d24'],['Deep green','#142a18'],['Burnt orange','#b85a22'],['Chartreuse','#a3a83a'],['Dusty rose','#ad5a72'],['Blush','#f4e7e6'],['Sage','#eef0d6'],['Paper','#faf5e9'],['Ink','#343d30']].map(c => `<div><i style="background:${c[1]}"></i>${c[0]} ${c[1]}</div>`).join('');
-$('#att').innerHTML = ['#5d7a2b','#7B825A','#8494A1','#937C91','#b15a03','#681b14','#491B12'].map(c => `<div><i style="background:${c}"></i>${c}</div>`).join('');
+  let h = `<div class="prog"><div class="nums">${[['d','done'],['t','to do'],['x','broken']].map(([k,l]) => `<div class="${k}"><b>${c[k]}</b><span>${l}</span></div>`).join('')}<div><b>${c.n ? Math.round(c.d/c.n*100) : 0}%</b><span>of ${c.n} items done</span></div></div><div class="bar">${bar(c)}</div>
+    <div class="key"><span><i class="box d">✓</i>Done</span><span><i class="box t"></i>To do</span><span><i class="box x">!</i>Broken</span></div></div>`;
+
+  if (facts.length) h += `<h2>The facts</h2><dl class="facts">${facts.map(r => `<div><dt>${md(r[0])}</dt><dd>${md(r[1] || '')}</dd></div>`).join('')}</dl>`;
+
+  h += `<h2>Checklist</h2><p class="sub">Tap a section to open or close it. Sections with open items start open.</p>`;
+  waves.forEach((w, wi) => {
+    const items = w.sections.flatMap(s => s.items), wc = counts(items);
+    const [tag, ...rest] = w.title.split(':');
+    h += `<section class="wave"><header>${rest.length ? `<span class="tag">${md(tag)}</span><h3>${md(rest.join(':').trim())}</h3>` : `<h3>${md(w.title)}</h3>`}<span class="pct">${wc.d} of ${wc.n} done</span></header><div class="bar">${bar(wc)}</div><ul class="secs">`;
+    h += w.sections.map(s => {
+      const open = s.items.some(i => i.kind !== 'd');
+      return `<li><details class="sec"${open ? ' open' : ''}><summary><span class="num">${esc(s.num)}</span><h4>${md(s.name)}<span class="id">${esc(s.id)}</span></h4><span class="mini">${s.items.map(i => `<i style="background:var(--${color(i.kind)})"></i>`).join('')}</span></summary><ul>${s.items.map(row).join('')}</ul></details></li>`;
+    }).join('');
+    h += `</ul></section>`;
+  });
+
+  // roll-ups, labelled by wave
+  const tagged = waves.flatMap(w => w.sections.flatMap(s => s.items.map(i => ({...i, wave: w.title.split(':')[0], sec: s.name}))));
+  const group = list => Object.values(list.reduce((g, i) => { const k = i.text + '|' + i.note; (g[k] ||= {...i, secs: [], waves: []}); if (!g[k].secs.includes(i.sec)) g[k].secs.push(i.sec); if (!g[k].waves.includes(i.wave)) g[k].waves.push(i.wave); return g; }, {}));
+  const broken = group(tagged.filter(i => i.kind === 'x'));
+  const todo = group(tagged.filter(i => i.kind === 't'));
+  const roll = (list, k) => list.map(i => `<li><i class="box ${k}">${mark[k]}</i><div>${md(i.text)}<small>${i.secs.map(md).join(', ')}${i.note ? ' · ' + md(i.note) : ''}</small></div><span class="w">${i.waves.map(md).join(', ')}</span></li>`).join('');
+  if (broken.length) h += `<h2>Fix first</h2><ul class="list">${roll(broken, 'x')}</ul>`;
+  if (todo.length) h += `<h2>Still to do</h2><ul class="list">${roll(todo, 't')}</ul>`;
+
+  // reference
+  const look = secs['Look and feel'] || '';
+  const lookT = tables(look);
+  const fonts = lookT.find(t => /font/i.test(t[0][0])) || [];
+  const cols = lookT.find(t => /name/i.test(t[0][0])) || [];
+  const files = (tables(secs['Files'] || '')[0] || []).slice(1);
+  const board = look.match(/\[([^\]]*pins[^\]]*)\]\((https?:[^)]+)\)/);
+  const themes = (look.match(/\*\*Themes:\*\*\s*(.*)/) || [])[1];
+  const swatches = ((text.match(/colour swatches:([^\n]*)/i) || [])[1] || '').match(/#[0-9a-f]{6}/gi) || [];
+  h += `<h2>Reference</h2><div class="ref">`;
+  if (fonts.length > 1) h += `<div><h3>Fonts</h3><ul>${fonts.slice(1).map(r => `<li>${md(r[0])}: ${md(r[1] || '')}</li>`).join('')}</ul></div>`;
+  if (board || themes) h += `<div><h3>Moodboard</h3>${board ? `<p style="font-size:15px"><a href="${esc(board[2])}">${esc(board[1])}</a></p>` : ''}${themes ? `<p style="font-size:15px">${md(themes)}</p>` : ''}</div>`;
+  if (files.length) h += `<div><h3>Files</h3><ul>${files.map(r => `<li>${md(r[0])}: ${md(r[1] || '')}</li>`).join('')}</ul></div>`;
+  h += `</div>`;
+  const hex = cols.slice(1).map(r => [r[0], (r[1].match(/#[0-9a-f]{3,6}/i) || [])[0], r[2]]).filter(r => r[1]);
+  if (hex.length) h += `<h3 class="s">Site colours</h3><div class="sw">${hex.map(r => `<div><i style="background:${r[1]}"></i>${md(r[0])} ${r[1]}</div>`).join('')}</div>`;
+  if (swatches.length) h += `<h3 class="s">Dress code swatches</h3><div class="sw">${swatches.map(x => `<div><i style="background:${x}"></i>${x}</div>`).join('')}</div>`;
+
+  $('#out').innerHTML = h;
+}
+
+fetch('WEDDING.md', {cache: 'no-store'})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(render)
+  .catch(() => { $('#out').innerHTML = `<p class="msg">Couldn't load WEDDING.md. Open this page at <a href="https://www.natimartinwedding.com/guide.html">www.natimartinwedding.com/guide.html</a>.</p>`; });
 }
 </script>
 </body>

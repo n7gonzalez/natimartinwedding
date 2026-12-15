@@ -27,6 +27,92 @@ Last synced with the live site: **December 15, 2026** (commit `7b6e284`).
 
 ---
 
+## Checklist
+
+This list drives the [visual checklist](https://www.natimartinwedding.com/guide.html). Tick a box (`- [x]`) when something is done. Start a line with `**Broken:**` for something that's broken. Add a note after ` — `. Waves are `###` headings and sections are `####`.
+
+The site goes out in two waves: first the **Save the Date**, then the **full website** with all the details.
+
+### Wave 1: Save the Date
+
+#### Save the Date (`#save-the-date`)
+- [x] Date and venue set — Friday, November 26, 2027 · Secret Gardens Miami
+- [x] Website live at www.natimartinwedding.com
+- [ ] Save the Date wording — e.g. names, date, Miami, "invitation to follow"
+- [ ] Save the Date design — card, email or both
+- [ ] Guest list with emails or mailing addresses
+- [ ] Send date
+- [ ] What the website shows during wave 1 — e.g. just the envelope and Home
+- [ ] **Broken:** Add to calendar — `wedding.ics` is missing
+
+### Wave 2: Full website
+
+#### 1. Opening screen (`#intro`)
+- [x] "A love letter from" · Natalia + Martin
+- [x] Lace envelope, tap to open
+- [x] Skip animation link
+
+#### 2. Home (`#home`)
+- [x] Natalia & Martin · ARE GETTING MARRIED!
+- [x] Friday, November 26, 2027 · Secret Gardens Miami · Florida
+- [x] Live countdown
+- [x] Explore the weekend button
+- [ ] **Broken:** Add to calendar — `wedding.ics` is missing
+- [ ] **Broken:** Corner art — `botanical.svg` is missing
+
+#### 3. Our love story (`#story`)
+- [x] Intro: From Gainesville to a garden in Miami.
+- [x] Six moments written — Distanced acquaintances · The first hello · Home for the holidays · Phoenix to San Diego · Back where it began · Our wedding day
+- [ ] Six love story photos — all polaroids are placeholders
+
+#### 4. A weekend of love (`#weekend`)
+- [x] Ceremony & reception card
+- [ ] Ceremony time
+- [ ] Thanksgiving gathering: yes or no, time and place
+- [ ] **Broken:** Add to calendar — `wedding.ics` is missing
+
+#### 5. Meet us in the garden (`#venue`)
+- [x] Swan photo
+- [x] Address
+- [x] Map and Directions button
+
+#### 6. What to wear (`#attire`)
+- [x] Garden party formal
+- [x] Seven earthy colour swatches
+- [x] "Wear something already loved" note
+
+#### 7. Getting here (`#travel`)
+- [x] Tips: Flying in · Book early · Getting around
+- [ ] Hotel, accommodation and parking recommendations
+- [ ] **Broken:** Intro still says "coming soon" — sits above the three filled-in tips
+
+#### 8. Little moments (`#gallery`)
+- [ ] Four gallery photos — sunday mornings · us · road trip · family
+- [ ] **Broken:** Not in the menu
+
+#### 9. Will you join us? (`#rsvp`)
+- [x] Heading and message
+- [ ] RSVP Google Form link
+- [ ] RSVP deadline
+- [ ] **Broken:** Nowhere to add the form link — `config.js` is missing
+
+#### 10. Registry (`#registry`)
+- [ ] Registry link
+- [ ] **Broken:** Not in the menu
+
+#### 11. A few little details (`#faq`)
+- [x] When is the wedding?
+- [x] Where is the wedding?
+- [x] Will there be a Thanksgiving gathering?
+- [x] When should I RSVP? — answer updates once the deadline is set
+
+#### 12. Footer
+- [x] N & M monogram
+- [x] Natalia & Martin · 11.26.2027
+- [x] Open our invitation again
+
+---
+
 ## Page content
 
 The site has an opening screen (the envelope), then one long page of sections in this order. Section ids are in brackets, which is what the menu links to.
@@ -248,21 +334,3 @@ The first 10 pins, as they appeared on December 15, 2026. Images are linked from
 Story photos are set in `index.html` near the bottom: add `img: "photos/first-date.jpg"` to a moment to replace its placeholder.
 
 ---
-
-## Missing or broken
-
-- [ ] `wedding.ics` is gone, so both **Add to calendar** links fail
-- [ ] `config.js` is gone, so there is nowhere to add the RSVP form link
-- [ ] `botanical.svg` is missing (Home corner art)
-- [ ] Getting here intro still says "coming soon" above the three filled-in tips
-- [ ] Gallery and Registry aren't in the menu
-
-## Still needed from Natalia + Martin
-
-- [ ] Ceremony time
-- [ ] Thanksgiving gathering: yes or no, time and place
-- [ ] Six love story photos
-- [ ] Four gallery photos
-- [ ] Hotel, accommodation and parking recommendations
-- [ ] RSVP Google Form link and RSVP deadline
-- [ ] Registry link
