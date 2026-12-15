@@ -1,8 +1,9 @@
 # Natalia + Martin — Wedding Website
 
-The source of truth for **www.natimartinwedding.com**. Every word on the site starts here. Change the copy in this file first, then update `index.html` to match.
+> **Visual checklist (anyone can view):** https://www.natimartinwedding.com/guide.html
+> Every section of the site with what's done, to do and broken. Not linked from the wedding site itself.
 
-**Visual checklist:** [www.natimartinwedding.com/guide.html](https://www.natimartinwedding.com/guide.html) shows every section with what's done, to do and broken. It's `guide.html` in this repo: public to anyone with the address, but not linked from the site. Update it when this file changes.
+The source of truth for **www.natimartinwedding.com**. Every word on the site starts here. Change the copy in this file first, then update `index.html` to match.
 
 Last synced with the live site: **December 15, 2026** (commit `7b6e284`).
 
