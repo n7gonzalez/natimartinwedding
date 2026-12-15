@@ -205,6 +205,31 @@ The opening screen, Home and What to wear keep the original palette: wine `#702b
 
 **Layout:** full-width colour bands, content up to 1180px wide, two columns that stack on phones (under 760px).
 
+### Moodboard
+
+Natalia's Pinterest board: [Wedding (119 pins)](https://www.pinterest.com/natalia73455/wedding/)
+
+The first 10 pins, as they appeared on December 15, 2026. Images are linked from Pinterest, not stored in this repo.
+
+**Themes:** burgundy + olive green, garden dinners by candlelight, white calla lilies, botanical stationery, eco-friendly touches (seed-paper favours, leaf confetti), chartreuse and soft blue accents.
+
+<table>
+<tr>
+<td width="20%"><img src="https://i.pinimg.com/736x/16/53/93/1653933d43d0523ab93f91ff2978a213.jpg" alt="Burgundy and olive green mood collage"><br><sub>Burgundy + olive green palette</sub></td>
+<td width="20%"><img src="https://i.pinimg.com/736x/19/33/db/1933dbbfdf037960330fb80ed02d0078.jpg" alt="Photos hanging on strings from garden trees"><br><sub>Hanging photos in the trees</sub></td>
+<td width="20%"><img src="https://i.pinimg.com/736x/07/a8/21/07a821b9b2e3687889a463694a726ae5.jpg" alt="Couple running under a willow tree"><br><sub>Couple under a willow</sub></td>
+<td width="20%"><img src="https://i.pinimg.com/736x/89/dd/b5/89ddb596aa3d72aab8bb182e819e2cd6.jpg" alt="White calla lily installation against sage drapes"><br><sub>Calla lily installation</sub></td>
+<td width="20%"><img src="https://i.pinimg.com/736x/f0/7f/d1/f07fd16bf54f33307faf6630faec729e.jpg" alt="Long candlelit dinner table on a lawn"><br><sub>Candlelit garden dinner</sub></td>
+</tr>
+<tr>
+<td><img src="https://i.pinimg.com/736x/67/2e/cb/672ecb70e626aa9e37efb6c7ba16ed32.jpg" alt="Burgundy and green invitation suite"><br><sub>Burgundy + green invitations</sub></td>
+<td><img src="https://i.pinimg.com/736x/89/7f/b0/897fb08e9afbcf1f35d149b6ad92dfb4.jpg" alt="Burgundy save the date with botanical lilies"><br><sub>Botanical save the date</sub></td>
+<td><img src="https://i.pinimg.com/736x/1d/10/7a/1d107ad33c9ad9820ced1b07efb14619.jpg" alt="Thank-you cards holding plant cuttings"><br><sub>Plant-cutting favours</sub></td>
+<td><img src="https://i.pinimg.com/736x/20/51/46/2051460db1c71886c3e9e8b13c79475f.jpg" alt="Confetti punched from leaves"><br><sub>Eco-friendly leaf confetti</sub></td>
+<td><img src="https://i.pinimg.com/736x/c4/5e/e1/c45ee181018da064b734f69c72a34b80.jpg" alt="Chartreuse, soft blue and cherry red colour collage"><br><sub>Spinach green + placid blue</sub></td>
+</tr>
+</table>
+
 ---
 
 ## Files
