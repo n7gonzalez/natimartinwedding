@@ -2,7 +2,7 @@
 
 The source of truth for **www.natimartinwedding.com**. Every word on the site starts here. Change the copy in this file first, then update `index.html` to match.
 
-Last synced with the live site: **December 15, 2026** (commit `c535d12`).
+Last synced with the live site: **December 15, 2026** (commit `7b6e284`).
 
 ---
 
@@ -103,8 +103,7 @@ Link: Add to calendar (`wedding.ics`, currently missing)
 ### 5. Meet us in the garden (`#venue`)
 
 - Heading: **Meet us in the garden**
-- Photo: two white swans in a palm-lined pond (`assets/swan-garden.jpg`)
-  Credit: Photo source: Secret Gardens Miami (links to their website)
+- Photo: two white swans in a palm-lined pond (`assets/swan-garden.jpg`), no photo credit
 - Address: Secret Gardens Miami, 14450 SW 248th St, Homestead, Florida 33032
 - Fold-out: **View on map** (embedded Google Map)
 - Button: **Directions** (opens Google Maps)
