@@ -2,7 +2,7 @@
 
 The source of truth for **www.natimartinwedding.com**. Every word on the site starts here. Change the copy in this file first, then update `index.html` to match.
 
-**Visual checklist:** [Natalia + Martin site guide](https://claude.ai/artifact/9iL2SnEuEHqbHxiuMTaQzr) shows every section with what's done, to do and broken. It's a claude.ai page, so it opens only for people it's shared with.
+**Visual checklist:** [www.natimartinwedding.com/guide.html](https://www.natimartinwedding.com/guide.html) shows every section with what's done, to do and broken. It's `guide.html` in this repo: public to anyone with the address, but not linked from the site. Update it when this file changes.
 
 Last synced with the live site: **December 15, 2026** (commit `7b6e284`).
 
