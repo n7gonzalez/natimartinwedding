@@ -180,7 +180,7 @@ main > footer button { border-radius: 999px; padding: .5rem 1.2rem; font: 600 15
             
             <section class="s sky" id="story">
                 <div class="wrap">
-                    <div class="hd"><div><h2>Our love story</h2><p class="lede">From the first hello to a garden in Miami. Our story is coming soon.</p></div></div>
+                    <div class="hd"><div><h2>Our love story</h2><p class="lede">From Gainesville to a garden in Miami.</p></div></div>
                     <div class="tl" id="tl"></div>
                 </div>
             </section>
@@ -305,11 +305,12 @@ main > footer button { border-radius: 999px; padding: .5rem 1.2rem; font: 600 15
     {
         // Our story: swap in your own photo by setting img: "photos/first-date.jpg"
         const beats = [
-            { when: "How we met", title: "The first hello", text: "Where it all started.", cap: "the night we met", a: "#c9cc6e", b: "#1f3d24", r: -4, fl: "olive-sprig" },
-            { when: "First date", title: "A first date to remember", text: "Where we went and what we remember.", cap: "date #1", a: "#d98a8f", b: "#701232", r: 3, fl: "burgundy-orchids" },
-            { when: "Adventures", title: "Trips, moves and everything in between", text: "The milestones that made us.", cap: "our favourite trip", a: "#a3a83a", b: "#142a18", r: -2, fl: "olive-branch" },
-            { when: "The proposal", title: "We said yes", text: "Where and how it happened.", cap: "engaged!", a: "#e8a66a", b: "#b85a22", r: 4, fl: "calla-arrangement" },
-            { when: "November 26, 2027", title: "Secret Gardens Miami", text: "And now, the next chapter. We can't wait to celebrate with you.", cap: "see you there ♥", a: "#ad5a72", b: "#4a0c22", r: -3, fl: "white-calla" }
+            { when: "2015 – 2021", title: "Distanced acquaintances", text: "We both studied mechanical engineering at the University of Florida: Martin from 2015 to 2020, and Natalia from 2016 to 2021. We never shared a class, but Martin noticed Natalia throughout the program and through friends of friends. Eventually he followed her on Instagram, and for the next six years we traded lighthearted messages over social media.", cap: "go gators", a: "#9fb08a", b: "#2f4a2a", r: 3, fl: "olive-sprig" },
+            { when: "How we met", title: "The first hello", text: "When Martin moved back to the US from Taiwan, he visited San Diego for the first time to catch up with old friends. Natalia had moved there for her PhD at UCSD, so Martin messaged her on Instagram asking for recommendations. She shared her neatly organized iPhone notes and even offered to show him around.", cap: "san diego", a: "#c9cc6e", b: "#1f3d24", r: -4, fl: "fig-branch" },
+            { when: "Our first date", title: "Home for the holidays", text: "We spent most of that weekend together and stayed in touch afterward. Then we met up in South Florida while visiting family for the holidays. It was our first real date, and the first time we got to know each other beyond that weekend.", cap: "date #1", a: "#d98a8f", b: "#701232", r: 3, fl: "burgundy-orchids" },
+            { when: "The adventures", title: "Phoenix to San Diego, and back again", text: "Martin moved back to Phoenix to help build TSMC’s 4nm factory from the ground up, and Natalia returned to San Diego to continue her doctoral program. Every month, one or both of us made the five-hour drive between the two cities. Natalia helped Martin set up his new apartment, we went camping in Joshua Tree, and Martin quickly fell in love with San Diego. The adventures never slowed down.", cap: "joshua tree", a: "#a3a83a", b: "#142a18", r: -2, fl: "olive-branch" },
+            { when: "February 11, 2026", title: "Back where it began", text: "After a little over three years together, Martin proposed on Coronado Island, overlooking the San Diego skyline. It was the same spot where we shared our first kiss.", cap: "engaged!", a: "#e8a66a", b: "#b85a22", r: 4, fl: "calla-arrangement" },
+            { when: "November 26, 2027", title: "Our wedding day", text: "And now, the next chapter. We can’t wait to celebrate with you at Secret Gardens Miami.", cap: "see you there ♥", a: "#ad5a72", b: "#4a0c22", r: -3, fl: "white-calla" }
         ];
         const pic = (b) => b.img ? `<img class="pic" src="${b.img}" alt="">` : `<div class="ph" style="--a:${b.a};--b:${b.b}">Add a photo</div>`;
         document.querySelector('#tl').innerHTML = beats.map(b => `<div class="beat"><figure class="pol" style="--r:${b.r}deg">${pic(b)}<figcaption>${b.cap}</figcaption><img class="fl" src="etsy_floral_art/web/${b.fl}.webp" alt="" aria-hidden="true"></figure><div><div class="when">${b.when}</div><h3>${b.title}</h3><p>${b.text}</p></div></div>`).join('');
