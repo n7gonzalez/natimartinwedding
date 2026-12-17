@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natalia &amp; Martin | November 26, 2027</title>
+<meta name="description" content="Natalia and Martin are getting married on Friday, November 26, 2027 at Secret Gardens Miami.">
+<meta property="og:title" content="Natalia &amp; Martin | November 26, 2027">
+<meta property="og:description" content="Natalia and Martin are getting married on Friday, November 26, 2027 at Secret Gardens Miami.">
+<meta property="og:image" content="https://www.natimartinwedding.com/wedding-media/share.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&amp;family=Pinyon+Script&amp;family=Karla:wght@400;600&amp;family=DM+Sans:opsz,wght@9..40,500;9..40,600&amp;display=swap">
+<style>
+/* Nav type: DM Sans, a plain, very readable sans serif */
+.hero>nav.nav{font:500 15px/1.2 'DM Sans',system-ui,sans-serif!important;letter-spacing:.02em}
+.nav a{-webkit-font-smoothing:antialiased;text-shadow:0 1px 8px rgba(20,24,10,.35)}
+/* Sticky nav: floats over the painting, turns olive once you scroll past it; a gold line follows the section you're in */
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:calc(var(--navh,60px) - 1px)}
+.hero>nav.nav{position:fixed!important;top:0;left:0;right:0;z-index:50;padding:20px 24px 14px!important;transition:opacity 1.3s ease .5s,background .45s,box-shadow .45s,backdrop-filter .45s}
+.nav.solid{background:rgba(40,46,24,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(20,24,10,.18)}
+.nav a{position:relative;padding:4px 0}
+.nav-line{position:absolute;left:0;top:0;height:2px;width:0;border-radius:2px;background:#e3c48f;opacity:0;pointer-events:none;transition:opacity .35s}
+#story .head{top:var(--navh,0)!important}
+@media (max-width:760px){
+.hero>nav.nav{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scrollbar-width:none;gap:0 22px!important;padding:16px 24px 12px!important}
+.nav::-webkit-scrollbar{display:none}.nav a{flex:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Sticky rope: the line holds still in the middle of the screen, a bead marks "now", dots light up as they pass it */
+#story{overflow:clip!important}
+.line::before{display:none}
+.rope{position:absolute;left:50%;top:10px;bottom:10px;width:0;pointer-events:none}
+.rope i{position:sticky;top:calc(var(--navh,0px) + var(--headh,0px));display:block;height:calc(100vh - var(--navh,0px) - var(--headh,0px));width:1px;margin-left:-.5px;background:linear-gradient(#b9ad8600,#b9ad86 18%,#b9ad86 82%,#b9ad8600)}
+.rope i::after{content:"";position:absolute;left:50%;top:calc(50vh - var(--navh,0px) - var(--headh,0px));width:21px;height:21px;margin:-10.5px 0 0 -10.5px;border-radius:50%;border:1px solid #6e1430;box-sizing:border-box;opacity:.55}
+.fill{position:absolute;left:50%;top:10px;width:1px;margin-left:-.5px;height:0;background:#6e1430;pointer-events:none}
+.beat::before{background:#f3eedd!important;transition:background .35s,transform .35s}
+.beat.lit::before{background:#6e1430!important;transform:scale(1.25)}
+@media (max-width:760px){.rope,.fill{left:6px}}
+/* The heading holds at the top while the story scrolls up under it */
+#story .head{animation:none!important;opacity:1;position:sticky;top:0;z-index:3;margin:0 -24px;padding:30px 24px 26px;background:#f3eedd}
+#story .head::after{content:"";position:absolute;left:0;right:0;top:100%;height:46px;background:linear-gradient(#f3eedd,#f3eedd00);pointer-events:none}
+@media (max-width:760px){#story .head h2{font-size:54px!important}#story .head p{font-size:20px!important}#story .head{padding:18px 24px 30px}}
+/* Linen tablecloth behind the love story (same cloth as the envelope). One copy pinned to the screen, so it never tiles; the heading carries its own copy so the edge is invisible */
+#story{--linen:linear-gradient(rgba(243,238,221,.62),rgba(243,238,221,.62)),#e4dfd3 url(wedding-media/linen.jpg) 50% 50%/cover no-repeat;isolation:isolate;clip-path:inset(0)}
+#story::before,#story .head-bg::before{content:"";position:fixed;inset:0;background:var(--linen);pointer-events:none}
+#story::before{z-index:-1}
+#story .head{background:none!important}
+#story .head::after{content:none!important}
+#story .head-bg{display:none!important;position:absolute;left:0;right:0;top:0;bottom:-46px;z-index:-1;clip-path:inset(0);-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent);pointer-events:none}
+.beat::before{border-color:#ece6d6!important}
+/* Real tropical stems reach in from the screen edge on the photo side of each moment and tuck behind the polaroid, never into the words */
+#story .beat>.plant{--w:clamp(420px,44vw,700px);--edge:calc((min(1080px,100vw - 48px) - 100vw) / 2);--vis:calc((-1 * var(--edge) + 190px) * 1.13);position:absolute;top:74%;z-index:0;width:var(--w);height:auto;pointer-events:none;filter:blur(var(--dof,0px)) drop-shadow(0 12px 16px rgba(40,46,24,.2))}
+#story .beat>.plant.r{right:calc(var(--edge) + min(-6px,var(--vis) - var(--w)));transform-origin:100% var(--oy,50%);transform:translateY(-50%) rotate(var(--rot,0deg))}
+#story .beat>.plant.l{left:calc(var(--edge) + min(-6px,var(--vis) - var(--w)));transform-origin:0 var(--oy,50%);transform:translateY(-50%) rotate(var(--rot,0deg))}
+#story .beat>.tell,#story .beat>.snap{position:relative;z-index:1}
+@media (min-width:761px){#story .line{gap:170px}}
+#story .line{--E:calc((min(1080px,100vw - 48px) - 100vw) / 2);margin-left:var(--E);margin-right:var(--E);padding-left:calc(-1 * var(--E));padding-right:calc(-1 * var(--E))}
+#story .p-bop{--oy:42%;--rot:28deg}
+#story .p-mon{--oy:53%;--rot:-26deg}
+#story .p-orb{--oy:48%;--rot:24deg}
+#story .p-hel{--oy:82%;--rot:-6deg}
+#story .beat>.plant.p-hel{--w:clamp(460px,48vw,760px)}
+#story .p-palm{--oy:50%;--rot:30deg}
+#story .beat>.plant.p-palm{--w:clamp(500px,50vw,800px);top:104%}
+@media (max-width:1100px){#story .beat>.plant.p-palm{--w:450px}}
+@media (max-width:760px){#story .beat>.plant.p-palm{--w:265px;--vis:190px;--rot:16deg;top:auto;bottom:95px}}
+#story .p-plu{--oy:36%;--rot:-24deg}
+#story .beat>.plant:is(.p-plu,.p-orb){--w:clamp(380px,38vw,600px)}
+@media (max-width:1100px){#story .beat>.plant{--w:400px;--vis:200px}#story .beat>.plant:is(.p-palm,.p-plu,.p-orb){--w:340px}section#story{padding-top:112px!important;padding-bottom:112px!important}}
+@media (max-width:760px){
+#story .line{margin-left:0;padding-left:0;margin-right:-24px;padding-right:24px}
+#story .beat>.plant{--w:230px;--vis:130px;--edge:-24px;top:auto;bottom:115px;z-index:2;filter:drop-shadow(0 6px 8px rgba(40,46,24,.22))}
+#story .beat>.plant.r,#story .beat>.plant.l{left:auto;right:calc(var(--edge) + min(-6px,var(--vis) - var(--w)));transform-origin:100% var(--oy,50%);transform:translateY(50%) rotate(var(--rot,0deg))}
+#story .beat>.plant.p-plu{--w:195px;bottom:175px}
+#story .beat>.plant:is(.p-mon,.p-hel){bottom:138px}
+#story .beat>.plant.r{--rot:10deg}#story .beat>.plant.l{--rot:-10deg}#story .beat>.plant.p-hel{--w:240px;--oy:82%;--rot:-4deg;--vis:150px}
+#story .beat>.plant.p-plu{--rot:-3deg}
+#story .beat>.plant.l{transform-origin:50% var(--oy,50%);transform:translateY(50%) scaleX(-1) rotate(var(--rot,0deg))}
+}
+/* Photos slide in solid, never see-through */
+@supports (animation-timeline: view()){
+#story .snap.rv{animation-name:rv-solid}
+}
+#story .beat:nth-child(even) .snap{--tilt:-1.5deg}
+@keyframes rv-solid{from{transform:translateY(48px) rotate(var(--tilt,1.5deg))}}
+@media (prefers-reduced-motion:reduce){#story .snap.rv{animation:none}}
+/* Smooth scrolling (Lenis) */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+#story .head{transition:opacity .18s ease,translate .18s ease}
+#story .head.away{opacity:0;translate:0 -14px;pointer-events:none}
+/* Same soft linen texture behind every off-white section (held still, like the love story) */
+:is(#garden,#attire,#travel,.gal-pin,#registry,#faq){--linen:linear-gradient(rgba(243,238,221,.62),rgba(243,238,221,.62)),#e4dfd3 url(wedding-media/linen.jpg) 50% 50%/cover no-repeat;position:relative;isolation:isolate;clip-path:inset(0)}
+#attire{--linen:linear-gradient(rgba(231,226,201,.6),rgba(231,226,201,.6)),#e4dfd3 url(wedding-media/linen.jpg) 50% 50%/cover no-repeat}
+:is(#garden,#attire,#travel,.gal-pin,#registry,#faq)::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--linen);pointer-events:none}
+[data-speed]{will-change:translate,rotate}
+body{margin:0}
+a{color:#6e1430}a:hover{color:#4a0c20}
+.hero{background:url(wedding-media/painting.webp) 62% 50%/max(100vw,174.62vh) auto fixed}
+.band{background:url(wedding-media/painting.webp) 50% 80%/cover fixed}
+.nav a{color:#fbf8ef;text-decoration:none}.nav a:hover{color:#e3d9b8}
+.fl{position:absolute;pointer-events:none}
+@supports (animation-timeline: view()){.rv{animation:rv linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
+@keyframes rv{from{opacity:0;transform:translateY(48px)}}
+summary{cursor:pointer;font:500 22px/1.3 'Cormorant Garamond',serif;color:#3b3022;padding:16px 0}
+details{border-bottom:1px solid #d9d0b4}
+@media (prefers-reduced-motion:reduce){.rv{animation:none}.hero,.band{background-attachment:scroll}}
+/* iPhones and iPads cannot hold a background still while the page scrolls */
+@media (hover:none){.hero,.band{background-attachment:scroll}}
+/* Flowers stay behind the words, and sit above the headings on small screens */
+#story>div,#registry>div{position:relative;z-index:1}
+@media (max-width:1500px){#story .fl{width:220px!important;right:-90px!important;top:0!important}}
+@media (max-width:1100px){
+#story,#attire{padding-top:220px!important}#registry{padding-top:180px!important}
+#story .fl{width:140px!important;right:-12px!important;top:-14px!important}
+#attire .fl{top:-14px!important;bottom:auto!important}
+#attire .fl{width:82px!important;left:50%!important;margin-left:-41px}
+#registry .fl{width:170px!important;left:-14px!important;top:0!important}
+}
+/* Painted tropical leaves at the edges, always behind the words */
+.leaf{position:absolute;pointer-events:none;height:auto}
+#story>div,#garden>div,#travel>div,#faq>div{position:relative;z-index:1}
+#story .leaf{width:min(27vw,430px);right:0;bottom:-40px;transform:scaleX(-1)}
+#garden .corner{width:min(46vw,660px);right:-90px;bottom:-90px}
+#garden .spray{width:min(22vw,330px);left:0;bottom:-30px}
+#travel .leaf{width:min(31vw,470px);right:-30px;top:0}
+#faq .spray{width:min(20vw,310px);left:0;bottom:-30px}
+#faq .corner{width:min(33vw,480px);right:-80px;bottom:-70px}
+@media (max-width:1100px){
+#story{padding-bottom:250px!important}#story .leaf{width:200px;bottom:-30px}
+#garden{padding-bottom:270px!important}#garden .corner{width:340px;right:-70px;bottom:-40px}#garden .spray{width:150px;bottom:-20px}
+#travel{padding-top:220px!important}#travel .leaf{width:230px;right:-20px}
+#faq{padding-bottom:270px!important}#faq .spray{width:150px;bottom:-20px}#faq .corner{width:260px;right:-60px;bottom:-35px}
+}
+/* A day of love: the schedule */
+.day,.evening ol{list-style:none;margin:0;padding:0}
+.day{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px}
+.day li{position:relative;text-align:center}
+.day li+li::before{content:"";position:absolute;top:46px;left:calc(-50% + 38px);width:calc(100% - 104px);border-top:1px dashed rgba(227,196,143,.75)}
+#schedule svg{display:block;margin:0 auto;fill:none;stroke:#fbf8ef;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+#schedule svg .f{fill:rgba(163,178,110,.42);stroke:none}
+#schedule svg .g{fill:#e3c48f;stroke:none}
+#schedule svg .k{stroke:#e3c48f}
+.day svg{width:100px;height:92px}
+.day .hour{margin:20px 0 0;font:italic 400 24px/1.2 'Cormorant Garamond',serif;color:#e3c48f}
+.day h3{margin:2px 0 8px;font:500 30px/1.15 'Cormorant Garamond',serif}
+.day p:last-child{margin:0 auto;max-width:240px;color:#efe6c8}
+.evening{margin-top:64px;padding:34px 28px 38px;border:1px solid rgba(251,248,239,.35);border-radius:6px;background:rgba(28,32,16,.35)}
+.evening h3{margin:0 0 26px;text-align:center;font:400 44px/1 'Pinyon Script',cursive}
+.evening ol{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.evening li{text-align:center}
+.evening svg{width:58px;height:53px}
+.evening .hour{margin:12px 0 2px;font:italic 400 21px/1.2 'Cormorant Garamond',serif;color:#e3c48f}
+.evening li p:last-child{margin:0 auto;max-width:150px;line-height:1.35}
+@media (max-width:860px){
+.day{grid-template-columns:1fr;gap:44px;max-width:430px;margin:48px auto 0}
+.day li{display:grid;grid-template-columns:84px 1fr;column-gap:22px;text-align:left}
+.day svg{grid-row:1/4;width:84px;height:77px}
+.day .hour{margin:0}.day p:last-child{margin:0;max-width:none}
+.day li+li::before{top:-38px;left:42px;width:0;height:32px;border-top:0;border-left:1px dashed rgba(227,196,143,.75)}
+.evening{max-width:430px;box-sizing:border-box;margin:56px auto 0;padding:30px 22px}
+.evening ol{grid-template-columns:1fr;gap:20px}
+.evening li{display:grid;grid-template-columns:50px 62px 1fr;align-items:center;column-gap:12px;text-align:left}
+.evening svg{width:50px;height:46px}.evening .hour{margin:0}.evening li p:last-child{margin:0;max-width:none}
+}
+/* Envelope intro (same as the Save the Date) */
+.envelope{display:none;position:fixed;inset:0;z-index:100;overflow:hidden;background:#e9e4d9;touch-action:none}
+.env-on .envelope{display:block}
+.envelope.gone{opacity:0;pointer-events:none;transition:opacity 1.1s ease}
+.env-on .hero>nav,.env-on .hero>div:last-child{opacity:0}
+.hero>nav,.hero>div:last-child{transition:opacity 1.3s ease .5s}
+.opener{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;margin:0;background:transparent;cursor:pointer}
+.opener:focus-visible{outline:3px solid #6e1430;outline-offset:-8px}
+.skip{position:absolute;right:20px;bottom:20px;min-height:44px;padding:0 18px;border:1px solid rgba(58,74,34,.45);border-radius:999px;background:rgba(251,248,239,.7);color:#3a4a22;font:600 14px Karla,sans-serif;cursor:pointer;transition:opacity .5s}
+.s-card .skip,.s-zoom .skip,.s-done .skip{opacity:0;pointer-events:none}
+.stage{position:absolute;inset:0;overflow:hidden;container-type:size;background:#e4dfd3 url(wedding-media/linen.jpg) 50% 50%/1100px auto;display:flex;align-items:center;justify-content:center}
+.frame{position:relative;flex:none;width:max(100cqw,min(177.78cqh,165cqw));aspect-ratio:16/9;transform-origin:50% 11.37%}
+.tall{position:absolute;left:0;top:-100%;width:100%;height:266.667%;display:block;object-fit:fill}
+.photo{position:absolute;inset:0}
+.photo .film{opacity:0}
+.photo .paper{pointer-events:none}
+.seals{display:none}
+.cardclip{position:absolute;inset:0;clip-path:polygon(-60% -400%,160% -400%,160% 77.4%,-60% 77.4%);pointer-events:none}
+.card{position:absolute;left:33.333%;top:33%;width:33.333%;aspect-ratio:1.68;box-sizing:border-box;padding:.88%;background:#f4efe2;box-shadow:0 2px 3px rgba(40,35,20,.18),0 14px 40px rgba(40,35,20,.22);opacity:0;transform:translateY(58%)}
+.card i{display:block;width:100%;height:100%;background:url(wedding-media/painting.webp) 50% 50%/cover}
+.pocket img{position:absolute;left:30%;top:20%;width:40%;height:60%;display:block}
+.pocket{position:absolute;inset:0;clip-path:polygon(31.67% 29.44%,34.79% 31.3%,44.27% 49.72%,55.21% 49.72%,65.36% 31.48%,68.49% 29.44%,68.6% 77.7%,31.55% 77.7%);opacity:0;pointer-events:none}
+.hint{position:absolute;left:50.26%;top:51.6%;transform:translate(-50%,-100%);margin:0;white-space:nowrap;font:italic 500 clamp(13px,1.1cqw,18px)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.04em;color:#fbf8ef;text-shadow:0 1px 2px rgba(40,35,20,.45);pointer-events:none}
+.names{position:absolute;left:50%;top:27%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;white-space:nowrap;pointer-events:none}
+.intro{transition:opacity .7s ease}
+.s-open .intro,.s-peek .intro,.s-card .intro,.s-zoom .intro,.s-done .intro{opacity:0}
+.s-card .card,.s-zoom .card,.s-done .card,.s-peek .pocket,.s-card .pocket,.s-zoom .pocket,.s-done .pocket{opacity:1}
+.s-peek .pocket{transition:opacity .25s linear}
+.s-card .pocket,.s-zoom .pocket,.s-done .pocket{transition:none}
+.s-card .card,.s-zoom .card,.s-done .card{transform:translateY(-111%);transition:transform 2.4s cubic-bezier(.45,0,.2,1)}
+/* glide down while the flap lifts, so its tip never touches the top of the screen */
+.s-open .frame,.s-peek .frame{transform:translateY(max(0px,calc((max(56.25cqw,min(100cqh,92.81cqw)) - 100cqh)/2 + 7cqh)));transition:transform 1.5s cubic-bezier(.45,0,.3,1) 1s}
+.s-card .frame{transform:translateY(20%);transition:transform 2.4s cubic-bezier(.45,0,.2,1)}
+.s-zoom .frame,.s-done .frame{transform:translateY(38.6%) scale(3.15);transition:transform 1.6s cubic-bezier(.65,0,.25,1)}
+@media (orientation:portrait){.s-zoom .frame,.s-done .frame{transform:translateY(38.6%) scale(8.14)}}
+.s-zoom .frame,.s-done .frame{transform:var(--land,translateY(38.6%) scale(3.15))!important}
+.s-zoom .frame,.s-done .frame{transform:var(--land,translateY(38.6%) scale(3.15))!important}
+/* Our love story: timeline down the middle */
+.line{list-style:none;position:relative;margin:64px 0 0;padding:0;display:grid;gap:72px}
+.line::before{content:"";position:absolute;left:50%;top:10px;bottom:10px;width:1px;background:#b9ad86}
+.beat{position:relative;display:grid;grid-template-columns:1fr 1fr;column-gap:112px;align-items:center}
+.beat::before{content:"";position:absolute;left:50%;top:50%;width:13px;height:13px;margin:-9px 0 0 -8.5px;border-radius:50%;background:#6e1430;border:2px solid #f3eedd;box-shadow:0 0 0 1px #b9ad86;z-index:1}
+.tell{text-align:right}.snap{justify-self:start}
+.beat:nth-child(even) .tell{order:2;text-align:left}.beat:nth-child(even) .snap{justify-self:end}
+.tell p{margin:0}.tell .when{font:italic 400 24px/1.2 'Cormorant Garamond',serif;color:#8a5a2b}
+.tell h3{margin:2px 0 10px;font:500 32px/1.15 'Cormorant Garamond',serif;color:#3b3022}
+.snap{width:min(100%,340px);box-sizing:border-box;margin:0;padding:10px 10px 0;background:#fbf8ef;box-shadow:0 18px 40px rgba(40,44,20,.18);transform:rotate(1.5deg)}
+.beat:nth-child(even) .snap{transform:rotate(-1.5deg)}
+.snap .empty,.snap img{display:grid;place-items:center;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#dcd5bd;color:#4f5634;font-size:15px}
+.snap figcaption{padding:10px 4px 13px;text-align:center;font:italic 400 22px/1.2 'Cormorant Garamond',serif;color:#4f5634}
+@media (max-width:760px){
+.line{gap:60px;margin-top:48px}.line::before,.beat::before{left:6px}
+.beat::before{top:15px}
+.beat{grid-template-columns:1fr;row-gap:22px;padding-left:34px}
+.tell,.beat:nth-child(even) .tell{order:0;text-align:left}
+.snap,.beat:nth-child(even) .snap{justify-self:start;width:min(100%,320px)}
+}
+/* Little moments: revolving gallery */
+#gallery{overflow:hidden}
+.reel{--h:clamp(300px,56vw,480px);outline-offset:8px}
+.reel-stage{position:relative;height:var(--h);margin:0;perspective:1400px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.reel figure{position:absolute;left:50%;top:0;height:100%;width:max-content;margin:0;transform:translate(-50%,0);transition:transform .9s cubic-bezier(.3,.7,.2,1),opacity .7s ease;cursor:pointer}
+.reel figure.front{cursor:grab}
+.reel .shot{position:relative;display:block;box-sizing:border-box;height:100%;max-width:84vw;border:8px solid #fbf8ef;background:#fbf8ef;box-shadow:0 18px 40px rgba(40,44,20,.22);overflow:hidden}
+.reel .shot::after{content:"";position:absolute;inset:0;background:#f3eedd;opacity:0;transition:opacity .9s ease;pointer-events:none}
+.reel .side1 .shot::after{opacity:.38}.reel .side2 .shot::after{opacity:.66}
+.reel img{display:block;height:100%;width:auto;max-width:calc(84vw - 16px);object-fit:cover;-webkit-user-drag:none}
+.reel .empty{height:100%;display:grid;place-items:center;background:#dcd5bd;color:#4f5634;font-size:15px}
+.reel figcaption{position:absolute;left:50%;top:calc(100% + 20px);transform:translateX(-50%);white-space:nowrap;font:italic 400 24px/1.2 'Cormorant Garamond',serif;color:#4f5634;opacity:0;transition:opacity .4s ease}
+.reel .front figcaption{opacity:1;transition-delay:.35s}
+.reel-nav{display:flex;align-items:center;justify-content:center;gap:clamp(14px,4vw,36px);margin-top:74px}
+.reel-nav>button{display:inline-grid;place-items:center;width:56px;height:64px;padding:0;border:0;background:none;color:#6e1430;cursor:pointer;transition:transform .3s ease,color .3s}
+.reel-nav svg{width:22px;height:46px;overflow:visible}
+.reel-nav button:hover{color:#4a0c20}.reel-nav .prev:hover{transform:translateX(-5px)}.reel-nav .next:hover{transform:translateX(5px)}
+.reel-nav button:focus-visible,.reel:focus-visible{outline:2px solid #6e1430}
+.reel-count{display:flex;align-items:center;justify-content:center;gap:2px;min-width:64px}
+/* Arrows sit beside the photos, halfway up; side photos stay grey and soft until they turn to the front */
+.reel{position:relative}
+.reel-nav>button{position:absolute;top:calc(var(--h) / 2 - 32px);z-index:20}
+.reel-nav>.prev{left:clamp(4px,3vw,40px)}.reel-nav>.next{right:clamp(4px,3vw,40px)}
+.reel-nav{margin-top:64px!important}
+.reel .shot{transition:filter .9s ease}
+.reel .side1 .shot,.reel .side2 .shot{filter:grayscale(1)}
+@media (prefers-reduced-motion:reduce){.reel .shot{transition:none}}
+.reel-dot{position:relative;width:18px;height:30px;padding:0;border:0;background:none;cursor:pointer}
+.reel-dot::before{content:"";position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px 0 0 -3px;opacity:.5;border-radius:50%;border:1px solid #6e1430;box-sizing:border-box;transition:background .35s,transform .35s}
+.reel-dot.on::before{background:#6e1430;transform:scale(1.3)}
+/* Gallery holds still while you scroll; each scroll step turns to the next photo */
+.gal-pin.on{height:calc(var(--gh,100vh) + var(--gn,3) * 62vh)}
+.gal-pin.on>#gallery{padding:24px 0 28px!important;position:sticky;top:calc(var(--navh,0px) + (100vh - var(--navh,0px) - var(--gh,100vh)) / 2)}
+.reel-dot.on::before{opacity:.85}
+.reel-dot:hover::before{background:rgba(110,20,48,.35)}
+.reel-dot.on:hover::before{background:#6e1430}
+.reel-dot:focus-visible{outline:2px solid #6e1430;border-radius:4px}
+@media (prefers-reduced-motion:reduce){.reel figure,.reel .shot::after,.reel figcaption{transition:none}}
+</style>
+<script>if (!location.hash) document.documentElement.classList.add("env-on");</script>
+</head>
+<body>
+<div class="envelope s-closed">
+<div class="stage" aria-hidden="true"><div class="frame">
+<div class="photo"><video class="tall film" muted playsinline preload="auto" src="wedding-media/envelope-opening.mp4#t=0.001"></video><img class="tall" src="wedding-media/envelope.webp" alt=""><canvas class="tall paper" width="1920" height="2880"></canvas><img class="seals" src="wedding-media/seal-frames.webp" alt=""></div>
+<div class="cardclip"><div class="card"><i></i></div></div>
+<div class="pocket"><img src="wedding-media/envelope-pocket.jpg" alt=""></div>
+<p class="intro hint">open me</p>
+<div class="intro names">
+<p style="margin: 0; font: italic 400 clamp(17px, 1.5vw, 22px)/1.2 'Cormorant Garamond', Georgia, serif; color: #5b6a3a">A letter for you, from</p>
+<p style="margin: 0; font: 400 clamp(40px, 4.2vw, 64px)/1.1 'Pinyon Script', cursive; color: #3a4a22">Natalia <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: .82em; padding: 0 .06em">&amp;</span> Martin</p>
+</div>
+</div></div>
+<button class="opener" type="button" aria-label="Open the envelope"></button>
+<button class="skip" type="button">Skip animation</button>
+</div>
+<div class="site">
+<div style="font: 17px/1.65 Karla, system-ui, sans-serif; color: #2f3320; background: #f3eedd">
+
+<header class="hero" style="position: relative; min-height: max(820px, 100vh); display: flex; flex-direction: column; color: #fbf8ef">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(28,32,16,.55) 0%, rgba(28,32,16,.15) 35%, rgba(28,32,16,.25) 65%, rgba(28,32,16,.7) 100%)"></div>
+<nav class="nav" aria-label="Wedding" style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; padding: 24px 24px 0; font: 600 15px Karla, sans-serif">
+<a href="#story">Our story</a><a href="#schedule">Schedule</a><a href="#garden">The garden</a><a href="#attire">What to wear</a><a href="#travel">Travel</a><a href="#gallery">Gallery</a><a href="#registry">Registry</a><a href="#faq">FAQs</a><a href="#rsvp">RSVP</a>
+</nav>
+<div style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 0 24px 9vh">
+<p style="margin: 0 0 -4px; font: 400 clamp(30px, 3.4vw, 42px)/1.2 'Pinyon Script', cursive; color: #efe6c8">We're getting married</p>
+<h1 style="margin: 0; font: 400 clamp(72px, 11vw, 150px)/1 'Pinyon Script', cursive; text-shadow: 0 2px 30px rgba(20,24,10,.5)">Natalia <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: .82em; padding: 0 .06em">&amp;</span> Martin</h1>
+<p style="margin: 6px 0 0; font: 500 clamp(24px, 2.6vw, 32px)/1.3 'Cormorant Garamond', serif">Friday, November 26, 2027 · Secret Gardens Miami</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px">
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdI4q_Nc-jA8AF3ZKgcfnzZ_GgC_kpNpYDjCquaVqD_NnK9og/viewform" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: #6e1430; color: #fbf8ef; text-decoration: none; font: 600 15px Karla, sans-serif">RSVP</a>
+<a href="#schedule" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 1px solid rgba(251,248,239,.7); color: #fbf8ef; text-decoration: none; font: 600 15px Karla, sans-serif">See the schedule</a>
+</div>
+</div>
+</header>
+
+<section id="story" style="position: relative; padding: 112px 24px; overflow: hidden">
+<div style="max-width: 1080px; margin: 0 auto">
+<div class="rv head" style="text-align: center">
+<div class="head-bg" aria-hidden="true"></div>
+<h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Our love story</h2>
+</div>
+<!-- TO ADD A PHOTO: put the file in the photos folder, then replace <div class="empty">Photo to come</div> with
+     <img src="photos/your-file.jpg" alt="Describe the photo"> -->
+<ol class="line">
+<li class="rope" aria-hidden="true"><i></i></li><li class="fill" aria-hidden="true"></li>
+<li class="beat">
+<img class="plant r p-bop" data-speed="-0.033" src="wedding-media/plants/bird-of-paradise.png" srcset="wedding-media/plants/bird-of-paradise-sm.png 420w, wedding-media/plants/bird-of-paradise.png 800w, wedding-media/plants/bird-of-paradise-lg.png 1150w" sizes="(max-width: 760px) 230px, (max-width: 1100px) 400px, 44vw" width="800" height="494" loading="lazy" decoding="async" alt="">
+<div class="tell rv" data-speed="0.03"><p class="when">2015 – 2021</p><h3>Missed connection</h3><p>Natalia and Martin both studied mechanical engineering at the University of Florida, Martin from 2015 to 2020 and Natalia from 2016 to 2021. They walked the same halls for years without ever sharing a class, but Martin noticed her all along. Eventually they connected on social media, and for the next six years a string of lighthearted messages kept them in each other’s orbit.</p></div>
+<figure class="snap rv" data-speed="0.16"><img src="photos/missed-connection.jpg" width="1000" height="1000" loading="lazy" alt="Martin in a suit at the University of Florida, with Natalia in her graduation cords in a thought bubble above him"><figcaption>go gators!</figcaption></figure>
+</li>
+<li class="beat">
+<img class="plant l p-mon" data-speed="-0.055" src="wedding-media/plants/monstera.png" srcset="wedding-media/plants/monstera-sm.png 420w, wedding-media/plants/monstera.png 800w, wedding-media/plants/monstera-lg.png 1150w" sizes="(max-width: 760px) 230px, (max-width: 1100px) 400px, 44vw" width="800" height="499" loading="lazy" decoding="async" alt="">
+<div class="tell rv" data-speed="0.03"><p class="when">November 11, 2022</p><h3>Martin’s first time in San Diego</h3><p>In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.</p></div>
+<figure class="snap rv" data-speed="0.16"><img src="photos/first-time-in-san-diego.jpg" width="1000" height="1000" loading="lazy" alt="Martin smiling and making a peace sign at a seaside lunch in San Diego"><figcaption>san diego</figcaption></figure>
+</li>
+<li class="beat">
+<img class="plant r p-orb" data-speed="-0.028" src="wedding-media/plants/orange-blossom.png" srcset="wedding-media/plants/orange-blossom-sm.png 420w, wedding-media/plants/orange-blossom.png 800w, wedding-media/plants/orange-blossom-lg.png 1150w" sizes="(max-width: 760px) 230px, (max-width: 1100px) 400px, 44vw" width="800" height="526" loading="lazy" decoding="async" alt="">
+<div class="tell rv" data-speed="0.03"><p class="when">Holidays 2022</p><h3>The first official date</h3><p>From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.</p></div>
+<figure class="snap rv" data-speed="0.16"><img src="photos/first-date-miami.jpg" width="1000" height="1000" loading="lazy" alt="Natalia and Martin smiling by the turquoise water in Miami"><figcaption>date #1</figcaption></figure>
+</li>
+<li class="beat">
+<img class="plant l p-hel" data-speed="-0.05" src="wedding-media/plants/heliconia.png" srcset="wedding-media/plants/heliconia-sm.png 420w, wedding-media/plants/heliconia.png 800w, wedding-media/plants/heliconia-lg.png 1150w" sizes="(max-width: 760px) 230px, (max-width: 1100px) 400px, 44vw" width="800" height="497" loading="lazy" decoding="async" alt="">
+<div class="tell rv" data-speed="0.03"><p class="when">2023</p><h3>Five hours apart</h3><p>The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.</p></div>
+<figure class="snap rv" data-speed="0.16"><img src="photos/snowboarding.jpg" width="1000" height="1000" loading="lazy" alt="Natalia and Martin kneeling on their snowboards on a sunny, snowy slope"><figcaption>snow days</figcaption></figure>
+</li>
+<li class="beat">
+<img class="plant r p-palm" data-speed="-0.022" src="wedding-media/plants/palm.png" srcset="wedding-media/plants/palm-sm.png 420w, wedding-media/plants/palm.png 800w, wedding-media/plants/palm-lg.png 1150w" sizes="(max-width: 760px) 230px, (max-width: 1100px) 400px, 44vw" width="800" height="370" loading="lazy" decoding="async" alt="">
+<div class="tell rv" data-speed="0.03"><p class="when">March 2024</p><h3>No more goodbyes</h3><p>With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their local climbing gym. They spent the next year on the wall side by side, growing stronger together.</p></div>
+<figure class="snap rv" data-speed="0.16"><img src="photos/climbing-gym.jpg" width="1000" height="1000" loading="lazy" alt="Natalia and Martin at their climbing gym"><figcaption>same city at last</figcaption></figure>
+</li>
+<li class="beat">
+<img class="plant l p-plu" data-speed="-0.044" src="wedding-media/plants/plumeria.png" srcset="wedding-media/plants/plumeria-sm.png 420w, wedding-media/plants/plumeria.png 800w, wedding-media/plants/plumeria-lg.png 1150w" sizes="(max-width: 760px) 230px, (max-width: 1100px) 400px, 44vw" width="800" height="630" loading="lazy" decoding="async" alt="">
+<div class="tell rv" data-speed="0.03"><p class="when">February 11, 2026</p><h3>Back where it all began</h3><p>A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!</p></div>
+<figure class="snap rv" data-speed="0.16"><img src="photos/proposal-coronado.jpg" width="1000" height="1000" loading="lazy" alt="Martin on one knee proposing to Natalia across the water from the San Diego skyline"><figcaption>engaged!</figcaption></figure>
+</li>
+<li class="beat">
+<div class="tell rv" data-speed="0.03"><p class="when">November 26, 2027</p><h3>The big day!</h3><p>And now, our favorite chapter yet. We can’t wait to celebrate with you at Secret Gardens Miami.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>see you there ♥</figcaption></figure>
+</li>
+</ol>
+</div>
+</section>
+
+<section id="schedule" class="band" style="position: relative; padding: 120px 24px; color: #fbf8ef">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(40,46,24,.78)"></div>
+<div style="position: relative; max-width: 1080px; margin: 0 auto">
+<div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive">A day of love</h2><p style="margin: 8px 0 0; font: italic 400 24px/1.3 'Cormorant Garamond', serif; color: #efe6c8"><span style="white-space: nowrap">Friday, November 26, 2027</span> · <span style="white-space: nowrap">Secret Gardens Miami</span></p></div>
+<!-- DRAFT TIMES: edit the hours below once they are final with the planner -->
+<ol class="day">
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M8 41c0-5 3-8 8-9l6-1 6-9c1-2 3-3 6-3h10c4 0 7 2 9 5l5 8 4 1c4 1 6 4 6 8v5H8z"/><path d="M8 41c0-5 3-8 8-9l6-1 6-9c1-2 3-3 6-3h10c4 0 7 2 9 5l5 8 4 1c4 1 6 4 6 8v5h-6M47 46H27M13 46H8v-5M26 31h29M40 19v12"/><circle cx="20" cy="47" r="6.5"/><circle cx="54" cy="47" r="6.5"/><circle cx="20" cy="47" r="1.6"/><circle cx="54" cy="47" r="1.6"/><path class="g" d="M36 12c-2-3-6-1-5 2 1 2 3 3 5 5 2-2 4-3 5-5 1-3-3-5-5-2z"/><path d="M34 37h4"/></svg><p class="hour">4:00 pm</p><h3>Arrival</h3><p>Leave your keys with the valet, wander the gardens, say hello to the swans and find a seat.</p></li>
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M18 60V32a18 18 0 0 1 36 0v28h-6V33a12 12 0 0 0-24 0v27z"/><path d="M18 60V32a18 18 0 0 1 36 0v28M24 60V33a12 12 0 0 1 24 0v27M12 60h48"/><path class="g" d="M36 41c-3-4-9-1-7 4 1 3 4 5 7 8 3-3 6-5 7-8 2-5-4-8-7-4z"/><path d="M17 28c-4-1-6-4-6-7 4 0 7 2 8 5M22 19c-3-3-3-6-1-9 3 2 5 5 4 8M33 14c-1-4 0-7 3-9 3 2 4 5 3 9M47 18c-1-3 1-6 4-8 2 3 2 6-1 9M53 26c1-3 4-5 8-5 0 3-2 6-6 7"/></svg><p class="hour">4:30 pm</p><h3>Ceremony</h3><p>Thirty minutes, two vows and one kiss, in the last golden light of the day.</p></li>
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M15 26h42c-1 11-9 18-21 18S16 37 15 26z"/><path d="M13 20h46c0 14-9 24-23 24S13 34 13 20zM15 27h42M36 44v16M25 60h22"/><path d="M44 8 31 33"/><ellipse class="g" cx="40.5" cy="15" rx="5" ry="4" transform="rotate(-62 40.5 15)"/><ellipse class="g" cx="35.5" cy="25" rx="5" ry="4" transform="rotate(-62 35.5 25)"/><path d="M20 12v3M18.500 13.500h3M55 10v3M53.500 11.500h3"/></svg><p class="hour">5:00 pm</p><h3>Cocktail hour</h3><p>Sunset over the water, signature drinks and passed bites.</p></li>
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><g transform="rotate(16 25 36)"><path class="f" d="M19 24h12l-1 10c0 4-2 6-5 6s-5-2-5-6z"/><path d="M18 14h14l-2 20c0 4-2 6-5 6s-5-2-5-6zM19 24h12M25 40v18M19 58h12"/></g><g transform="rotate(-16 47 36)"><path class="f" d="M41 24h12l-1 10c0 4-2 6-5 6s-5-2-5-6z"/><path d="M40 14h14l-2 20c0 4-2 6-5 6s-5-2-5-6zM41 24h12M47 40v18M41 58h12"/></g><path class="k" d="M36 4v6M28 5l2 4M44 5l-2 4"/></svg><p class="hour">6:00 pm</p><h3>Reception</h3><p>Dinner, toasts and dancing until 10:30.</p></li>
+</ol>
+<div class="evening rv">
+<h3>The reception</h3>
+<ol>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path d="M27 47V17l25-5v29M27 25l25-5"/><ellipse class="f" cx="20.500" cy="48" rx="7" ry="5.500" transform="rotate(-18 20.500 48)"/><ellipse cx="20.500" cy="48" rx="7" ry="5.500" transform="rotate(-18 20.500 48)"/><ellipse class="f" cx="45.500" cy="42" rx="7" ry="5.500" transform="rotate(-18 45.500 42)"/><ellipse cx="45.500" cy="42" rx="7" ry="5.500" transform="rotate(-18 45.500 42)"/><path class="g" d="M39 52c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2zM14 20c-1.500-2-4.500-.5-3.700 1.800.7 1.600 2.300 2.800 3.700 4.200 1.400-1.400 3-2.600 3.700-4.200.8-2.300-2.200-3.800-3.700-1.800z"/></svg><p class="hour">6:00</p><p>Grand entrance &amp; first dance</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><circle class="f" cx="36" cy="38" r="16"/><circle cx="36" cy="38" r="16"/><circle cx="36" cy="38" r="10.500"/><path d="M11 18v9c0 3 1.500 4.500 4 4.500s4-1.500 4-4.500v-9M15 18v42M57 60V18c4 2 6 8 6 14 0 4-2 6-6 7"/><path class="g" d="M36 35c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/></svg><p class="hour">6:20</p><p>Dinner is served</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><g transform="rotate(32 36 34)"><path class="f" d="M25 17a11 11 0 0 1 22 0v5H25z"/><path d="M25 18a11 11 0 0 1 22 0v4H25zM24 22h24v5H24zM28 27l3 33h10l3-33M30 9l12 11M27 14l8 8M37 7l9 9M42 9 30 20M45 14l-8 8M35 7l-9 9"/></g><path class="g" d="M14 22c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/><path class="k" d="M58 42v7M54.500 45.500h7"/></svg><p class="hour">7:10</p><p>Toasts</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path d="M36 5v11"/><circle class="f" cx="36" cy="36" r="20"/><circle cx="36" cy="36" r="20"/><path d="M16 36h40M19 26h34M19 46h34M36 16c-13 10-13 30 0 40M36 16c13 10 13 30 0 40M36 16v40"/><path class="g" d="M36 26h8l1 10h-9zM24 36h-7l2 10h7z" /><path class="k" d="M62 13v7M58.500 16.500h7M9 50v6M6 53h6M60 56v5M57.500 58.500h5"/></svg><p class="hour">7:30</p><p>Dance floor opens</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M14 44h44v14H14zM20 31h32v13H20z"/><path d="M14 44h44v14H14zM20 31h32v13H20zM26 19h20v12H26zM9 58h54M14 49c3.700 4 7.300 4 11 0 3.700 4 7.300 4 11 0 3.700 4 7.300 4 11 0 3.700 4 7.300 4 11 0M20 35c2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0"/><path class="g" d="M36 8c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/></svg><p class="hour">8:30</p><p>Cake &amp; dessert</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M44 10a25 25 0 1 0 17 37A21 21 0 0 1 44 10z"/><path d="M44 10a25 25 0 1 0 17 37A21 21 0 0 1 44 10z"/><path class="g" d="M55 15l1.700 4.300L61 21l-4.300 1.700L55 27l-1.700-4.300L49 21l4.300-1.700z"/><path class="k" d="M63 33v5M60.500 35.500h5"/><path d="M26 40c2 2 5 2 7 0M38 44c2 2 5 2 7 0M33 50c2 1.500 4 1.500 6 0"/></svg><p class="hour">10:20</p><p>Last dance &amp; farewell</p></li>
+</ol>
+</div>
+<p class="rv" style="margin: 36px 0 0; text-align: center; color: #efe6c8">Times may shift a little as we finalize the day. <a href="wedding.ics" style="color: #fbf8ef; font-weight: 600; white-space: nowrap">Add to calendar</a></p>
+</div>
+</section>
+
+<section id="garden" style="position: relative; padding: 120px 24px; overflow: hidden">
+<img class="leaf spray" src="wedding-media/tropical-spray.webp" width="704" height="1017" loading="lazy" alt="">
+<img class="leaf corner" src="wedding-media/tropical-corner.webp" width="1181" height="945" loading="lazy" alt="">
+<div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px; align-items: center">
+<img class="rv" src="wedding-media/garden-swans.jpg" alt="Two white swans in a palm-lined pond at Secret Gardens Miami" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border: 10px solid #fbf8ef; box-shadow: 0 18px 40px rgba(40,44,20,.18); transform: rotate(1.5deg)">
+<div class="rv" style="display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Meet us in the garden</h2>
+<p style="margin: 0; font: 500 28px/1.35 'Cormorant Garamond', serif; color: #3b3022">Secret Gardens Miami<br>14450 SW 248th St,<br>Homestead, Florida 33032</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="https://www.google.com/maps/search/?api=1&amp;query=Secret+Gardens+Miami" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: #4f5634; color: #fbf8ef; text-decoration: none; font: 600 15px Karla, sans-serif">Directions</a></div>
+</div>
+</div>
+</section>
+
+<section id="attire" style="position: relative; padding: 112px 24px; background: #e7e2c9; overflow: hidden">
+<img class="fl" src="wedding-media/calla-lily.webp" alt="" style="width: 170px; left: 3%; bottom: -10px">
+<div class="rv" style="position: relative; max-width: 760px; margin: 0 auto; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 18px">
+<h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">What to wear</h2>
+<p style="margin: 0">The dress code is <strong><em>garden party formal</em></strong> attire.</p>
+<p style="margin: 0">Although you may wear whatever formal attire you feel comfortable in, we especially welcome earthy tones such as these:</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 18px; padding: 14px 0">
+<img src="wedding-media/color-lily.webp" alt="Green: lily pad" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28)); transform: rotate(-8deg)">
+<img src="wedding-media/color-leaf.webp" alt="Sage: painted leaf" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28)); transform: rotate(10deg)">
+<img src="wedding-media/color-blue.webp" alt="Dusty blue: glossy glazed drop" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28))">
+<img src="wedding-media/color-seal.webp" alt="Mauve: lavender wax seal" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28)); transform: rotate(-6deg)">
+<img src="wedding-media/color-amber.webp" alt="Burnt orange: cracked amber" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28)); transform: rotate(7deg)">
+<img src="wedding-media/color-cherry.webp" alt="Deep red: cherries" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28))">
+<img src="wedding-media/color-croc.webp" alt="Dark brown: glossy leather" style="height: clamp(72px, 10vw, 92px); width: auto; display: block; filter: drop-shadow(0 5px 6px rgba(40,35,20,.28)); transform: rotate(-4deg)">
+</div>
+<p style="margin: 0">In the spirit of our love for the environment, we warmly encourage you to wear something already loved — whether borrowed, thrifted, or rediscovered in your own wardrobe.</p>
+</div>
+</section>
+
+<section id="travel" style="position: relative; padding: 112px 24px; overflow: hidden">
+<img class="leaf hang" src="wedding-media/tropical-hang.webp" width="910" height="735" loading="lazy" alt="">
+<div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Getting here</h2><p style="margin: 8px 0 0; font: italic 400 22px 'Cormorant Garamond', serif; color: #4f5634">Hotel and parking recommendations coming soon.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
+<div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #4f5634"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Flying in</h3><p style="margin: 0">Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.</p></div>
+<div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #8a5a2b"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Book early</h3><p style="margin: 0">The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.</p></div>
+<div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #6e1430"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Getting around</h3><p style="margin: 0">Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Hotel and parking details are on the way.</p></div>
+</div>
+</div>
+</section>
+
+<div class="gal-pin">
+<section id="gallery" style="padding: 40px 0 112px">
+<h2 class="rv" style="margin: 0 24px 44px; text-align: center; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Little moments</h2>
+<div class="reel" role="region" aria-roledescription="carousel" aria-label="Little moments photos">
+<div class="reel-stage">
+<!-- TO ADD A PHOTO: put the file in the photos folder, then replace an "empty" line with
+     <div class="shot"><img src="photos/your-file.jpg" alt="Describe the photo"></div>
+     Copy a whole figure block to add more. Tall and wide photos both work. -->
+<figure><div class="shot" style="aspect-ratio: 3 / 2"><div class="empty">Photo to come</div></div><figcaption>sunday mornings</figcaption></figure>
+<figure><div class="shot" style="aspect-ratio: 3 / 4"><div class="empty">Photo to come</div></div><figcaption>us</figcaption></figure>
+<figure><div class="shot" style="aspect-ratio: 3 / 2"><div class="empty">Photo to come</div></div><figcaption>road trip</figcaption></figure>
+<figure><div class="shot" style="aspect-ratio: 3 / 4"><div class="empty">Photo to come</div></div><figcaption>family</figcaption></figure>
+</div>
+<div class="reel-nav"><button class="prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 22 46" aria-hidden="true"><path d="M20 1 2 23l18 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="reel-count" role="group" aria-label="Choose a photo"></span><button class="next" type="button" aria-label="Next photo"><svg viewBox="0 0 22 46" aria-hidden="true"><path d="M2 1l18 22L2 45" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+</div>
+</section>
+</div>
+
+<section id="rsvp" class="band" style="position: relative; padding: 140px 24px; color: #fbf8ef; text-align: center">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(74,12,32,.72)"></div>
+<div class="rv" style="position: relative; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 14px">
+<h2 style="margin: 0; font: 400 88px/1 'Pinyon Script', cursive">Will you join us?</h2>
+<p style="margin: 0; font: italic 400 24px 'Cormorant Garamond', serif; color: #f3dfd0">We can't wait to celebrate with you.</p>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSdI4q_Nc-jA8AF3ZKgcfnzZ_GgC_kpNpYDjCquaVqD_NnK9og/viewform" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; margin-top: 8px; border-radius: 999px; background: #fbf8ef; color: #4a0c20; text-decoration: none; font: 600 15px Karla, sans-serif">RSVP</a>
+<p style="margin: 0; font-size: 15px; color: #f3dfd0">Please reply for everyone named on your invitation.</p>
+</div>
+</section>
+
+<section id="registry" style="padding: 112px 24px; position: relative; overflow: hidden">
+<img class="fl" src="wedding-media/figs.webp" alt="" style="width: 240px; left: -30px; top: 20px">
+<div class="rv" style="max-width: 640px; margin: 0 auto; text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Registry</h2><p style="margin: 8px 0 0">Details coming soon.</p></div>
+</section>
+
+<section id="faq" style="position: relative; padding: 40px 24px 160px; overflow: hidden">
+<img class="leaf spray" src="wedding-media/tropical-spray.webp" width="704" height="1017" loading="lazy" alt="">
+<img class="leaf corner" src="wedding-media/tropical-corner.webp" width="1181" height="945" loading="lazy" alt="">
+<div class="rv" style="max-width: 760px; margin: 0 auto">
+<h2 style="margin: 0 0 16px; text-align: center; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">A few little details</h2>
+<details><summary>When is the wedding?</summary><p style="margin: 0 0 16px">Friday, November 26, 2027.</p></details>
+<details><summary>Where is the wedding?</summary><p style="margin: 0 0 16px">Secret Gardens Miami, Florida.</p></details>
+<details><summary>Will there be a Thanksgiving gathering?</summary><p style="margin: 0 0 16px">We are considering a gathering on Thursday, November 25. Details will be shared once confirmed.</p></details>
+<details><summary>When should I RSVP?</summary><p style="margin: 0 0 16px">Our RSVP deadline will be announced with the invitations.</p></details>
+</div>
+</section>
+
+<footer class="band" style="position: relative; padding: 120px 24px; text-align: center; color: #fbf8ef">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(28,32,16,.62)"></div>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px">
+<p style="margin: 0; font: 400 80px/1 'Pinyon Script', cursive">N <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: .82em; padding: 0 .06em">&amp;</span> M</p>
+<p style="margin: 0; font: 500 22px 'Cormorant Garamond', serif">Natalia &amp; Martin · 11.26.2027</p>
+</div>
+</footer>
+</div>
+</div>
+<script>
+(() => {
+  const html = document.documentElement, root = document.querySelector('.envelope'), site = document.querySelector('.site'), hero = document.querySelector('.hero');
+  // Keep the hero painting framed the way the card lands on it
+  const box = () => {
+    const held = getComputedStyle(hero).backgroundAttachment === 'fixed';
+    return { W: html.clientWidth, H: held ? innerHeight : hero.offsetHeight };
+  };
+  let width = 0;
+  const fit = () => {
+    if (html.clientWidth === width && matchMedia('(hover:none)').matches) return;  // phone address bar sliding away
+    width = html.clientWidth;
+    const { W, H } = box(); hero.style.backgroundSize = Math.max(W, H * 1.7462) + 'px auto';
+  };
+  fit(); addEventListener('resize', fit);
+  if (!html.classList.contains('env-on')) { root.remove(); return; }
+
+  const v = root.querySelector('.film'), cv = root.querySelector('.paper'), seals = root.querySelector('.seals');
+  const PEEK = 2.9, PULL = 3.2;
+  const MAP = [[0,0,111,120,911,1678],[113,0,111,120,911,1678],[226,0,111,120,911,1678],[339,0,111,120,911,1678],[452,0,112,120,911,1678],[566,0,112,120,911,1678],[680,0,112,120,911,1678],[794,0,112,120,911,1678],[908,0,112,120,911,1678],[1022,0,112,120,911,1678],[1136,0,112,121,911,1677],[1250,0,112,121,911,1677],[1364,0,112,120,911,1678],[1478,0,112,120,911,1678],[0,123,111,120,911,1678],[113,123,111,121,911,1677],[226,123,113,122,910,1676],[341,123,113,122,910,1676],[456,123,114,125,909,1668],[572,123,114,125,909,1668],[688,123,114,126,909,1668],[804,123,114,126,909,1667],[920,123,114,126,909,1667],[1036,123,114,126,909,1667],[1152,123,114,125,908,1666],[1268,123,114,125,908,1666],[1384,123,115,125,908,1664],[0,251,115,125,908,1664],[117,251,115,125,908,1664],[234,251,114,125,909,1664],[350,251,113,125,909,1664],[465,251,113,125,909,1664],[580,251,113,131,910,1659],[695,251,113,131,910,1659],[810,251,113,131,910,1659],[925,251,113,131,910,1659],[1040,251,113,131,910,1659],[1155,251,113,131,910,1659],[1270,251,115,144,908,1646],[1387,251,115,144,908,1646],[0,397,115,145,908,1645],[117,397,116,157,908,1633],[235,397,116,157,908,1633],[353,397,115,177,909,1611],[470,397,115,177,909,1611],[587,397,115,177,909,1611],[704,397,117,213,909,1575],[823,397,117,213,909,1575],[942,397,116,231,909,1557],[1060,397,117,231,909,1557],[1179,397,120,282,909,1506],[1301,397,120,282,909,1506],[1423,397,120,282,909,1506],[0,681,120,362,909,1426],[122,681,120,362,909,1426],[244,681,120,361,909,1426],[366,681,115,104,908,1683],[483,681,115,104,908,1683],[600,681,114,104,909,1683],[716,681,115,105,908,1683],[833,681,115,105,908,1683],[950,681,115,105,908,1683],[1067,681,115,105,908,1683],[1184,681,115,104,908,1683],[1301,681,115,104,908,1683],[1418,681,115,104,908,1683],[0,1045,115,104,908,1683],[117,1045,115,104,908,1683],[234,1045,115,104,908,1683],[351,1045,115,104,908,1683],[468,1045,115,104,908,1683],[585,1045,115,104,908,1683],[702,1045,115,104,908,1683],[819,1045,115,104,908,1683],[936,1045,115,104,908,1683],[1053,1045,115,104,908,1683],[1170,1045,115,104,908,1683],[1287,1045,115,104,908,1683],[1404,1045,115,104,908,1683],[0,1151,115,104,908,1683],[117,1151,115,104,908,1683],[234,1151,115,104,908,1683],[351,1151,115,104,908,1683],[468,1151,115,104,908,1683]];
+  let stage = 'closed', timers = [], raf = 0, over = false;
+  site.inert = true;
+  const go = (s) => { root.classList.replace('s-' + stage, 's-' + s); stage = s; };
+  const later = (ms, f) => timers.push(setTimeout(f, ms));
+  const stop = () => { timers.forEach(clearTimeout); timers = []; cancelAnimationFrame(raf); };
+  const paint = (time) => {
+    const g = cv.getContext('2d'), s = MAP[Math.max(0, Math.min(MAP.length - 1, Math.floor(time * 24 + 0.01)))];
+    g.drawImage(v, 0, 0, 1920, 2880);
+    g.drawImage(seals, s[0], s[1], s[2], s[3], s[4], s[5], s[2], s[3]);
+  };
+  const frame = root.querySelector('.frame'), cardEl = root.querySelector('.card'), pic = cardEl.querySelector('i');
+  const aim = () => {
+    scrollTo(0, 0); width = 0; fit();
+    const { W, H } = box(), f = frame.getBoundingClientRect(), c = cardEl.getBoundingClientRect(), p = pic.getBoundingClientRect();
+    const k = Math.max(W / p.width, H / p.height) * 1.002, ox = f.left + f.width * 0.5, oy = f.top + f.height * 0.1137;
+    const py = p.top - c.height * (0.58 + 1.11);  // closed: down 58%; pulled out: up 111%
+    const x = (W - p.width * k) * 0.62 - ox - k * (p.left - ox), y = (H - p.height * k) / 2 - oy - k * (py - oy);
+    root.style.setProperty('--land', 'translate(' + x + 'px,' + y + 'px) scale(' + k + ')');
+  };
+  const finish = () => {
+    if (over) return; over = true;
+    stop(); v.pause(); site.inert = false;
+    root.style.display = 'block'; root.classList.add('gone'); html.classList.remove('env-on');
+    setTimeout(() => root.remove(), 1200);
+  };
+  const card = () => { stop(); go('card'); later(2500, () => go('zoom')); later(4150, finish); };
+  root.querySelector('.skip').addEventListener('click', finish);
+  root.addEventListener('wheel', (e) => e.preventDefault(), { passive: false });
+  root.querySelector('.opener').addEventListener('click', () => {
+    if (stage !== 'closed' || over) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
+    aim();
+    const frames = 'requestVideoFrameCallback' in v;
+    const onFrame = (now, meta) => { if (over) return; paint(meta.mediaTime); v.requestVideoFrameCallback(onFrame); };
+    v.currentTime = 0;
+    if (frames) v.requestVideoFrameCallback(onFrame);
+    const p = v.play(); if (p && p.catch) p.catch(() => {});
+    go('open');
+    const tick = () => {
+      if (!frames && !v.paused && v.readyState > 1) paint(v.currentTime);
+      if (v.currentTime >= PEEK && stage === 'open') go('peek');
+      if (v.currentTime >= PULL || v.ended) { card(); return; }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    later(9000, finish);  // slow connection: show the site anyway
+  });
+})();
+</script>
+<script>
+(() => {
+  const reel = document.querySelector('.reel'), stage = reel.querySelector('.reel-stage');
+  const figs = [...stage.querySelectorAll('figure')], n = figs.length, count = reel.querySelector('.reel-count');
+  // One dot per photo; tap a dot to jump to it
+  const dots = figs.map((f, i) => { const d = document.createElement('button'); d.type = 'button'; d.className = 'reel-dot'; d.setAttribute('aria-label', 'Photo ' + (i + 1) + ' of ' + n); d.addEventListener('click', () => turn(spot(i))); count.append(d); return d; });
+  let at = 0, was = figs.map(() => null);
+  // Place in the circle, counted from the front photo: -1 is just left, 1 is just right
+  const spot = (i) => { let o = ((i - at) % n + n) % n; return o > n / 2 ? o - n : o; };
+  const draw = (still) => {
+    const w = figs.map((f) => f.offsetWidth), front = w[at];
+    const put = (f, i, o, hide) => {
+      const a = Math.abs(o), d = Math.sign(o), near = w[((at + d) % n + n) % n];
+      let x = 0;
+      if (a === 1) x = front / 2 + w[i] * 0.3;
+      if (a >= 2) x = front / 2 + near * 0.62 + w[i] * 0.2 * (a - 1);
+      f.style.transform = 'translate(-50%,0) translateX(' + d * x + 'px) translateZ(' + -150 * a + 'px) rotateY(' + -d * Math.min(a, 2) * 24 + 'deg)';
+      f.style.opacity = hide || a > 2 ? 0 : 1;
+      f.style.zIndex = 10 - a;
+      f.style.pointerEvents = a > 2 ? 'none' : '';
+    };
+    figs.forEach((f, i) => {
+      const o = spot(i), jumped = was[i] !== null && Math.abs(o - was[i]) > 1;
+      // A photo going round the back slips to the other side unseen, then fades in
+      if (still || jumped) { f.style.transition = 'none'; put(f, i, jumped ? o + Math.sign(o) : o, jumped); f.offsetWidth; f.style.transition = ''; }
+      put(f, i, o);
+      f.className = o === 0 ? 'front' : Math.abs(o) === 1 ? 'side1' : 'side2';
+      f.setAttribute('aria-hidden', o !== 0);
+      was[i] = o;
+    });
+    dots.forEach((d, i) => { d.classList.toggle('on', i === at); d.setAttribute('aria-current', i === at); });
+  };
+  const turn = (by) => { at = ((at + by) % n + n) % n; draw(); };
+  reel.querySelector('.prev').addEventListener('click', () => turn(-1));
+  reel.querySelector('.next').addEventListener('click', () => turn(1));
+  reel.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') turn(-1); if (e.key === 'ArrowRight') turn(1); });
+  // Swipe or drag; tapping a side photo brings it to the front
+  let x0 = null, dragged = false;
+  stage.addEventListener('pointerdown', (e) => { x0 = e.clientX; dragged = false; });
+  addEventListener('pointerup', (e) => {
+    if (x0 === null) return;
+    const dx = e.clientX - x0; x0 = null;
+    if (Math.abs(dx) > 40) { dragged = true; turn(dx < 0 ? 1 : -1); }
+  });
+  addEventListener('pointercancel', () => { x0 = null; });
+  stage.addEventListener('dragstart', (e) => e.preventDefault());
+  figs.forEach((f, i) => f.addEventListener('click', () => { if (dragged) { dragged = false; return; } const o = spot(i); if (o) turn(o); }));
+  figs.forEach((f) => { const im = f.querySelector('img'); if (im && !im.complete) im.addEventListener('load', () => draw(true)); });
+  addEventListener('resize', () => draw(true));
+  draw(true);
+  // The first time the album scrolls into view, it turns to the next photo by itself, so guests see they can flip through
+  let touched = false;
+  ['pointerdown', 'keydown'].forEach((t) => reel.addEventListener(t, () => { touched = true; }));
+  // Sticky album: while the section is pinned, scrolling steps through the photos, holding on each one
+  const pin = document.querySelector('.gal-pin'), gal = document.getElementById('gallery');
+  let lastStep = -1;
+  const fitPin = () => {
+    const navh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--navh')) || 0;
+    // shrink the photos a little if needed so the whole album fits on screen while it is pinned
+    reel.style.removeProperty('--h'); pin.classList.add('on');
+    const stageH = stage.offsetHeight, room = innerHeight - navh - (gal.offsetHeight - stageH);
+    if (room < stageH) reel.style.setProperty('--h', Math.max(0, room) + 'px');
+    const ok = !matchMedia('(prefers-reduced-motion: reduce)').matches && room >= 240;
+    if (!ok) reel.style.removeProperty('--h');
+    pin.classList.toggle('on', ok);
+    pin.style.setProperty('--gh', gal.offsetHeight + 'px'); pin.style.setProperty('--gn', n - 1);
+    return ok;
+  };
+  const step = () => {
+    if (!pin.classList.contains('on')) return;
+    const r = pin.getBoundingClientRect(), span = r.height - gal.offsetHeight;
+    const p = Math.min(1, Math.max(0, (gal.getBoundingClientRect().top - r.top) / span));
+    const k = Math.min(n - 1, Math.floor(p * n));  // equal stretch of scrolling for every photo
+    if (k !== lastStep) { lastStep = k; touched = true; if (k !== at) { at = k; draw(); } }
+  };
+  addEventListener('scroll', step, { passive: true });
+  addEventListener('resize', () => { fitPin(); step(); });
+  addEventListener('load', () => { fitPin(); step(); });
+  if (fitPin()) { step(); return; }
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver((es) => {
+      if (!es.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      setTimeout(() => { if (!touched) turn(1); }, 650);
+    }, { threshold: 0.7 });
+    io.observe(stage);
+  }
+})();
+</script>
+<script>
+/* Scroll story: photos drift faster than the words, botanical layers move at staggered speeds,
+   the love story stems open out toward their photos, and the painted bouquets slide up into place. Nothing fades. */
+(() => {
+  const stag = { spray: 0.14, corner: 0.22, hang: 0.18 };
+  document.querySelectorAll('section:not(#story) .leaf, section:not(#story) .fl').forEach((e, i) => {
+    if (!e.dataset.speed) e.dataset.speed = e.classList.contains('fl') ? (i % 2 ? -0.08 : 0.1) : (stag[[...e.classList].find(c => stag[c])] || 0.16);
+  });
+  const els = [...document.querySelectorAll('[data-speed]')];
+  const ease = t => 1 - Math.pow(1 - t, 3);
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let on = false;
+  let run = () => {
+    on = false;
+    const vh = innerHeight, k = innerWidth < 760 ? 0.5 : 1;
+    for (const e of els) {
+      const r = e.parentElement.getBoundingClientRect();
+      if (r.bottom < -vh || r.top > vh * 2) continue;
+      if (e.classList.contains('plant')) {
+        // drift a little, and swing open from the stem as the moment comes into view
+        e.style.translate = '0 ' + ((r.top + r.height / 2 - vh / 2) * e.dataset.speed * (innerWidth <= 760 ? 0 : k)).toFixed(1) + 'px';
+        const p = ease(Math.min(1, Math.max(0, (vh * 1.05 - r.top) / (vh * 0.95))));
+        const out = e.classList.contains('r') || innerWidth <= 760 ? -1 : 1;
+        e.style.rotate = (out * (innerWidth <= 760 ? 8 : 24) * (1 - p)).toFixed(2) + 'deg';
+        // soft focus pull: sharp near the middle of the screen, a touch soft toward the edges (desktop only)
+        e.style.setProperty('--dof', innerWidth > 760 ? Math.min(0.7, Math.abs(r.top + r.height / 2 - vh / 2) / vh * 1.1).toFixed(2) + 'px' : '0px');
+        continue;
+      }
+      let c;
+      if (e.classList.contains('leaf')) {
+        // bouquets slide in from their edge and settle once the section edge reaches them
+        c = e.classList.contains('hang') ? -Math.max(0, r.top - vh * 0.2) : Math.max(0, r.bottom - vh);
+      } else c = e.parentElement.tagName === 'SECTION' ? r.top : r.top + r.height / 2 - vh / 2;
+      e.style.translate = '0 ' + (c * e.dataset.speed * k).toFixed(1) + 'px';
+    }
+  };
+  const head = document.querySelector('#story .head'), line = document.querySelector('.line'), fill = line.querySelector('.fill'), beats = [...line.querySelectorAll('.beat')];
+  const rope = () => {
+    const mid = innerHeight / 2, top = line.getBoundingClientRect().top;
+    fill.style.height = Math.max(0, Math.min(line.offsetHeight - 20, mid - top - 10)) + 'px';
+    // "Our love story" stays a moment once it reaches the top, then softly lifts away; it comes back on the way up
+    const st = document.getElementById('story').getBoundingClientRect().top;
+    // leave before anything reaches it: as soon as the first words or photo come within 60px of the heading
+    const hb = head.getBoundingClientRect().bottom, first = Math.min(...beats.slice(0, 1).flatMap(b => [...b.querySelectorAll('.tell, .snap')].map(e => e.getBoundingClientRect().top)));
+    head.classList.toggle('away', -st > 40 && first < hb + 60);
+    for (const b of beats) { const r = b.getBoundingClientRect(); b.classList.toggle('lit', r.top + r.height / 2 <= mid); }
+  };
+  const run0 = run; run = () => { run0(); rope(); };
+  addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(run); } }, { passive: true });
+  addEventListener('resize', run); run();
+})();
+</script>
+<script src="wedding-media/js/lenis.min.js"></script>
+<script>
+/* Smooth, gliding scroll like a single long story, plus hero depth. Off for reduced motion. */
+(() => {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const html = document.documentElement, hero = document.querySelector('.hero');
+  const words = hero.querySelector(':scope > div:last-child'), leaves = [];
+  if (window.Lenis) {
+    const lenis = new Lenis({ lerp: 0.09, anchors: { offset: 0 }, smoothWheel: true });
+    window.lenis = lenis;
+    // keep Lenis in step with the real page: lazy images grow the page, and the browser may restore an old scroll spot
+    const fit = () => lenis.resize();
+    addEventListener('load', fit); addEventListener('pageshow', fit);
+    new ResizeObserver(fit).observe(document.body);
+    document.querySelectorAll('img').forEach(i => i.complete || i.addEventListener('load', fit, { once: true }));
+    const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf);
+    // Gentle section magnet: when you stop scrolling close to the start of a new section, it eases the last few
+    // steps so the section settles under the menu. Only within a short reach, so it never feels stuck.
+    const tops = [...document.querySelectorAll('#story, #schedule, #garden, #attire, #travel, .gal-pin, #rsvp, #registry, #faq')];
+    let rest, settling = false;
+    lenis.on('scroll', () => {
+      clearTimeout(rest);
+      if (settling) return;
+      rest = setTimeout(() => {
+        const navh = parseFloat(getComputedStyle(html).getPropertyValue('--navh')) || 0, reach = innerHeight * 0.14;
+        let best = null;
+        for (const s of tops) { const d = s.getBoundingClientRect().top - navh; if (Math.abs(d) > 2 && Math.abs(d) < reach && (!best || Math.abs(d) < Math.abs(best))) best = d; }
+        if (best === null) return;
+        settling = true;
+        lenis.scrollTo(lenis.scroll + best, { duration: 0.8, easing: (t) => 1 - Math.pow(1 - t, 3), onComplete: () => { settling = false; } });
+        setTimeout(() => { settling = false; }, 1000);
+      }, 180);
+    });
+    const sync = () => html.classList.contains('env-on') ? lenis.stop() : lenis.start();
+    new MutationObserver(sync).observe(html, { attributes: true, attributeFilter: ['class'] }); sync();
+  }
+  let on = false;
+  const depth = () => {
+    on = false;
+    const y = scrollY, h = hero.offsetHeight;
+    if (y > h * 1.2) return;
+    const p = Math.min(1, y / h);
+    words.style.translate = '0 ' + (y * 0.38).toFixed(1) + 'px';
+    leaves.forEach((e, i) => {
+      e.style.translate = '0 ' + (-y * (innerWidth <= 760 ? 0.1 : 0.28)).toFixed(1) + 'px';
+      e.style.rotate = ((i ? 1 : -1) * -10 * p).toFixed(2) + 'deg';  // the stems open a little as you leave the hero
+    });
+  };
+  addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(depth); } }, { passive: true });
+  depth();
+})();
+</script>
+<script>
+(() => {
+  const nav = document.querySelector('.nav'), hero = document.querySelector('.hero'), root = document.documentElement;
+  const line = document.createElement('i'); line.className = 'nav-line'; line.setAttribute('aria-hidden', 'true'); nav.append(line);
+  const secs = [...document.querySelectorAll('section[id]')].filter((s) => nav.querySelector('a[href="#' + s.id + '"]'));
+  const link = (k) => nav.querySelector('a[href="#' + secs[k].id + '"]');
+  const ease = (t) => t * t * (3 - 2 * t);
+  let shown = -1, on = false;
+  const place = () => {
+    on = false;
+    const nh = nav.offsetHeight; root.style.setProperty('--navh', nh + 'px'); root.style.setProperty('--headh', document.querySelector('#story .head').offsetHeight + 'px');
+    nav.classList.toggle('solid', hero.getBoundingClientRect().bottom < nh + 40);
+    const probe = innerHeight * 0.35, zone = innerHeight * 0.45;
+    const tops = secs.map((s) => s.getBoundingClientRect().top - probe);
+    let i = -1; tops.forEach((t, k) => { if (t <= 0) i = k; });
+    if (i < 0) { line.style.opacity = 0; nav.querySelectorAll('[aria-current]').forEach((a) => a.removeAttribute('aria-current')); shown = -1; return; }
+    const a = link(i); let x = a.offsetLeft, w = a.offsetWidth, y = a.offsetTop + a.offsetHeight;
+    if (i + 1 < secs.length) {  // slide toward the next section's link as it comes up the screen
+      const t = ease(1 - Math.min(1, Math.max(0, tops[i + 1] / zone)));
+      if (t > 0) { const b = link(i + 1); x += (b.offsetLeft - x) * t; w += (b.offsetWidth - w) * t; y += (b.offsetTop + b.offsetHeight - y) * t; }
+    }
+    line.style.opacity = 1; line.style.width = w + 'px'; line.style.transform = 'translate(' + x + 'px,' + (y + 3) + 'px)';
+    if (i !== shown) {
+      shown = i; nav.querySelectorAll('a').forEach((l) => l === a ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current'));
+      if (nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+    }
+  };
+  addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(place); } }, { passive: true });
+  addEventListener('resize', place); addEventListener('load', place); place();
+})();
+</script>
+</body>
+</html>
