@@ -133,3 +133,6 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .guide .credits summary{cursor:pointer;width:fit-content;min-height:32px;display:flex;align-items:center}
 .guide .credits ul{list-style:none;margin:8px 0 0;padding:0;columns:3 240px;column-gap:32px}.guide .credits li{margin:0 0 4px;break-inside:avoid}
 .guide .credits a{color:inherit}.guide .credits span::before{content:"· "}.guide .credits span::after{content:" ·"}.guide .credits p{margin:10px 0 0}
+.guide .credits li:last-child span::after{content:none}
+.guide .credits summary{list-style:none}.guide .credits summary::-webkit-details-marker{display:none}
+.guide .credits summary::before{content:"▸";margin-right:6px;transition:transform .2s}.guide .credits[open] summary::before{transform:rotate(90deg)}
