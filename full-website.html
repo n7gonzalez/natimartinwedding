@@ -287,6 +287,9 @@ details{border-bottom:1px solid #d9d0b4}
 .gal-pin.on>#gallery{padding:24px 0 28px!important;position:sticky;top:calc(var(--navh,0px) + (100vh - var(--navh,0px) - var(--gh,100vh)) / 2)}
 .reel-dot.on::before{opacity:.85}
 .reel-dot:hover::before{background:rgba(110,20,48,.35)}
+/* long captions may take two lines on phones */
+.reel figcaption{width:max-content;max-width:calc(100vw - 36px);white-space:normal;text-align:center;text-wrap:balance}
+@media (max-width:760px){.reel figcaption{font-size:22px;top:calc(100% + 16px)}.reel-nav{margin-top:82px!important}}
 .reel-dot.on:hover::before{background:#6e1430}
 .reel-dot:focus-visible{outline:2px solid #6e1430;border-radius:4px}
 @media (prefers-reduced-motion:reduce){.reel figure,.reel .shot::after,.reel figcaption{transition:none}}
@@ -441,32 +444,32 @@ details{border-bottom:1px solid #d9d0b4}
 <!-- TO ADD A PHOTO: put the file in photos/gallery, copy any figure line below, and change the file name, width, height and alt (description).
      For a caption, add <figcaption>your words</figcaption> just before </figure>. Tall and wide photos both work. -->
 <figure><div class="shot"><img src="photos/gallery/the-lift.webp" width="1138" height="1000" loading="lazy" alt="Martin lifting Natalia off her feet in a kiss between two palm trees, with the San Diego skyline behind them"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/balloon.webp" width="778" height="1000" loading="lazy" alt="Natalia and Martin smiling under a colorful hot air balloon"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/mountain-kiss.webp" width="763" height="1000" loading="lazy" alt="Martin kissing Natalia on the cheek in front of a rocky mountain peak"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/umbrella.webp" width="922" height="1000" loading="lazy" alt="Natalia and Martin smiling in warm light under a patio umbrella"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/red-rock-climb.webp" width="1333" height="1000" loading="lazy" alt="Natalia and Martin laughing while belaying on red desert rock"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/sparkler.webp" width="911" height="1000" loading="lazy" alt="Natalia and Martin cheek to cheek behind a chocolate cake with a tall sparkler"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/beach-embrace.webp" width="800" height="1000" loading="lazy" alt="Natalia and Martin holding each other by the ocean under big clouds"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/boardwalk-group.webp" width="784" height="1000" loading="lazy" alt="Natalia and Martin with five others on a mountain boardwalk"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/sunset-kiss.webp" width="869" height="1000" loading="lazy" alt="Natalia and Martin kissing on a balcony at sunset"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/joshua-tree-race.webp" width="897" height="1000" loading="lazy" alt="Natalia and Martin in matching Joshua Tree race shirts at sunrise"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/snowy-sign.webp" width="759" height="1000" loading="lazy" alt="Martin and Natalia in snow gear posing under an icy trail sign"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/the-proposal.webp" width="1000" height="1000" loading="lazy" alt="Martin on one knee holding out the ring while Natalia covers her face in surprise"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/bike-ride.webp" width="933" height="1000" loading="lazy" alt="Natalia and Martin beside a pond at dusk on a bike ride"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/trail-kiss.webp" width="800" height="1000" loading="lazy" alt="Natalia and Martin kissing on a green trail above the ocean"></div></figure>
+<figure><div class="shot"><img src="photos/gallery/balloon.webp" width="778" height="1000" loading="lazy" alt="Natalia and Martin smiling under a colorful hot air balloon"></div><figcaption>Hot air balloon over San Diego</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/mountain-kiss.webp" width="763" height="1000" loading="lazy" alt="Martin kissing Natalia on the cheek in front of a rocky mountain peak"></div><figcaption>Glacier National Park</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/umbrella.webp" width="922" height="1000" loading="lazy" alt="Natalia and Martin smiling in warm light under a patio umbrella"></div><figcaption>Rosarito, Mexico</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/red-rock-climb.webp" width="1333" height="1000" loading="lazy" alt="Natalia and Martin laughing while belaying on red desert rock"></div><figcaption>Rock climbing in Red Rocks, Nevada</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/sparkler.webp" width="911" height="1000" loading="lazy" alt="Natalia and Martin cheek to cheek behind a chocolate cake with a tall sparkler"></div><figcaption>1-year anniversary in Ensenada, Mexico</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/beach-embrace.webp" width="800" height="1000" loading="lazy" alt="Natalia and Martin holding each other by the ocean under big clouds"></div><figcaption>Miami Beach time</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/boardwalk-group.webp" width="784" height="1000" loading="lazy" alt="Natalia and Martin with five others on a mountain boardwalk"></div><figcaption>Eseverri family at Glacier National Park</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/sunset-kiss.webp" width="869" height="1000" loading="lazy" alt="Natalia and Martin kissing on a balcony at sunset"></div><figcaption>Surprise engagement party</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/joshua-tree-race.webp" width="897" height="1000" loading="lazy" alt="Natalia and Martin in matching Joshua Tree race shirts at sunrise"></div><figcaption>Joshua Tree National Park half marathon</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/snowy-sign.webp" width="759" height="1000" loading="lazy" alt="Martin and Natalia in snow gear posing under an icy trail sign"></div><figcaption>Snowboarding in Mammoth, CA</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/the-proposal.webp" width="1000" height="1000" loading="lazy" alt="Martin on one knee holding out the ring while Natalia covers her face in surprise"></div><figcaption>Proposal on Coronado Island</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/bike-ride.webp" width="933" height="1000" loading="lazy" alt="Natalia and Martin beside a pond at dusk on a bike ride"></div><figcaption>Bike ride in Mission Hills</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/trail-kiss.webp" width="800" height="1000" loading="lazy" alt="Natalia and Martin kissing on a green trail above the ocean"></div><figcaption>Big Sur, CA</figcaption></figure>
 <figure><div class="shot"><img loading="lazy" src="photos/climbing-gym-wall.jpg" width="1000" height="1000" alt="Natalia and Martin at their climbing gym"></div><figcaption>climbing buddies</figcaption></figure>
-<figure><div class="shot"><img src="photos/gallery/ocean-view.webp" width="1097" height="1000" loading="lazy" alt="Natalia and Martin leaning close on a deck above the sparkling ocean"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/morning-glories.webp" width="849" height="1000" loading="lazy" alt="Natalia with a purple flower in her hair beside Martin, in front of a wall of morning glories"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/coast-friends.webp" width="1050" height="1000" loading="lazy" alt="Natalia and Martin with four friends on a green coastline"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/graduation.webp" width="752" height="1000" loading="lazy" alt="Martin with Natalia in her doctoral cap and gown"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/alpine-garden.webp" width="945" height="1000" loading="lazy" alt="Natalia and Martin hugging in a mountain garden"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/ridge-cuddle.webp" width="864" height="1000" loading="lazy" alt="Natalia leaning in to Martin on a high mountain ridge"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/sunflowers.webp" width="786" height="1000" loading="lazy" alt="Martin kissing Natalia on the cheek as she holds a vase of sunflowers"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/ridge-group.webp" width="980" height="1000" loading="lazy" alt="Natalia and Martin with three others on a windy mountain pass"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/mountain-hug.webp" width="916" height="1000" loading="lazy" alt="Natalia smiling over Martin’s shoulder in a big hug"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/bouquet-skyline.webp" width="848" height="1000" loading="lazy" alt="Natalia and Martin holding each other with a bouquet across the water from San Diego"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/the-ring.webp" width="1242" height="1000" loading="lazy" alt="Natalia showing off her ring with a shout of joy while Martin laughs, across the water from San Diego"></div></figure>
-<figure><div class="shot"><img src="photos/gallery/miami.webp" width="834" height="1000" loading="lazy" alt="Natalia and Martin smiling by the turquoise water in Miami"></div><figcaption>Miami date</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/ocean-view.webp" width="1097" height="1000" loading="lazy" alt="Natalia and Martin leaning close on a deck above the sparkling ocean"></div><figcaption>Couples trip to Rosarito, Mexico</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/morning-glories.webp" width="849" height="1000" loading="lazy" alt="Natalia with a purple flower in her hair beside Martin, in front of a wall of morning glories"></div><figcaption>Twinning!</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/coast-friends.webp" width="1050" height="1000" loading="lazy" alt="Natalia and Martin with four friends on a green coastline"></div><figcaption>Big Sur with friends</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/graduation.webp" width="752" height="1000" loading="lazy" alt="Martin with Natalia in her doctoral cap and gown"></div><figcaption>Nati’s PhD graduation!</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/alpine-garden.webp" width="945" height="1000" loading="lazy" alt="Natalia and Martin hugging in a mountain garden"></div><figcaption>Colorado hiking</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/ridge-cuddle.webp" width="864" height="1000" loading="lazy" alt="Natalia leaning in to Martin on a high mountain ridge"></div><figcaption>Mountain peak in Glacier National Park</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/sunflowers.webp" width="786" height="1000" loading="lazy" alt="Martin kissing Natalia on the cheek as she holds a vase of sunflowers"></div><figcaption>Nati defended her thesis</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/ridge-group.webp" width="980" height="1000" loading="lazy" alt="Natalia and Martin with three others on a windy mountain pass"></div><figcaption>Eseverri family hike</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/mountain-hug.webp" width="916" height="1000" loading="lazy" alt="Natalia smiling over Martin’s shoulder in a big hug"></div><figcaption>Hugging on the mountaintop</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/bouquet-skyline.webp" width="848" height="1000" loading="lazy" alt="Natalia and Martin holding each other with a bouquet across the water from San Diego"></div><figcaption>Coronado Island engagement</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/the-ring.webp" width="1242" height="1000" loading="lazy" alt="Natalia showing off her ring with a shout of joy while Martin laughs, across the water from San Diego"></div><figcaption>She was excited, if you can’t tell</figcaption></figure>
+<figure><div class="shot"><img src="photos/gallery/miami.webp" width="834" height="1000" loading="lazy" alt="Natalia and Martin smiling by the turquoise water in Miami"></div><figcaption>first date</figcaption></figure>
 </div>
 <div class="reel-nav"><button class="prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 22 46" aria-hidden="true"><path d="M20 1 2 23l18 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><span class="reel-count" role="group" aria-label="Choose a photo"></span><button class="next" type="button" aria-label="Next photo"><svg viewBox="0 0 22 46" aria-hidden="true"><path d="M2 1l18 22L2 45" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
 </div>

@@ -232,7 +232,34 @@ Secret Gardens is in Homestead, well south of the city, so plan on a rental car 
 ### 8. Little moments (`#gallery`)
 
 - Heading: **Little moments**
-- A revolving album of 27 photos, in `photos/gallery/` (plus `photos/climbing-gym-wall.jpg`). It turns by itself every few seconds; guests can also swipe, use the arrows, or tap a dot. Two photos have captions: *climbing buddies* and *Miami date*.
+- A revolving album of 27 photos, in `photos/gallery/` (plus `photos/climbing-gym-wall.jpg`). It turns by itself every few seconds; guests can also swipe, use the arrows, or tap a dot. Captions, in order:
+  1. (no caption yet) — `the-lift`
+  2. Hot air balloon over San Diego — `balloon`
+  3. Glacier National Park — `mountain-kiss`
+  4. Rosarito, Mexico — `umbrella`
+  5. Rock climbing in Red Rocks, Nevada — `red-rock-climb`
+  6. 1-year anniversary in Ensenada, Mexico — `sparkler`
+  7. Miami Beach time — `beach-embrace`
+  8. Eseverri family at Glacier National Park — `boardwalk-group`
+  9. Surprise engagement party — `sunset-kiss`
+  10. Joshua Tree National Park half marathon — `joshua-tree-race`
+  11. Snowboarding in Mammoth, CA — `snowy-sign`
+  12. Proposal on Coronado Island — `the-proposal`
+  13. Bike ride in Mission Hills — `bike-ride`
+  14. Big Sur, CA — `trail-kiss`
+  15. climbing buddies — `climbing-gym-wall`
+  16. Couples trip to Rosarito, Mexico — `ocean-view`
+  17. Twinning! — `morning-glories`
+  18. Big Sur with friends — `coast-friends`
+  19. Nati’s PhD graduation! — `graduation`
+  20. Colorado hiking — `alpine-garden`
+  21. Mountain peak in Glacier National Park — `ridge-cuddle`
+  22. Nati defended her thesis — `sunflowers`
+  23. Eseverri family hike — `ridge-group`
+  24. Hugging on the mountaintop — `mountain-hug`
+  25. Coronado Island engagement — `bouquet-skyline`
+  26. She was excited, if you can’t tell — `the-ring`
+  27. first date — `miami`
 
 ### 9. Will you join us? (`#rsvp`)
 
