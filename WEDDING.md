@@ -82,8 +82,9 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 
 #### 7. Getting here (`#travel`)
 - [x] Tips: Flying in · Book early · Getting around
-- [ ] Hotel, accommodation and parking recommendations
-- [ ] **Broken:** Intro still says "coming soon" — sits above the three filled-in tips
+- [x] Hotel card: Hampton Inn Miami Dadeland, distances, map button
+- [ ] Room block: booking link, rate, nights and book-by date (search `ROOM_BLOCK` in `full-website.html`)
+- [ ] Parking recommendations
 
 #### 8. Little moments (`#gallery`)
 - [x] Gallery photos: 27 added
@@ -218,7 +219,13 @@ Link: Add to calendar (`wedding.ics`)
 ### 7. Getting here (`#travel`)
 
 - Heading: **Getting here**
-- Intro: Travel, accommodation and parking recommendations coming soon.
+- Intro: Where to stay, and how to find us
+
+**Where to stay: Hampton Inn Miami Dadeland**
+8200 SW 70th Ave, Miami, Florida 33143
+We’re reserving a block of rooms here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.
+Group rate, nights, book-by date and booking link: coming soon (fill in `ROOM_BLOCK` in `full-website.html`).
+From the hotel: Secret Gardens 18 miles, about 50 min · MIA 12 miles, about 30 min · Metrorail Dadeland North 10 min walk · Dadeland Mall 10 min walk · Fairchild 4 miles, about 15 min · Vizcaya 8 miles, about 30 min
 
 **Flying in**
 Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.
@@ -227,7 +234,7 @@ Miami International (MIA) is the closest major airport, about an hour's drive no
 The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.
 
 **Getting around**
-Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Hotel and parking details are on the way.
+Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Parking details are on the way.
 
 ### 8. Little moments (`#gallery`)
 

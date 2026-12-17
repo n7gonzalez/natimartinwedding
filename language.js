@@ -127,7 +127,22 @@
 
     // Travel
     "Getting here": "Cómo llegar",
-    "Hotel and parking recommendations coming soon.": "Pronto compartiremos recomendaciones de hoteles y estacionamiento.",
+    "Where to stay, and how to find us": "Dónde quedarse y cómo encontrarnos",
+    "Where to stay": "Dónde quedarse",
+    "We’re reserving a block of rooms here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.":
+      "Estamos reservando un grupo de habitaciones aquí para nuestros invitados. El desayuno caliente, el estacionamiento y el wifi son gratis, y hay piscina al aire libre.",
+    "Our group rate": "Nuestra tarifa de grupo",
+    "Nights at this rate": "Noches con esta tarifa",
+    "Book by": "Reservar hasta el",
+    "Coming soon": "Próximamente",
+    "Booking link coming soon": "Pronto: enlace para reservar",
+    "Book a room": "Reservar habitación",
+    "See it on a map": "Ver en el mapa",
+    "From the hotel": "Desde el hotel",
+    "Miami airport (MIA)": "Aeropuerto de Miami (MIA)",
+    "Metrorail, Dadeland North": "Metrorail, estación Dadeland North",
+    "Drive times are for a weekday afternoon, so leave extra time on the holiday weekend. The Metrorail also reaches the airport, Vizcaya and downtown Miami.":
+      "Los tiempos en carro son de una tarde entre semana, así que salgan con tiempo de sobra durante el fin de semana festivo. El Metrorail también llega al aeropuerto, a Vizcaya y al centro de Miami.",
     "Flying in": "En avión",
     "Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.":
       "El Aeropuerto Internacional de Miami (MIA) es el aeropuerto principal más cercano, a una hora en carro al norte de Homestead. El de Fort Lauderdale (FLL) queda un poco más lejos, pero suele ser más económico.",
@@ -135,8 +150,8 @@
     "The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.":
       "La boda es el día después de Acción de Gracias (Thanksgiving), uno de los fines de semana con más viajeros del año. Reserven vuelos y habitaciones lo antes posible.",
     "Getting around": "Cómo moverse",
-    "Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Hotel and parking details are on the way.":
-      "Secret Gardens está en Homestead, bastante al sur de la ciudad, así que cuenten con alquilar un carro o usar Uber o Lyft. Pronto daremos detalles de hoteles y estacionamiento.",
+    "Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Parking details are on the way.":
+      "Secret Gardens está en Homestead, bastante al sur de la ciudad, así que cuenten con alquilar un carro o usar Uber o Lyft. Pronto daremos detalles del estacionamiento.",
 
     // Gallery
     "Little moments": "Pequeños momentos",
@@ -237,7 +252,10 @@
     "Choose a photo": "Elegir una foto"
   };
   // Photo dates (month.day.year becomes day.month.year), times and the gallery dots follow a pattern
-  const PATTERNS = [[/^(\d\d)\.(\d\d)\.(\d\d)$/, '$2.$1.$3'], [/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
+  const MONTHS = { January: 'enero', February: 'febrero', March: 'marzo', April: 'abril', May: 'mayo', June: 'junio', July: 'julio', August: 'agosto', September: 'septiembre', October: 'octubre', November: 'noviembre', December: 'diciembre' };
+  const DATES = new RegExp('^(' + Object.keys(MONTHS).join('|') + ') (\\d+)(?:\\s*[–-]\\s*(?:(' + Object.keys(MONTHS).join('|') + ') )?(\\d+))?, (\\d{4})$');
+  const PATTERNS = [[DATES, (x, m, d, m2, d2, y) => d + (!d2 ? '' : m2 ? ' de ' + MONTHS[m] + ' al ' + d2 : '–' + d2) + ' de ' + MONTHS[m2 || m] + ' de ' + y],
+    [/^(\S+) per night$/, '$1 por noche'], [/^(\d+) miles, about (\d+) min$/, '$1 millas, unos $2 min'], [/^(\d+) min walk$/, '$1 min a pie'], [/^(\d\d)\.(\d\d)\.(\d\d)$/, '$2.$1.$3'], [/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
 
   const html = document.documentElement, KEY = 'wedding-language';
   const spanish = (t, node) => {

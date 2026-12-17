@@ -166,6 +166,22 @@ details{border-bottom:1px solid #d9d0b4}
 #travel{padding-top:220px!important}#travel .leaf{width:230px;right:-20px}
 #faq{padding-bottom:270px!important}#faq .spray{width:150px;bottom:-20px}#faq .corner{width:260px;right:-60px;bottom:-35px}
 }
+/* Getting here: the hotel card */
+.stay{display:grid;grid-template-columns:1.1fr 1fr;gap:40px 56px;padding:36px;background:#fbf8ef;border-radius:6px;border-top:4px solid #6e1430}
+.stay h3{margin:0;font:500 36px/1.1 'Cormorant Garamond',serif;color:#3b3022}
+.stay h4{margin:0 0 6px;font:italic 400 24px/1.2 'Cormorant Garamond',serif;color:#8a5a2b}
+.stay p{margin:0}.stay-main{display:flex;flex-direction:column;gap:16px}.stay-main h4{margin-bottom:-10px}
+.stay dl{margin:0}.stay dl div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:10px 0;border-bottom:1px solid #ded6bb}
+.stay dt{color:#3b3022}.stay dd{margin:0;flex:none;max-width:58%;text-wrap:balance;text-align:right;font-weight:600;color:#4f5634}
+.stay .deal{border-top:1px solid #ded6bb}.stay .deal dd{color:#6e1430}.stay .deal dd.soon{font-weight:400;font-style:italic;color:#6b6a4c}
+.stay .note{margin-top:12px;font-size:14px;color:#6b6a4c}
+.stay-go{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.stay-go>*{display:inline-flex;align-items:center;min-height:48px;box-sizing:border-box;padding:0 26px;border-radius:999px;border:1px solid #4f5634;font:600 15px Karla,sans-serif;text-decoration:none}
+.stay-go .book{background:#6e1430;border-color:#6e1430;color:#fbf8ef}.stay-go .book:hover{background:#4a0c20}
+.stay-go span.book{background:none;border:1px dashed #b9ad86;color:#6b6a4c}.stay-go span.book:hover{background:none}
+.stay-go .map{color:#4f5634}.stay-go .map:hover{background:#4f5634;color:#fbf8ef}
+@media (max-width:860px){.stay{grid-template-columns:1fr;gap:32px;padding:28px 24px}}
+@media (max-width:480px){.stay dl:not(.deal) dd{max-width:7.2em}}
 /* A day of love: the schedule */
 .day,.evening ol{list-style:none;margin:0;padding:0}
 .day{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px}
@@ -430,11 +446,56 @@ details{border-bottom:1px solid #d9d0b4}
 <section id="travel" style="position: relative; padding: 112px 24px; overflow: hidden">
 <img class="leaf hang" src="wedding-media/tropical-hang.webp" width="910" height="735" loading="lazy" alt="">
 <div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
-<div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Getting here</h2><p style="margin: 8px 0 0; font: italic 400 22px 'Cormorant Garamond', serif; color: #4f5634">Hotel and parking recommendations coming soon.</p></div>
+<div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Getting here</h2><p style="margin: 8px 0 0; font: italic 400 22px 'Cormorant Garamond', serif; color: #4f5634">Where to stay, and how to find us</p></div>
+<div class="stay rv">
+<div class="stay-main">
+<h4>Where to stay</h4>
+<h3>Hampton Inn Miami Dadeland</h3>
+<p>8200 SW 70th Ave, Miami, Florida 33143</p>
+<p>We’re reserving a block of rooms here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.</p>
+<dl class="deal">
+<div><dt>Our group rate</dt><dd id="stay-rate"></dd></div>
+<div><dt>Nights at this rate</dt><dd id="stay-nights"></dd></div>
+<div><dt>Book by</dt><dd id="stay-by"></dd></div>
+</dl>
+<div class="stay-go"><span class="book" id="stay-book">Booking link coming soon</span><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Hampton+Inn+Miami+Dadeland&amp;query_place_id=ChIJCVU1gb3H2YgR7y9nKN_tEuc" target="_blank" rel="noopener">See it on a map</a></div>
+</div>
+<div>
+<h4>From the hotel</h4>
+<dl>
+<div><dt>Secret Gardens Miami</dt><dd>18 miles, about 50 min</dd></div>
+<div><dt>Miami airport (MIA)</dt><dd>12 miles, about 30 min</dd></div>
+<div><dt>Metrorail, Dadeland North</dt><dd>10 min walk</dd></div>
+<div><dt>Dadeland Mall</dt><dd>10 min walk</dd></div>
+<div><dt>Fairchild Tropical Garden</dt><dd>4 miles, about 15 min</dd></div>
+<div><dt>Vizcaya Museum &amp; Gardens</dt><dd>8 miles, about 30 min</dd></div>
+</dl>
+<p class="note">Drive times are for a weekday afternoon, so leave extra time on the holiday weekend. The Metrorail also reaches the airport, Vizcaya and downtown Miami.</p>
+</div>
+</div>
+<script>
+/* ===== HOTEL ROOM BLOCK: FILL THIS IN =====
+   Type between the quotes. Anything left empty shows "Coming soon" on the website.
+   Write dates in English like the examples; the Spanish version is made for you. */
+(() => {
+  const ROOM_BLOCK = {
+    link:   '',   // the booking link from the hotel, e.g. 'https://www.hilton.com/...'
+    rate:   '',   // price per night, e.g. '$100'
+    nights: '',   // dates guests can stay at that rate, e.g. 'November 1–5, 2027'
+    bookBy: ''    // last day to book at that rate, e.g. 'October 1, 2027'
+  };
+  const put = (id, text) => { const e = document.getElementById(id); e.textContent = text.trim() || 'Coming soon'; e.classList.toggle('soon', !text.trim()); };
+  put('stay-rate', ROOM_BLOCK.rate && ROOM_BLOCK.rate + ' per night'); put('stay-nights', ROOM_BLOCK.nights); put('stay-by', ROOM_BLOCK.bookBy);
+  if (/^https:\/\//.test(ROOM_BLOCK.link.trim())) {
+    const a = document.createElement('a'); a.className = 'book'; a.href = ROOM_BLOCK.link.trim(); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Book a room';
+    document.getElementById('stay-book').replaceWith(a);
+  }
+})();
+</script>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
 <div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #4f5634"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Flying in</h3><p style="margin: 0">Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.</p></div>
 <div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #8a5a2b"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Book early</h3><p style="margin: 0">The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.</p></div>
-<div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #6e1430"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Getting around</h3><p style="margin: 0">Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Hotel and parking details are on the way.</p></div>
+<div class="rv" style="padding: 28px; background: #fbf8ef; border-radius: 6px; border-top: 4px solid #6e1430"><h3 style="margin: 0 0 8px; font: 500 28px 'Cormorant Garamond', serif; color: #3b3022">Getting around</h3><p style="margin: 0">Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Parking details are on the way.</p></div>
 </div>
 </div>
 </section>
@@ -515,7 +576,7 @@ details{border-bottom:1px solid #d9d0b4}
 </footer>
 </div>
 </div>
-<script src="language.js?v=5"></script>
+<script src="language.js?v=6"></script>
 <script>
 (() => {
   const html = document.documentElement, root = document.querySelector('.envelope'), site = document.querySelector('.site'), hero = document.querySelector('.hero');
