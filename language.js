@@ -27,9 +27,9 @@
 
     // Menu
     "Wedding": "Boda",
-    "Our Story": "Nuestra historia",
+    "Our Story": "Nuestra Historia",
     "Schedule": "Programa",
-    "The Garden": "El jardín",
+    "The Garden": "El Jardín",
     "What to Wear": "Vestimenta",
     "Travel": "Viaje",
     "Gallery": "Galería",
