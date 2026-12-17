@@ -194,8 +194,8 @@
       "El trolley no funciona los domingos ni el Día de Acción de Gracias.",
     "Website":
       "Sitio web",
-    "The Barnacle, a historic house with a red tile roof in Coconut Grove":
-      "The Barnacle, una casa histórica con techo de tejas rojas en Coconut Grove",
+    "People strolling and sitting under umbrellas and a tall shady tree at CocoWalk in Coconut Grove":
+      "Gente paseando y sentada bajo sombrillas y un árbol alto en CocoWalk, en Coconut Grove",
     "Coconut Grove station, about 13 min":
       "Estación Coconut Grove, unos 13 min",
     "A bayside village with sidewalk cafes, boutiques, CocoWalk, Peacock Park and Dinner Key Marina. It’s about a mile from the station by free trolley or rideshare.":
