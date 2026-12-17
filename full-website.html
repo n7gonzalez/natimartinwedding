@@ -35,6 +35,21 @@ details{border-bottom:1px solid #d9d0b4}
 #attire .fl{width:82px!important;left:50%!important;margin-left:-41px}
 #registry .fl{width:170px!important;left:-14px!important;top:0!important}
 }
+/* Tropical leaves: monstera and palm fronds at the edges, always behind the words */
+.leaf{position:absolute;pointer-events:none;height:auto}
+#story>div,#garden>div,#travel>div,#faq>div{position:relative;z-index:1}
+#story .leaf{width:min(27vw,430px);left:0;bottom:0;transform:scaleX(-1)}
+#garden .bunch{width:min(44vw,640px);right:-110px;bottom:-230px;transform:rotate(-8deg)}
+#garden .frond{width:min(22vw,330px);left:0;bottom:0;transform:scaleX(-1)}
+#travel .leaf{width:min(34vw,500px);right:-150px;top:-30px;transform:rotate(-62deg)}
+#faq .frond{width:min(19vw,290px);right:0;bottom:0}
+#faq .bunch{width:min(34vw,500px);left:-170px;bottom:-150px;transform:scaleX(-1) rotate(-10deg)}
+@media (max-width:1100px){
+#story{padding-bottom:250px!important}#story .leaf{width:190px}
+#garden{padding-bottom:270px!important}#garden .bunch{width:370px;right:-70px;bottom:-110px}#garden .frond{width:150px}
+#travel{padding-top:220px!important}#travel .leaf{width:250px;right:-70px;top:-50px}
+#faq{padding-bottom:270px!important}#faq .frond{width:155px}#faq .bunch{width:290px;left:-90px;bottom:-80px}
+}
 /* Envelope intro (same as the Save the Date) */
 .envelope{display:none;position:fixed;inset:0;z-index:100;overflow:hidden;background:#e9e4d9;touch-action:none}
 .env-on .envelope{display:block}
@@ -150,6 +165,7 @@ details{border-bottom:1px solid #d9d0b4}
 
 <section id="story" style="position: relative; padding: 112px 24px; overflow: hidden">
 <img class="fl" src="wedding-media/olive-branch.webp" alt="" style="width: 300px; right: -40px; top: 40px; opacity: .9">
+<img class="leaf frond" src="wedding-media/palm-fronds.webp" width="640" height="987" loading="lazy" alt="">
 <div style="max-width: 1080px; margin: 0 auto">
 <div class="rv" style="text-align: center">
 <h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Our love story</h2>
@@ -204,6 +220,8 @@ details{border-bottom:1px solid #d9d0b4}
 </section>
 
 <section id="garden" style="position: relative; padding: 120px 24px; overflow: hidden">
+<img class="leaf frond" src="wedding-media/palm-fronds.webp" width="640" height="987" loading="lazy" alt="">
+<img class="leaf bunch" src="wedding-media/monstera.webp" width="980" height="957" loading="lazy" alt="">
 <div style="max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 56px; align-items: center">
 <img class="rv" src="wedding-media/garden-swans.jpg" alt="Two white swans in a palm-lined pond at Secret Gardens Miami" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border: 10px solid #fbf8ef; box-shadow: 0 18px 40px rgba(40,44,20,.18); transform: rotate(1.5deg)">
 <div class="rv" style="display: flex; flex-direction: column; gap: 16px">
@@ -233,7 +251,8 @@ details{border-bottom:1px solid #d9d0b4}
 </div>
 </section>
 
-<section id="travel" style="padding: 112px 24px">
+<section id="travel" style="position: relative; padding: 112px 24px; overflow: hidden">
+<img class="leaf bunch" src="wedding-media/monstera.webp" width="980" height="957" loading="lazy" alt="">
 <div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 <div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Getting here</h2><p style="margin: 8px 0 0; font: italic 400 22px 'Cormorant Garamond', serif; color: #4f5634">Hotel and parking recommendations coming soon.</p></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px">
@@ -275,7 +294,9 @@ details{border-bottom:1px solid #d9d0b4}
 <div class="rv" style="max-width: 640px; margin: 0 auto; text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Registry</h2><p style="margin: 8px 0 0">Details coming soon.</p></div>
 </section>
 
-<section id="faq" style="padding: 40px 24px 120px">
+<section id="faq" style="position: relative; padding: 40px 24px 160px; overflow: hidden">
+<img class="leaf bunch" src="wedding-media/monstera.webp" width="980" height="957" loading="lazy" alt="">
+<img class="leaf frond" src="wedding-media/palm-fronds.webp" width="640" height="987" loading="lazy" alt="">
 <div class="rv" style="max-width: 760px; margin: 0 auto">
 <h2 style="margin: 0 0 16px; text-align: center; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">A few little details</h2>
 <details><summary>When is the wedding?</summary><p style="margin: 0 0 16px">Friday, November 26, 2027.</p></details>
