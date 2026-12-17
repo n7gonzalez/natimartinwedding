@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Natalia and Martin//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-2027-11-26@natimartinwedding.com
+DTSTAMP:20261216T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Natalia & Martin's wedding
+LOCATION:Secret Gardens Miami\, 14450 SW 248th St\, Homestead\, FL 33032
+DESCRIPTION:Save the date. Formal invitation to follow.
+URL:https://www.natimartinwedding.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
