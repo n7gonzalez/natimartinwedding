@@ -733,6 +733,7 @@ details{border-bottom:1px solid #d9d0b4}
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const html = document.documentElement, hero = document.querySelector('.hero');
   const words = hero.querySelector(':scope > div:last-child'), leaves = [];
+  const cue = hero.querySelector('.cue');
   if (window.Lenis) {
     const lenis = new Lenis({ lerp: 0.09, anchors: { offset: 0 }, smoothWheel: true });
     window.lenis = lenis;
@@ -769,6 +770,11 @@ details{border-bottom:1px solid #d9d0b4}
     if (y > h * 1.2) return;
     const p = Math.min(1, y / h);
     words.style.translate = '0 ' + (y * 0.38).toFixed(1) + 'px';
+    // the words soften and fade as you scroll away (left empty at the top so the envelope can still hide them)
+    const f = Math.min(1, y / (h * 0.45));
+    words.style.opacity = f > 0 ? (1 - f).toFixed(3) : ''; words.style.transition = f > 0 ? 'none' : '';
+    words.style.filter = f > 0.01 ? 'blur(' + (f * 6).toFixed(2) + 'px)' : '';
+    if (cue) { const c = Math.min(1, y / 140); cue.style.opacity = c > 0 ? (1 - c).toFixed(3) : ''; cue.style.transition = c > 0 ? 'opacity .15s' : ''; cue.style.pointerEvents = c > .9 ? 'none' : ''; }
     leaves.forEach((e, i) => {
       e.style.translate = '0 ' + (-y * (innerWidth <= 760 ? 0.1 : 0.28)).toFixed(1) + 'px';
       e.style.rotate = ((i ? 1 : -1) * -10 * p).toFixed(2) + 'deg';  // the stems open a little as you leave the hero
