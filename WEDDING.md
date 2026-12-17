@@ -130,7 +130,7 @@ The site has an opening screen (the envelope), then one long page of sections in
 
 ### Menu
 
-Home · Our story · Schedule · The Garden · What to wear · Travel · FAQs · RSVP
+Home · Our Story · Schedule · The Garden · What to Wear · Travel · FAQs · RSVP
 
 (Gallery and Registry are on the page but not in the menu.)
 
