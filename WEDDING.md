@@ -346,6 +346,8 @@ The first 10 pins, as they appeared on December 15, 2026. Images are linked from
 | Path | What it is |
 |---|---|
 | `index.html` | The whole site (styles, text and scripts in one file) |
+| `language.js` | The English/Español switch and every Spanish translation. When you change English words in a page, change them here too, or that line shows in English to Spanish readers |
+| `wedding-es.ics` | The calendar file in Spanish |
 | `CNAME` | Points GitHub Pages at www.natimartinwedding.com |
 | `assets/swan-garden.jpg` | Venue photo |
 | `assets/florida-landscape.jpg`, `assets/art-moss.jpg`, `assets/petal-paper.jpg` | Background textures and paintings |

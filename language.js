@@ -1,0 +1,272 @@
+/* English / Español
+   Both pages (index.html and full-website.html) use this file. The English words live in the pages;
+   their Spanish (Latin American) versions live in the list below, as  "English": "Español".
+   IMPORTANT: if you change English words in a page, change the same words here too.
+   Anything that has no match here simply stays in English.
+   Share a link that opens in Spanish by adding ?lang=es to the address. */
+(() => {
+  const ES = {
+    // Envelope (both pages)
+    "open me": "ábreme",
+    "A letter for you, from": "Una carta para ti, de parte de",
+    "Skip animation": "Saltar animación",
+    "Open the envelope": "Abrir el sobre",
+
+    // Save the Date
+    "Save the date": "Reserva la fecha",
+    "11 · 26 · 2027": "26 · 11 · 2027",
+    "Friday, November 26, 2027": "Viernes, 26 de noviembre de 2027",
+    "Countdown": "Cuenta regresiva",
+    "days": "días",
+    "hours": "horas",
+    "minutes": "minutos",
+    "Formal invitation to follow": "Pronto recibirás la invitación formal",
+    "Share your address": "Envíanos tu dirección",
+    "Add to calendar": "Agregar al calendario",
+    "Replay the envelope": "Ver el sobre otra vez",
+
+    // Menu
+    "Wedding": "Boda",
+    "Our Story": "Nuestra historia",
+    "Schedule": "Programa",
+    "The Garden": "El jardín",
+    "What to Wear": "Vestimenta",
+    "Travel": "Viaje",
+    "Gallery": "Galería",
+    "Registry": "Regalos",
+    "FAQs": "Preguntas",
+    "RSVP": "Confirmar",
+    "RSVP button": "Confirmar asistencia",  // the buttons that open the RSVP form
+
+    // Top of the page
+    "We're getting married": "¡Nos casamos!",
+    "Friday, November 26, 2027 · Secret Gardens Miami": "Viernes, 26 de noviembre de 2027 · Secret Gardens Miami",
+    "See the schedule": "Ver el programa",
+
+    // Our love story
+    "Our love story": "Nuestra historia de amor",
+    "Photo to come": "Foto próximamente",
+    "Missed connection": "Tan cerca y tan lejos",
+    "Natalia and Martin both studied mechanical engineering at the University of Florida, Martin from 2015 to 2020 and Natalia from 2016 to 2021. They walked the same halls for years without ever sharing a class, but Martin noticed her all along. Eventually they connected on social media, and for the next six years a string of lighthearted messages kept them in each other’s orbit.":
+      "Natalia y Martin estudiaron ingeniería mecánica en la Universidad de Florida: Martin, de 2015 a 2020, y Natalia, de 2016 a 2021. Durante años caminaron por los mismos pasillos sin compartir ni una sola clase, aunque Martin siempre se fijó en ella. Con el tiempo se conectaron por las redes sociales y, durante los seis años siguientes, un ir y venir de mensajes alegres los mantuvo cerca el uno del otro.",
+    "go gators!": "go gators!",
+    "November 11, 2022": "11 de noviembre de 2022",
+    "Martin’s first time in San Diego": "La primera vez de Martin en San Diego",
+    "In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.":
+      "En 2021, Natalia se mudó al oeste para empezar su doctorado en UC San Diego. Un año después, Martin regresaba a casa desde Taiwán e hizo una parada en la ciudad para ver a unos viejos amigos. Llevaba años admirando las fotos que Natalia publicaba de San Diego, así que le escribió para pedirle recomendaciones. Ella le mandó la lista de sus lugares favoritos y luego se ofreció a mostrárselos ella misma. Al día siguiente pasaron doce horas de ensueño paseando de un lugar a otro. La conexión fue inmediata, y pronto se dieron cuenta de todo lo que tenían en común.",
+    "first meet up": "primer encuentro",
+    "December 2022": "Diciembre de 2022",
+    "The first date": "La primera cita",
+    "From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.":
+      "Desde entonces, casi no pasó un día sin que se escribieran. Cuando las fiestas de fin de año los llevaron a los dos de vuelta a casa, en Miami, por fin tuvieron su primera cita de verdad: un día romántico en patineta junto al agua, con buena comida y risas sin fin.",
+    "Miami date": "cita en Miami",
+    "Five hours apart": "A cinco horas de distancia",
+    "The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.":
+      "El año nuevo llevó a Martin a Phoenix, para ayudar a construir desde cero la fábrica de 4 nm de TSMC, y a Natalia de regreso a San Diego, para continuar su doctorado. Los separaban cinco horas de desierto, y cada mes uno de los dos, o ambos, las manejaban con gusto. Juntos armaron el nuevo apartamento de Martin, acamparon bajo las estrellas en Joshua Tree y convirtieron cada visita en una aventura. En algún punto del camino, Martin se enamoró también de San Diego.",
+    "Arizona fun": "aventuras en Arizona",
+    "March 2024": "Marzo de 2024",
+    "No more goodbyes": "No más despedidas",
+    "With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their local climbing gym. They spent the next year on the wall side by side, growing stronger together.":
+      "Con el corazón ya en San Diego, Martin hizo las maletas y se fue tras él. Natalia lo ayudó a instalarse en un nuevo apartamento, convenientemente cerca del gimnasio de escalada. Pasaron el año siguiente escalando lado a lado, haciéndose más fuertes juntos.",
+    "climbing buddies": "compañeros de escalada",
+    "February 11, 2026": "11 de febrero de 2026",
+    "Back where it all began": "Donde todo comenzó",
+    "A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!":
+      "Poco más de tres años después de que empezara su historia de amor, Martin llevó a Natalia de vuelta a la isla de Coronado, al mismo lugar donde se dieron su primer beso. Allí, con San Diego al otro lado del agua, le pidió que se casara con él. ¡Y ella dijo que SÍ!",
+    "engaged!": "¡comprometidos!",
+    "November 26, 2027": "26 de noviembre de 2027",
+    "The big day!": "¡El gran día!",
+    "And now, our favorite chapter yet. We can’t wait to celebrate with you at Secret Gardens Miami.":
+      "Y ahora, nuestro capítulo favorito hasta hoy. No vemos la hora de celebrar con ustedes en Secret Gardens Miami.",
+    "see you there ♥": "allá los esperamos ♥",
+
+    // Schedule
+    "A day of love": "Un día de amor",
+    "Arrival": "Llegada",
+    "Leave your keys with the valet, wander the gardens, say hello to the swans and find a seat.":
+      "Dejen sus llaves con el valet, paseen por los jardines, saluden a los cisnes y busquen su asiento.",
+    "Ceremony": "Ceremonia",
+    "Thirty minutes, two vows and one kiss, in the last golden light of the day.":
+      "Treinta minutos, dos votos y un beso, con la última luz dorada del día.",
+    "Cocktail hour": "Hora del cóctel",
+    "Sunset over the water, signature drinks and passed bites.": "Atardecer sobre el agua, cócteles de la casa y bocaditos.",
+    "Reception": "Recepción",
+    "Dinner, toasts and dancing until 10:30.": "Cena, brindis y baile hasta las 10:30.",
+    "The reception": "La recepción",
+    "Grand entrance & first dance": "Gran entrada y primer baile",
+    "Dinner is served": "La cena está servida",
+    "Toasts": "Brindis",
+    "Dance floor opens": "Se abre la pista de baile",
+    "Cake & dessert": "Torta y postres",
+    "Last dance & farewell": "Último baile y despedida",
+    "Times may shift a little as we finalize the day.": "Los horarios pueden cambiar un poco mientras afinamos los detalles.",
+
+    // The garden
+    "Meet us in the garden": "Nos vemos en el jardín",
+    "Photo:": "Foto:",
+    "Directions": "Cómo llegar",
+
+    // What to wear
+    "What to wear": "Qué ponerse",
+    "The dress code is": "El código de vestimenta es",
+    "garden party formal": "formal para fiesta en el jardín",
+    "attire.": ".",
+    "Although you may wear whatever formal attire you feel comfortable in, we especially welcome earthy tones such as these:":
+      "Pueden venir con la ropa formal con la que se sientan más cómodos, pero nos encantaría ver tonos tierra como estos:",
+    "In the spirit of our love for the environment, we warmly encourage you to wear something already loved — whether borrowed, thrifted, or rediscovered in your own wardrobe.":
+      "Por nuestro amor al medio ambiente, los animamos con mucho cariño a usar algo que ya haya sido querido: prestado, de segunda mano o redescubierto en su propio clóset.",
+
+    // Travel
+    "Getting here": "Cómo llegar",
+    "Hotel and parking recommendations coming soon.": "Pronto compartiremos recomendaciones de hoteles y estacionamiento.",
+    "Flying in": "En avión",
+    "Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.":
+      "El Aeropuerto Internacional de Miami (MIA) es el aeropuerto principal más cercano, a una hora en carro al norte de Homestead. El de Fort Lauderdale (FLL) queda un poco más lejos, pero suele ser más económico.",
+    "Book early": "Reserven con tiempo",
+    "The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.":
+      "La boda es el día después de Acción de Gracias (Thanksgiving), uno de los fines de semana con más viajeros del año. Reserven vuelos y habitaciones lo antes posible.",
+    "Getting around": "Cómo moverse",
+    "Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Hotel and parking details are on the way.":
+      "Secret Gardens está en Homestead, bastante al sur de la ciudad, así que cuenten con alquilar un carro o usar Uber o Lyft. Pronto daremos detalles de hoteles y estacionamiento.",
+
+    // Gallery
+    "Little moments": "Pequeños momentos",
+    "sunday mornings": "domingos por la mañana",
+    "us": "nosotros",
+    "road trip": "viaje por carretera",
+    "family": "familia",
+
+    // RSVP, registry, questions
+    "Will you join us?": "¿Nos acompañan?",
+    "We can't wait to celebrate with you.": "No vemos la hora de celebrar con ustedes.",
+    "Please reply for everyone named on your invitation.": "Por favor, respondan por todas las personas nombradas en su invitación.",
+    "Details coming soon.": "Más detalles pronto.",
+    "A few little details": "Algunos detallitos",
+    "When is the wedding?": "¿Cuándo es la boda?",
+    "Friday, November 26, 2027.": "El viernes 26 de noviembre de 2027.",
+    "Where is the wedding?": "¿Dónde es la boda?",
+    "Secret Gardens Miami, Florida.": "En Secret Gardens Miami, Florida.",
+    "Will there be a Thanksgiving gathering?": "¿Habrá una reunión de Acción de Gracias?",
+    "We are considering a gathering on Thursday, November 25. Details will be shared once confirmed.":
+      "Estamos pensando en reunirnos el jueves 25 de noviembre. Compartiremos los detalles cuando esté confirmado.",
+    "When should I RSVP?": "¿Cuándo debo confirmar mi asistencia?",
+    "Our RSVP deadline will be announced with the invitations.": "Anunciaremos la fecha límite para confirmar junto con las invitaciones.",
+    "Natalia & Martin · 11.26.2027": "Natalia & Martin · 26.11.2027",
+
+    // Browser tab, and descriptions read aloud to blind guests
+    "Natalia & Martin | November 26, 2027": "Natalia & Martin | 26 de noviembre de 2027",
+    "Martin in a suit, with a thought bubble above him of Natalia in her graduation gown beside the University of Florida Mechanical and Aerospace Engineering sign":
+      "Martin de traje, pensando en Natalia con su toga de graduación junto al letrero de Ingeniería Mecánica y Aeroespacial de la Universidad de Florida",
+    "Martin smiling and making a peace sign at a seaside lunch in San Diego": "Martin sonriendo y haciendo el signo de la paz en un almuerzo frente al mar en San Diego",
+    "Natalia and Martin smiling by the turquoise water in Miami": "Natalia y Martin sonriendo junto al agua turquesa en Miami",
+    "Natalia and Martin kneeling on their snowboards on a sunny, snowy slope": "Natalia y Martin arrodillados en sus tablas de snowboard en una pista nevada y soleada",
+    "Natalia and Martin at their climbing gym": "Natalia y Martin en su gimnasio de escalada",
+    "Martin on one knee proposing to Natalia across the water from the San Diego skyline": "Martin de rodillas pidiéndole matrimonio a Natalia frente a San Diego, al otro lado del agua",
+    "The ceremony space at Secret Gardens Miami from above: a white aisle leading to a deck by the water, surrounded by palms":
+      "El lugar de la ceremonia en Secret Gardens Miami desde arriba: un pasillo blanco que lleva a una plataforma junto al agua, rodeada de palmeras",
+    "Green: lily pad": "Verde: hoja de nenúfar",
+    "Sage: painted leaf": "Verde salvia: hoja pintada",
+    "Dusty blue: glossy glazed drop": "Azul grisáceo: gota esmaltada",
+    "Mauve: lavender wax seal": "Malva: sello de cera lavanda",
+    "Burnt orange: cracked amber": "Naranja quemado: ámbar agrietado",
+    "Deep red: cherries": "Rojo intenso: cerezas",
+    "Dark brown: glossy leather": "Marrón oscuro: cuero brillante",
+    "Little moments photos": "Fotos de pequeños momentos",
+    "Previous photo": "Foto anterior",
+    "Next photo": "Foto siguiente",
+    "Choose a photo": "Elegir una foto"
+  };
+  // Times and the gallery dots follow a pattern
+  const PATTERNS = [[/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
+
+  const html = document.documentElement, KEY = 'wedding-language';
+  const spanish = (t, node) => {
+    let k = t.replace(/\s+/g, ' ').trim();
+    if (k === 'RSVP' && node && node.parentNode && /forms/.test(node.parentNode.href)) k = 'RSVP button';
+    if (Object.prototype.hasOwnProperty.call(ES, k)) return t.replace(/^(\s*)[\s\S]*?(\s*)$/, (m, a, b) => (ES[k] === '.' ? '' : a) + ES[k] + b);
+    for (const [re, to] of PATTERNS) if (re.test(k)) return k.replace(re, to);
+    return t;
+  };
+  const was = new Map();  // the English original of every piece of text
+  const ATTRS = ['alt', 'aria-label'];
+  const apply = (lang) => {
+    html.lang = lang;
+    const pick = (node, name, get, set) => {
+      let o = was.get(node); if (!o) was.set(node, o = {});
+      if (!(name in o)) o[name] = get();
+      const to = lang === 'es' ? spanish(o[name], node) : o[name];
+      if (get() !== to) set(to);
+    };
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, (n) => n.data.trim() && !n.parentNode.closest('script,style,.lang,[data-count]') ? 1 : 2);
+    for (let n; (n = walk.nextNode());) pick(n, 'text', () => n.data, (v) => { n.data = v; });
+    for (const a of ATTRS) document.querySelectorAll('[' + a + ']').forEach((e) => { if (e.getAttribute(a)) pick(e, a, () => e.getAttribute(a), (v) => e.setAttribute(a, v)); });
+    pick(document, 'title', () => document.title, (v) => { document.title = v; });
+    document.querySelectorAll('a[href^="wedding"][href$=".ics"]').forEach((e) => e.setAttribute('href', lang === 'es' ? 'wedding-es.ics' : 'wedding.ics'));
+    document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', b.lang === lang));
+  };
+
+  // The switch, top right
+  const style = document.createElement('style');
+  style.textContent = `
+.lang{position:fixed;top:20px;right:20px;z-index:110;display:flex;align-items:center;padding:0 8px;border:1px solid rgba(58,74,34,.45);border-radius:999px;background:rgba(251,248,239,.7);color:#3a4a22;transition:opacity .5s}
+.lang button{min-height:44px;padding:0 10px;border:0;background:none;color:inherit;font:400 14px/1 Karla,sans-serif;cursor:pointer;opacity:.8}
+.lang button[aria-pressed=true]{font-weight:600;opacity:1;text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px}
+.lang button:hover{opacity:1}.lang button:focus-visible{outline:2px solid currentColor;outline-offset:-4px;border-radius:999px}
+.lang button+button::before{content:"";position:absolute;width:1px;height:14px;margin-left:-10px;background:currentColor;opacity:.45}
+.lang b{font-weight:inherit}.lang .short{display:none}
+.s-open~.lang,.s-peek~.lang,.s-card~.lang,.s-zoom~.lang,.s-done~.lang,.s-open>.lang,.s-peek>.lang,.s-card>.lang,.s-zoom>.lang{opacity:0;pointer-events:none;visibility:hidden}
+.root>.lang{position:absolute}
+.root.s-done>.lang{top:calc(clamp(14px,2.2vw,32px) + 14px);right:calc(clamp(14px,2.2vw,32px) + 14px);border-color:rgba(251,248,239,.5);background:rgba(30,34,18,.45);color:#fbf8ef}
+html:not(.env-on) .lang.in-menu{z-index:51;top:0;right:0;height:var(--navh,60px);padding:4px 14px 0 8px;box-sizing:border-box;border:0;border-radius:0;background:none;color:#fbf8ef;transition:opacity .5s,background .45s}
+html:not(.env-on) .in-menu .long{display:none}html:not(.env-on) .in-menu .short{display:inline}
+html:not(.env-on) .in-menu button{font-family:'DM Sans',system-ui,sans-serif;text-shadow:0 1px 8px rgba(20,24,10,.35)}
+@media (min-width:761px){.hero>nav.nav{padding-left:112px!important;padding-right:112px!important}html:not(.env-on) .lang.in-menu{height:56px;padding-top:2px}}
+@media (max-width:760px){
+.hero>nav.nav{right:96px}
+html:not(.env-on) .lang.in-menu{width:96px;justify-content:center;padding:4px 6px 0}
+html:not(.env-on) .in-menu::before{content:"";position:absolute;left:0;top:30%;bottom:22%;width:1px;background:rgba(251,248,239,.35)}
+.nav.solid{box-shadow:none}
+html.menu-solid:not(.env-on) .lang.in-menu{background:rgba(40,46,24,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+}
+html[lang=es] #rsvp h2{font-size:min(88px,16vw)!important}
+@media (max-width:760px){
+.root.s-done>.lang{top:calc(clamp(14px,2.2vw,32px) + 6px);right:calc(clamp(14px,2.2vw,32px) + 6px);padding:0 4px;border-color:transparent;background:none}
+.root.s-done>.lang .long{display:none}.root.s-done>.lang .short{display:inline}.root.s-done>.lang button{min-height:40px}
+}
+@media (max-width:760px) and (max-height:650px){.root .std .words{padding-top:62px!important}}
+@media print{.lang{display:none}}`;
+  document.head.append(style);
+  const bar = document.createElement('div');
+  bar.className = 'lang'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Language / Idioma');
+  bar.innerHTML = '<button type="button" lang="en" aria-label="English"><b class="long">English</b><b class="short">EN</b></button><button type="button" lang="es" aria-label="Español"><b class="long">Español</b><b class="short">ES</b></button>';
+  const menu = document.querySelector('.hero>.nav');
+  if (menu) {
+    bar.classList.add('in-menu'); document.querySelector('.site').after(bar);
+    const tint = () => html.classList.toggle('menu-solid', menu.classList.contains('solid'));
+    new MutationObserver(tint).observe(menu, { attributes: true, attributeFilter: ['class'] });
+  } else document.querySelector('.root').append(bar);
+
+  bar.addEventListener('click', (e) => {
+    const b = e.target.closest('button'); if (!b || b.lang === html.lang) return;
+    // Keep the guest at the same place in the page, since Spanish runs a little longer
+    const spot = [...document.querySelectorAll('section[id]>*, section[id] li, section[id] h2')].find((x) => x.getBoundingClientRect().top >= 60);
+    const top = spot && spot.getBoundingClientRect().top, moved = scrollY > 40;
+    apply(b.lang);
+    try { localStorage.setItem(KEY, b.lang); } catch {}
+    dispatchEvent(new Event('resize'));
+    if (moved && spot) scrollBy({ top: spot.getBoundingClientRect().top - top, behavior: 'instant' });
+  });
+
+  let start = new URLSearchParams(location.search).get('lang');
+  if (start === 'es' || start === 'en') { try { localStorage.setItem(KEY, start); } catch {} }
+  else { try { start = localStorage.getItem(KEY); } catch {} }
+  start = start === 'es' ? 'es' : 'en';
+  apply(start);
+  document.addEventListener('DOMContentLoaded', () => apply(html.lang));  // also the parts other scripts add
+
+  window.untranslated = () => {  // type untranslated() in the console to list words with no Spanish yet
+    const out = new Set();
+    was.forEach((o) => Object.values(o).forEach((t) => { if (/[a-z]{2}/i.test(t) && spanish(t) === t) out.add(t.replace(/\s+/g, ' ').trim()); }));
+    return [...out];
+  };
+})();
