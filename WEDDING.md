@@ -196,7 +196,7 @@ Thirty minutes, two vows and one kiss, in the last golden light of the day.
 Sunset over the water, signature drinks and passed bites.
 
 **6:00 pm · Reception**
-Dinner, toasts and dancing until ten.
+Dinner, toasts and dancing until 10:30.
 
 The reception:
 
@@ -205,7 +205,7 @@ The reception:
 - 7:10 · Toasts
 - 7:30 · Dance floor opens
 - 8:30 · Cake & dessert
-- 9:50 · Last dance & farewell
+- 10:20 · Last dance & farewell
 
 Note: Times may shift a little as we finalize the day.
 Link: Add to calendar (`wedding.ics`)
