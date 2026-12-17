@@ -14,7 +14,7 @@
 const HOTELS = [
   {
     name: 'Hampton Inn Miami Dadeland', show: true, photo: 'photos/hotels/hampton-inn.webp', photoAlt: 'The front of the Hampton Inn Miami Dadeland, with its covered entrance and palm trees', photoCredit: ['Hilton', 'https://www.hilton.com/en/hotels/miadlhx-hampton-miami-dadeland/gallery/'], google: '4.2',
-    link: '', rate: '$189', total: '$213.57', nights: '', bookBy: 'November 11, 2027',
+    link: '', rate: '$189', total: '$213.57', nights: 'November 25–27, 2027', bookBy: 'November 11, 2027',
 
     address: '8200 SW 70th Ave, Miami, FL 33143',
     about: 'Good value, with an outdoor pool.',
