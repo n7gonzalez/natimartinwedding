@@ -53,6 +53,31 @@ section[id]{scroll-margin-top:calc(var(--navh,60px) - 1px)}
 #story .head::after{content:none!important}
 #story .head-bg{display:none!important;position:absolute;left:0;right:0;top:0;bottom:-46px;z-index:-1;clip-path:inset(0);-webkit-mask-image:linear-gradient(#000 calc(100% - 46px),transparent);mask-image:linear-gradient(#000 calc(100% - 46px),transparent);pointer-events:none}
 .beat::before{border-color:#ece6d6!important}
+/* Language hearts, top right of the menu */
+.lang{position:fixed;top:12px;right:clamp(10px,2.4vw,28px);z-index:51;display:flex;gap:6px;transition:opacity 1.3s ease .5s}
+.env-on .lang{opacity:0;pointer-events:none}
+.lang button{all:unset;cursor:pointer;box-sizing:border-box;width:46px;height:42px;display:grid;place-items:center;padding-bottom:5px;font:700 10.5px/1 'DM Sans',system-ui,sans-serif;letter-spacing:.08em;color:#fbf8ef;-webkit-font-smoothing:antialiased;color:rgba(251,248,239,.62);background:none 50% 50%/contain no-repeat;transition:color .25s,transform .2s}
+.lang button:hover{transform:scale(1.08)}
+.lang button:focus-visible{outline:2px solid #e3c48f;outline-offset:2px;border-radius:8px}
+.lang button[aria-pressed=true]{color:#fbf8ef;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 20.5s-8.3-5-10.3-10.1C.4 6.1 3 2 7 2c2.2 0 4 1.2 5 3 1-1.8 2.8-3 5-3 4 0 6.6 4.1 5.3 8.4C20.3 15.5 12 20.5 12 20.5z' fill='none' stroke='%23e3c48f' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E");animation:langbeat .7s ease-out 1}
+@keyframes langbeat{0%{transform:scale(1)}18%{transform:scale(1.28)}34%{transform:scale(.96)}52%{transform:scale(1.2)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){.lang button[aria-pressed=true]{animation:none}}
+.hero>nav.nav{padding-right:130px!important;padding-left:130px!important}
+@media (max-width:760px){.hero>nav.nav{padding-left:20px!important;padding-right:118px!important}.lang{top:0;right:0;height:var(--navh,54px);align-items:center;gap:2px;padding:0 8px 0 30px;background:linear-gradient(90deg,rgba(28,32,16,0),rgba(28,32,16,.45) 28px)}.nav.solid+.lang{background:linear-gradient(90deg,rgba(60,65,44,0),rgb(60,65,44) 28px)}.lang button{width:42px;height:38px;font-size:9.5px}}
+/* Hearts instead of circles on the love story line */
+.beat::before{width:25px!important;height:23px!important;margin:-12px 0 0 -12.5px!important;border:0!important;border-radius:0!important;box-shadow:none!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 20.5s-8.3-5-10.3-10.1C.4 6.1 3 2 7 2c2.2 0 4 1.2 5 3 1-1.8 2.8-3 5-3 4 0 6.6 4.1 5.3 8.4C20.3 15.5 12 20.5 12 20.5z' fill='%23f3eedd' stroke='%23b9ad86' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 50% 50%/contain no-repeat!important}
+.beat.lit::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 20.5s-8.3-5-10.3-10.1C.4 6.1 3 2 7 2c2.2 0 4 1.2 5 3 1-1.8 2.8-3 5-3 4 0 6.6 4.1 5.3 8.4C20.3 15.5 12 20.5 12 20.5z' fill='%236e1430' stroke='%23f3eedd' stroke-width='1.4' stroke-linejoin='round'/%3E%3C/svg%3E") 50% 50%/contain no-repeat!important;filter:drop-shadow(0 0 .5px #b9ad86);animation:heartbeat .7s ease-out 1}
+@keyframes heartbeat{0%{transform:scale(1)}18%{transform:scale(1.55)}34%{transform:scale(1.1)}52%{transform:scale(1.45)}100%{transform:scale(1.25)}}
+@media (prefers-reduced-motion:reduce){.beat.lit::before{animation:none}}
+.rope i{width:2px!important;margin-left:-1px!important}.fill{width:2px!important;margin-left:-1px!important}
+/* Hearts travel: no marker until the first heart is reached, then a solid heart rides the line and every heart it passes becomes a small red bullet */
+.beat::before{width:50px!important;height:46px!important;margin:-23px 0 0 -25px!important}
+.beat.lit::before{width:11px!important;height:11px!important;margin:-5.5px 0 0 -5.5px!important;border-radius:50%!important;background:#6e1430!important;box-shadow:0 0 0 2px #f3eedd!important;filter:none;animation:none;transform:none}
+.rope i::after{width:52px;height:48px;margin:-24px 0 0 -26px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 20.5s-8.3-5-10.3-10.1C.4 6.1 3 2 7 2c2.2 0 4 1.2 5 3 1-1.8 2.8-3 5-3 4 0 6.6 4.1 5.3 8.4C20.3 15.5 12 20.5 12 20.5z' fill='%236e1430' stroke='%23f3eedd' stroke-width='1.1' stroke-linejoin='round'/%3E%3C/svg%3E") 50% 50%/contain no-repeat;filter:drop-shadow(0 3px 6px rgba(110,20,48,.28));opacity:0;transform:scale(.3);transition:opacity .3s ease,transform .4s cubic-bezier(.3,1.6,.5,1)}
+.line.go .rope i::after{opacity:1;transform:scale(1)}
+.line.go .rope i.thump::after{animation:langbeat .7s ease-out 1}
+@media (prefers-reduced-motion:reduce){.line.go .rope i.thump::after{animation:none}}
+@media (max-width:760px){.beat::before{width:30px!important;height:28px!important;margin:-14px 0 0 -15px!important}.beat.lit::before{width:9px!important;height:9px!important;margin:-4.5px 0 0 -4.5px!important}.rope i::after{width:32px;height:30px;margin:-15px 0 0 -16px}}
 /* Real tropical stems reach in from the screen edge on the photo side of each moment and tuck behind the polaroid, never into the words */
 #story .beat>.plant{--w:clamp(420px,44vw,700px);--edge:calc((min(1080px,100vw - 48px) - 100vw) / 2);--vis:calc((-1 * var(--edge) + 190px) * 1.13);position:absolute;top:74%;z-index:0;width:var(--w);height:auto;pointer-events:none;filter:blur(var(--dof,0px)) drop-shadow(0 12px 16px rgba(40,46,24,.2))}
 #story .beat>.plant.r{right:calc(var(--edge) + min(-6px,var(--vis) - var(--w)));transform-origin:100% var(--oy,50%);transform:translateY(-50%) rotate(var(--rot,0deg))}
@@ -288,6 +313,7 @@ details{border-bottom:1px solid #d9d0b4}
 <nav class="nav" aria-label="Wedding" style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; padding: 24px 24px 0; font: 600 15px Karla, sans-serif">
 <a href="#story">Our Story</a><a href="#schedule">Schedule</a><a href="#garden">The Garden</a><a href="#attire">What to Wear</a><a href="#travel">Travel</a><a href="#gallery">Gallery</a><a href="#registry">Registry</a><a href="#faq">FAQs</a><a href="#rsvp">RSVP</a>
 </nav>
+<div class="lang" role="group" aria-label="Language"><button type="button" lang="en" aria-pressed="true">ENG</button><button type="button" lang="es" aria-pressed="false">ESP</button></div>
 <div style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 0 24px 9vh">
 <p style="margin: 0 0 -4px; font: 400 clamp(30px, 3.4vw, 42px)/1.2 'Pinyon Script', cursive; color: #efe6c8">We're getting married</p>
 <h1 style="margin: 0; font: 400 clamp(72px, 11vw, 150px)/1 'Pinyon Script', cursive; text-shadow: 0 2px 30px rgba(20,24,10,.5)">Natalia <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: .82em; padding: 0 .06em">&amp;</span> Martin</h1>
@@ -678,7 +704,7 @@ details{border-bottom:1px solid #d9d0b4}
     // leave before anything reaches it: as soon as the first words or photo come within 60px of the heading
     const hb = head.getBoundingClientRect().bottom, first = Math.min(...beats.slice(0, 1).flatMap(b => [...b.querySelectorAll('.tell, .snap')].map(e => e.getBoundingClientRect().top)));
     head.classList.toggle('away', -st > 40 && first < hb + 60);
-    for (const b of beats) { const r = b.getBoundingClientRect(); b.classList.toggle('lit', r.top + r.height / 2 <= mid); }
+    for (const b of beats) { const r = b.getBoundingClientRect(); b.classList.toggle('lit', (innerWidth <= 760 ? r.top + 15 : r.top + r.height / 2) <= mid); }
   };
   const run0 = run; run = () => { run0(); rope(); };
   addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(run); } }, { passive: true });
@@ -766,6 +792,25 @@ details{border-bottom:1px solid #d9d0b4}
   };
   addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(place); } }, { passive: true });
   addEventListener('resize', place); addEventListener('load', place); place();
+})();
+</script>
+<script>
+// Language hearts: remembers the choice; the Spanish text itself comes later
+(() => {
+  const bs = [...document.querySelectorAll('.lang button')];
+  const set = (l, beat) => { bs.forEach((b) => { b.setAttribute('aria-pressed', b.lang === l); if (beat && b.lang === l) { b.style.animation = 'none'; b.offsetWidth; b.style.animation = ''; } }); document.documentElement.lang = l; try { localStorage.setItem('lang', l); } catch (e) {} };
+  let saved = 'en'; try { saved = localStorage.getItem('lang') || 'en'; } catch (e) {}
+  set(saved === 'es' ? 'es' : 'en', false);
+  bs.forEach((b) => b.addEventListener('click', () => set(b.lang, true)));
+})();
+</script>
+<script>
+// The solid heart appears at the first heart and gives a beat each time it reaches the next one
+(() => {
+  const line = document.querySelector('#story .line'); if (!line) return;
+  const mk = line.querySelector('.rope i'); let n = -1;
+  const upd = () => { const k = line.querySelectorAll('.beat.lit').length; if (k === n) return; line.classList.toggle('go', k > 0); if (n >= 0 && k > n && mk) { mk.classList.remove('thump'); void mk.offsetWidth; mk.classList.add('thump'); } n = k; };
+  new MutationObserver(upd).observe(line, { subtree: true, attributes: true, attributeFilter: ['class'] }); upd();
 })();
 </script>
 </body>
