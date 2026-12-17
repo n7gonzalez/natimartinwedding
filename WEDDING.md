@@ -372,3 +372,10 @@ The first 10 pins, as they appeared on December 15, 2026. Images are linked from
 Story photos are set in `index.html` near the bottom: add `img: "photos/first-date.jpg"` to a moment to replace its placeholder.
 
 ---
+
+## Travel page photos
+
+- Photos are in `photos/travel/`. Most come from Wikimedia Commons under free licences; each one is credited (with author and licence) under "Photo credits" at the bottom of `travel.html`. If a photo is swapped, update its credit too.
+- Photos Nati supplied: Dadeland Mall, Downtown Dadeland, Coral Gables. Check that we have permission to use them; the Downtown Dadeland one has a faint copyright mark.
+- Dish photos are typical examples, not from the restaurants. Versailles and the Knaus Berry Farm rolls are the real thing.
+- The hotels still have drawings. Ask each hotel's sales contact for a photo we may use.

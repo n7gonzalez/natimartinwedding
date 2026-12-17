@@ -96,3 +96,8 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 /* on phones the hotel cards need the full width for their details */
 @media (max-width:640px){.spot.hotel{flex-direction:column}.spots .hotel .pic{width:auto;height:96px;padding-top:0;align-items:center}}
 @media (max-width:640px){.guide .spots:has(.shot) .spot:not(.shot) .pic{height:auto}.spot.shot{flex-direction:column}.guide .spots .spot.shot .pic{width:auto;height:190px;padding:0}}
+/* Photo credits at the bottom of the Travel page */
+.credits{margin:0 0 70px;font-size:15px;line-height:1.5;color:#5b5c40}
+.credits summary{cursor:pointer;padding:10px 0;width:fit-content}.credits p{max-width:640px;margin:8px 0 16px;font-size:inherit;line-height:inherit}
+.credits ul{list-style:none;margin:0;padding:0;columns:2 300px;column-gap:40px}.credits li{margin:0 0 8px;break-inside:avoid}
+.credits a{color:inherit}.credits span::before{content:"· "}.credits span::after{content:" ·"}
