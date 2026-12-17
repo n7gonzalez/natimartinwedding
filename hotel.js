@@ -33,7 +33,7 @@ const HOTELS = [
     art: '<path class="f" d="M24 12h24v46H24z"/><path d="M24 58V12h24v46M14 58V40h10M48 40h10v18M8 58h56M30 20h4M38 20h4M30 28h4M38 28h4M30 36h4M38 36h4M18 47h3M51 47h3M32 58V46h8v12M24 12l12-6 12 6"/><path class="g" d="M58 14l1.500 3.800 3.800 1.500-3.800 1.500L58 24.600l-1.500-3.800-3.800-1.500 3.800-1.500z"/>'
   },
   {
-    name: 'Courtyard by Marriott Miami Dadeland', show: true, photo: '', google: '4.0',
+    name: 'Courtyard by Marriott Miami Dadeland', show: true, photo: 'photos/hotels/courtyard-dadeland.webp', photoCredit: ['Marriott', 'https://www.marriott.com/en-us/hotels/miacy-courtyard-miami-dadeland/photos/'], photoAlt: 'The white Courtyard by Marriott Miami Dadeland building, with two tall towers behind it', google: '4.0',
     link: '', rate: '', total: '', nights: '', bookBy: '',
 
     address: '9075 S Dadeland Blvd, Miami, FL 33156',
