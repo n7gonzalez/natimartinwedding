@@ -63,7 +63,7 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 #### 3. Our love story (`#story`)
 - [x] Intro: From Gainesville to a garden in Miami.
 - [x] Seven moments written — Missed connection · Martin’s first time in San Diego · The first official date · Five hours apart · No more goodbyes · Back where it all began · The big day!
-- [ ] Seven love story photos — 5 of 7 added; still need *go gators!* and *see you there ♥*
+- [ ] Seven love story photos — 6 of 7 added; still need *see you there ♥*
 
 #### 4. A day of love (`#schedule`)
 - [x] Draft timeline with icons
@@ -149,7 +149,7 @@ Home · Our story · Schedule · The garden · What to wear · Travel · FAQs ·
 - Heading: **Our love story**
 - Intro: From Gainesville to a garden in Miami.
 
-Seven moments, each a polaroid with a handwritten caption. Five photos are in the `photos/` folder; *go gators!* and *see you there ♥* are still placeholders.
+Seven moments, each a polaroid with a handwritten caption. Six photos are in the `photos/` folder; *see you there ♥* is still a placeholder.
 
 **2015 – 2021 · Missed connection**
 Caption: *go gators!*
