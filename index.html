@@ -30,7 +30,7 @@ body{margin:0}
 .hint{position:absolute;left:50.26%;top:51.6%;transform:translate(-50%,-100%);margin:0;white-space:nowrap;font:italic 500 clamp(13px,1.1cqw,18px)/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.04em;color:#fbf8ef;text-shadow:0 1px 2px rgba(40,35,20,.45);pointer-events:none}
 .names{position:absolute;left:50%;top:27%;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;white-space:nowrap;pointer-events:none}
 .intro{transition:opacity .7s ease}
-.std{position:absolute;inset:0;overflow:auto;opacity:0;visibility:hidden;pointer-events:none}
+.std{position:absolute;inset:0;overflow:auto;opacity:0;visibility:hidden;pointer-events:none;container-type:size}
 .s-open .intro,.s-peek .intro,.s-card .intro,.s-zoom .intro,.s-done .intro{opacity:0}
 .s-card .card,.s-zoom .card,.s-done .card,.s-peek .pocket,.s-card .pocket,.s-zoom .pocket,.s-done .pocket{opacity:1}
 .s-peek .pocket{transition:opacity .25s linear}
@@ -42,14 +42,15 @@ body{margin:0}
 .s-zoom .std,.s-done .std{opacity:1;visibility:visible;transition:opacity 1.2s ease .7s}
 .s-done .std{pointer-events:auto}
 .s-closed .opener{cursor:pointer}
-.paint{background:url(wedding-media/painting.webp) 62% 50%/cover;animation:drift 30s ease-in-out infinite alternate}
-@keyframes drift{from{transform:scale(1.04)}to{transform:scale(1.13) translate(-1.5%,1%)}}
+.paint{background:url(wedding-media/painting.webp) 62% 50%/max(100cqw,174.62cqh) auto;animation:drift 30s ease-in-out infinite alternate}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.09) translate(-1.5%,1%)}}
 .up{animation:up 1.4s cubic-bezier(.2,.7,.2,1) both}
 @keyframes up{from{opacity:0;transform:translateY(18px);filter:blur(4px)}}
 .btn{transition:background .3s,color .3s}
 .btn:hover{background:#fbf8ef;color:#3b3022}
 @media (prefers-reduced-motion:reduce){.paint,.up{animation:none}}
 .std>div{min-height:100%!important}
+.s-zoom .frame,.s-done .frame{transform:var(--land,translateY(38.6%) scale(3.15))!important}
 .root{height:100vh;height:100dvh;min-height:600px}
 /* the words wait until the painting has filled the screen */
 .s-closed .up,.s-open .up,.s-peek .up,.s-card .up,.s-zoom .up{animation:none;opacity:0}
@@ -123,12 +124,22 @@ button:focus-visible,a:focus-visible{outline:2px solid #fbf8ef;outline-offset:3p
     g.drawImage(v, 0, 0, 1920, 2880);
     g.drawImage(seals, s[0], s[1], s[2], s[3], s[4], s[5], s[2], s[3]);
   };
+  // Work out the zoom that lands the card exactly on the full-screen painting (call while the envelope is closed)
+  const frame = root.querySelector('.frame'), cardEl = root.querySelector('.card'), pic = cardEl.querySelector('i');
+  const aim = () => {
+    const r = root.getBoundingClientRect(), f = frame.getBoundingClientRect(), c = cardEl.getBoundingClientRect(), p = pic.getBoundingClientRect();
+    const W = r.width, H = r.height, k = Math.max(W / p.width, H / p.height) * 1.002;
+    const ox = f.left - r.left + f.width * 0.5, oy = f.top - r.top + f.height * 0.1137;
+    const px = p.left - r.left, py = p.top - r.top - c.height * (0.58 + 1.11);  // closed: down 58%; pulled out: up 111%
+    const x = (W - p.width * k) * 0.62 - ox - k * (px - ox), y = (H - p.height * k) / 2 - oy - k * (py - oy);
+    root.style.setProperty('--land', 'translate(' + x + 'px,' + y + 'px) scale(' + k + ')');
+  };
   const card = () => { stop(); go('card'); later(2500, () => go('zoom')); later(3900, () => go('done')); };
 
   root.querySelector('.opener').addEventListener('click', () => {
     if (stage !== 'closed') return;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { go('done'); return; }
-    stop();
+    stop(); aim();
     const mine = ++run, frames = 'requestVideoFrameCallback' in v;
     const onFrame = (now, meta) => { if (mine !== run) return; paint(meta.mediaTime); v.requestVideoFrameCallback(onFrame); };
     v.currentTime = 0;
