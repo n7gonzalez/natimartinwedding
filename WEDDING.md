@@ -63,7 +63,7 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 #### 3. Our love story (`#story`)
 - [x] Intro: From Gainesville to a garden in Miami.
 - [x] Seven moments written — Missed connection · Martin’s first time in San Diego · The first official date · Five hours apart · No more goodbyes · Back where it all began · The big day!
-- [ ] Seven love story photos — all polaroids are placeholders
+- [ ] Seven love story photos — 5 of 7 added; still need *go gators!* and *see you there ♥*
 
 #### 4. A day of love (`#schedule`)
 - [x] Draft timeline with icons
@@ -149,7 +149,7 @@ Home · Our story · Schedule · The garden · What to wear · Travel · FAQs ·
 - Heading: **Our love story**
 - Intro: From Gainesville to a garden in Miami.
 
-Seven moments, each a polaroid with a handwritten caption. All seven photos are still placeholders ("Add a photo").
+Seven moments, each a polaroid with a handwritten caption. Five photos are in the `photos/` folder; *go gators!* and *see you there ♥* are still placeholders.
 
 **2015 – 2021 · Missed connection**
 Caption: *go gators!*
@@ -164,7 +164,7 @@ Caption: *date #1*
 From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.
 
 **2023 · Five hours apart**
-Caption: *joshua tree*
+Caption: *snow days*
 The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
 
 **March 2024 · No more goodbyes**
