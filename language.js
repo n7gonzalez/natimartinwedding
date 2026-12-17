@@ -314,10 +314,6 @@
       "Quince hectáreas de árboles frutales tropicales, con degustaciones.",
     "Daily, 10 am to 5 pm. Adults $15, ages 6 to 11 $8. Closed Thanksgiving Day":
       "Todos los días de 10 a. m. a 5 p. m. Adultos $15, de 6 a 11 años $8. Cierra el Día de Acción de Gracias",
-    "Red wine being poured into two glasses at sunset":
-      "Vino tinto servido en dos copas al atardecer",
-    "Tropical fruit wines and a taproom among waterfalls and tiki huts.":
-      "Vinos de frutas tropicales y cervecería entre cascadas y chozas tiki.",
     "Sailboats in the harbor at Boca Chita Key, in Biscayne National Park":
       "Veleros en el puerto de Boca Chita Key, en Biscayne National Park",
     "20 min from Secret Gardens":
