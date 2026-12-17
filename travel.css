@@ -51,7 +51,8 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .pic{display:grid;place-items:center;height:150px;background:#dfe0c6}
 .spot:nth-child(3n+2) .pic{background:#ecd9c8}.spot:nth-child(3n) .pic{background:#d8dfe2}
 .spots.two .spot:nth-child(4n+3) .pic{background:#d8dfe2}.spots.two .spot:nth-child(4n) .pic{background:#e6d5da}
-.pic img{width:100%;height:100%;object-fit:cover}
+.pic img{display:block;width:100%;height:100%;object-fit:cover}
+.spots:has(.shot) .pic{height:200px}.spots.two:has(.shot) .pic{height:230px}.spot.shot .pic{display:block}
 .pic svg{width:116px;height:106px;fill:none;stroke:#3a3f28;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
 .pic .f{fill:rgba(251,248,239,.8);stroke:none}.pic .g{fill:#6e1430;stroke:none}.pic .k{stroke:#8a5a2b}
 .say{display:flex;flex-direction:column;flex:1;padding:24px 26px 22px}
@@ -94,3 +95,4 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 @media (min-width:641px) and (max-width:980px){.hotel{flex-direction:row}.hotel .pic{flex:none;width:170px;height:auto}.hotel .say{min-width:0}}
 /* on phones the hotel cards need the full width for their details */
 @media (max-width:640px){.spot.hotel{flex-direction:column}.spots .hotel .pic{width:auto;height:96px;padding-top:0;align-items:center}}
+@media (max-width:640px){.guide .spots:has(.shot) .spot:not(.shot) .pic{height:auto}.spot.shot{flex-direction:column}.guide .spots .spot.shot .pic{width:auto;height:190px;padding:0}}

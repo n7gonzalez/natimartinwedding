@@ -162,16 +162,22 @@
       "Cómo llegar a la boda",
     "Secret Gardens is in Homestead, 17 to 18 miles south of our partner hotels, so plan on driving or a rideshare. Parking details are on the way.":
       "Secret Gardens está en Homestead, a unas 17 o 18 millas al sur de nuestros hoteles aliados, así que cuenten con ir en carro o en Uber o Lyft. Pronto daremos detalles del estacionamiento.",
+    "Shoppers walking through Dadeland Mall under an oval skylight, with restaurants on both sides":
+      "Gente paseando por Dadeland Mall bajo un tragaluz ovalado, con restaurantes a ambos lados",
     "6 to 10 min walk from our partner hotels":
       "De 6 a 10 min a pie desde nuestros hoteles aliados",
     "Macy’s, Nordstrom, Saks and plenty of food. It’s the obvious stop for Black Friday shopping.":
       "Macy’s, Nordstrom, Saks y mucha comida. Es la parada ideal para las compras del Black Friday.",
     "See map":
       "Ver mapa",
+    "A street in Downtown Dadeland at night, with star-shaped lights strung between the buildings":
+      "Una calle de Downtown Dadeland de noche, con luces en forma de estrella entre los edificios",
     "Between the two Dadeland stations":
       "Entre las dos estaciones de Dadeland",
     "Walkable blocks of casual restaurants, cafes and bars, good for an easy dinner or a nightcap.":
       "Calles para caminar, con restaurantes informales, cafés y bares, perfectas para una cena sencilla o un último trago.",
+    "Cafe tables under shady trees on Giralda Plaza in Coral Gables, with gold streamers hanging overhead":
+      "Mesas de café bajo los árboles en Giralda Plaza, en Coral Gables, con cintas doradas colgadas en lo alto",
     "Douglas Road station, about 10 min":
       "Estación Douglas Road, unos 10 min",
     "Hop on the free trolley up Ponce de Leon Blvd for shops and restaurants.":
