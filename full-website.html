@@ -81,6 +81,37 @@ details{border-bottom:1px solid #d9d0b4}
 #travel{padding-top:220px!important}#travel .leaf{width:230px;right:-20px}
 #faq{padding-bottom:270px!important}#faq .spray{width:150px;bottom:-20px}#faq .corner{width:260px;right:-60px;bottom:-35px}
 }
+/* A day of love: the schedule */
+.day,.evening ol{list-style:none;margin:0;padding:0}
+.day{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:64px}
+.day li{position:relative;text-align:center}
+.day li+li::before{content:"";position:absolute;top:46px;left:calc(-50% + 38px);width:calc(100% - 104px);border-top:1px dashed rgba(227,196,143,.75)}
+#schedule svg{display:block;margin:0 auto;fill:none;stroke:#fbf8ef;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+#schedule svg .f{fill:rgba(163,178,110,.42);stroke:none}
+#schedule svg .g{fill:#e3c48f;stroke:none}
+#schedule svg .k{stroke:#e3c48f}
+.day svg{width:100px;height:92px}
+.day .hour{margin:20px 0 0;font:italic 400 24px/1.2 'Cormorant Garamond',serif;color:#e3c48f}
+.day h3{margin:2px 0 8px;font:500 30px/1.15 'Cormorant Garamond',serif}
+.day p:last-child{margin:0 auto;max-width:240px;color:#efe6c8}
+.evening{margin-top:64px;padding:34px 28px 38px;border:1px solid rgba(251,248,239,.35);border-radius:6px;background:rgba(28,32,16,.35)}
+.evening h3{margin:0 0 26px;text-align:center;font:400 44px/1 'Pinyon Script',cursive}
+.evening ol{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.evening li{text-align:center}
+.evening svg{width:58px;height:53px}
+.evening .hour{margin:12px 0 2px;font:italic 400 21px/1.2 'Cormorant Garamond',serif;color:#e3c48f}
+.evening li p:last-child{margin:0 auto;max-width:150px;line-height:1.35}
+@media (max-width:860px){
+.day{grid-template-columns:1fr;gap:44px;max-width:430px;margin:48px auto 0}
+.day li{display:grid;grid-template-columns:84px 1fr;column-gap:22px;text-align:left}
+.day svg{grid-row:1/4;width:84px;height:77px}
+.day .hour{margin:0}.day p:last-child{margin:0;max-width:none}
+.day li+li::before{top:-38px;left:42px;width:0;height:32px;border-top:0;border-left:1px dashed rgba(227,196,143,.75)}
+.evening{max-width:430px;box-sizing:border-box;margin:56px auto 0;padding:30px 22px}
+.evening ol{grid-template-columns:1fr;gap:20px}
+.evening li{display:grid;grid-template-columns:50px 62px 1fr;align-items:center;column-gap:12px;text-align:left}
+.evening svg{width:50px;height:46px}.evening .hour{margin:0}.evening li p:last-child{margin:0;max-width:none}
+}
 /* Envelope intro (same as the Save the Date) */
 .envelope{display:none;position:fixed;inset:0;z-index:100;overflow:hidden;background:#e9e4d9;touch-action:none}
 .env-on .envelope{display:block}
@@ -183,7 +214,7 @@ details{border-bottom:1px solid #d9d0b4}
 <header class="hero" style="position: relative; min-height: max(820px, 100vh); display: flex; flex-direction: column; color: #fbf8ef">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(28,32,16,.55) 0%, rgba(28,32,16,.15) 35%, rgba(28,32,16,.25) 65%, rgba(28,32,16,.7) 100%)"></div>
 <nav class="nav" aria-label="Wedding" style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; padding: 24px 24px 0; font: 600 15px Karla, sans-serif">
-<a href="#story">Our story</a><a href="#weekend">Weekend</a><a href="#garden">The garden</a><a href="#attire">What to wear</a><a href="#travel">Travel</a><a href="#gallery">Gallery</a><a href="#registry">Registry</a><a href="#faq">FAQs</a><a href="#rsvp">RSVP</a>
+<a href="#story">Our story</a><a href="#schedule">Schedule</a><a href="#garden">The garden</a><a href="#attire">What to wear</a><a href="#travel">Travel</a><a href="#gallery">Gallery</a><a href="#registry">Registry</a><a href="#faq">FAQs</a><a href="#rsvp">RSVP</a>
 </nav>
 <div style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 0 24px 9vh">
 <p style="margin: 0; font: italic 400 28px/1.2 'Cormorant Garamond', serif; color: #efe6c8">We're getting married</p>
@@ -191,7 +222,7 @@ details{border-bottom:1px solid #d9d0b4}
 <p style="margin: 6px 0 0; font: 500 clamp(24px, 2.6vw, 32px)/1.3 'Cormorant Garamond', serif">Friday, November 26, 2027 · Secret Gardens Miami</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px">
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSdI4q_Nc-jA8AF3ZKgcfnzZ_GgC_kpNpYDjCquaVqD_NnK9og/viewform" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: #6e1430; color: #fbf8ef; text-decoration: none; font: 600 15px Karla, sans-serif">RSVP</a>
-<a href="#weekend" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 1px solid rgba(251,248,239,.7); color: #fbf8ef; text-decoration: none; font: 600 15px Karla, sans-serif">Explore the weekend</a>
+<a href="#schedule" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 1px solid rgba(251,248,239,.7); color: #fbf8ef; text-decoration: none; font: 600 15px Karla, sans-serif">See the schedule</a>
 </div>
 </div>
 </header>
@@ -212,7 +243,7 @@ details{border-bottom:1px solid #d9d0b4}
 <figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>go gators!</figcaption></figure>
 </li>
 <li class="beat">
-<div class="tell rv" data-speed="0.03"><p class="when">November 11, 2022</p><h3>Twelve hours in San Diego</h3><p>In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.</p></div>
+<div class="tell rv" data-speed="0.03"><p class="when">November 11, 2022</p><h3>Martin’s first time in San Diego</h3><p>In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.</p></div>
 <figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>san diego</figcaption></figure>
 </li>
 <li class="beat">
@@ -239,20 +270,29 @@ details{border-bottom:1px solid #d9d0b4}
 </div>
 </section>
 
-<section id="weekend" class="band" style="position: relative; padding: 120px 24px; color: #fbf8ef">
+<section id="schedule" class="band" style="position: relative; padding: 120px 24px; color: #fbf8ef">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(40,46,24,.78)"></div>
-<div style="position: relative; max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
-<div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive">A weekend of love</h2><p style="margin: 8px 0 0; font: italic 400 24px 'Cormorant Garamond', serif; color: #efe6c8">Gather with us over Thanksgiving weekend in South Florida.</p></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(380px, 100%), 1fr)); gap: 24px">
-<article class="rv" style="display: flex; gap: 22px; padding: 28px; border: 1px solid rgba(251,248,239,.35); border-radius: 6px; background: rgba(28,32,16,.35)">
-<div style="flex: none; width: 84px; text-align: center; border: 1px dashed rgba(251,248,239,.6); border-radius: 4px; padding: 10px 0"><div style="font: 500 44px/1 'Cormorant Garamond', serif">25</div><div style="font: 600 13px Karla, sans-serif">Thu · Nov</div></div>
-<div><h3 style="margin: 0 0 6px; font: 500 28px/1.15 'Cormorant Garamond', serif">Thanksgiving gathering</h3><p style="margin: 0 0 10px; color: #efe6c8">We are considering a gathering on Thursday, November 25. Details will be shared once confirmed.</p><span style="font: 600 13px Karla, sans-serif; color: #f2c9a0">To be confirmed</span></div>
-</article>
-<article class="rv" style="display: flex; gap: 22px; padding: 28px; border: 1px solid rgba(251,248,239,.35); border-radius: 6px; background: rgba(28,32,16,.35)">
-<div style="flex: none; width: 84px; text-align: center; border: 1px dashed rgba(251,248,239,.6); border-radius: 4px; padding: 10px 0"><div style="font: 500 44px/1 'Cormorant Garamond', serif">26</div><div style="font: 600 13px Karla, sans-serif">Fri · Nov</div></div>
-<div><h3 style="margin: 0 0 6px; font: 500 28px/1.15 'Cormorant Garamond', serif">Wedding ceremony &amp; reception</h3><p style="margin: 0 0 10px; color: #efe6c8">Secret Gardens Miami<br>Time to be announced.</p><a href="wedding.ics" style="font: 600 14px Karla, sans-serif; color: #fbf8ef">Add to calendar</a></div>
-</article>
+<div style="position: relative; max-width: 1080px; margin: 0 auto">
+<div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive">A day of love</h2><p style="margin: 8px 0 0; font: italic 400 24px/1.3 'Cormorant Garamond', serif; color: #efe6c8"><span style="white-space: nowrap">Friday, November 26, 2027</span> · <span style="white-space: nowrap">Secret Gardens Miami</span></p></div>
+<!-- DRAFT TIMES: edit the hours below once they are final with the planner -->
+<ol class="day">
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M8 41c0-5 3-8 8-9l6-1 6-9c1-2 3-3 6-3h10c4 0 7 2 9 5l5 8 4 1c4 1 6 4 6 8v5H8z"/><path d="M8 41c0-5 3-8 8-9l6-1 6-9c1-2 3-3 6-3h10c4 0 7 2 9 5l5 8 4 1c4 1 6 4 6 8v5h-6M47 46H27M13 46H8v-5M26 31h29M40 19v12"/><circle cx="20" cy="47" r="6.5"/><circle cx="54" cy="47" r="6.5"/><circle cx="20" cy="47" r="1.6"/><circle cx="54" cy="47" r="1.6"/><path class="g" d="M36 12c-2-3-6-1-5 2 1 2 3 3 5 5 2-2 4-3 5-5 1-3-3-5-5-2z"/><path d="M34 37h4"/></svg><p class="hour">4:00 pm</p><h3>Arrival</h3><p>Leave your keys with the valet, wander the gardens, say hello to the swans and find a seat.</p></li>
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M18 60V32a18 18 0 0 1 36 0v28h-6V33a12 12 0 0 0-24 0v27z"/><path d="M18 60V32a18 18 0 0 1 36 0v28M24 60V33a12 12 0 0 1 24 0v27M12 60h48"/><path class="g" d="M36 41c-3-4-9-1-7 4 1 3 4 5 7 8 3-3 6-5 7-8 2-5-4-8-7-4z"/><path d="M17 28c-4-1-6-4-6-7 4 0 7 2 8 5M22 19c-3-3-3-6-1-9 3 2 5 5 4 8M33 14c-1-4 0-7 3-9 3 2 4 5 3 9M47 18c-1-3 1-6 4-8 2 3 2 6-1 9M53 26c1-3 4-5 8-5 0 3-2 6-6 7"/></svg><p class="hour">4:30 pm</p><h3>Ceremony</h3><p>Thirty minutes, two vows and one kiss, in the last golden light of the day.</p></li>
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M15 26h42c-1 11-9 18-21 18S16 37 15 26z"/><path d="M13 20h46c0 14-9 24-23 24S13 34 13 20zM15 27h42M36 44v16M25 60h22"/><path d="M44 8 31 33"/><ellipse class="g" cx="40.5" cy="15" rx="5" ry="4" transform="rotate(-62 40.5 15)"/><ellipse class="g" cx="35.5" cy="25" rx="5" ry="4" transform="rotate(-62 35.5 25)"/><path d="M20 12v3M18.500 13.500h3M55 10v3M53.500 11.500h3"/></svg><p class="hour">5:00 pm</p><h3>Cocktail hour</h3><p>Sunset over the water, signature drinks and passed bites.</p></li>
+<li class="rv"><svg viewBox="0 0 72 66" aria-hidden="true"><g transform="rotate(16 25 36)"><path class="f" d="M19 24h12l-1 10c0 4-2 6-5 6s-5-2-5-6z"/><path d="M18 14h14l-2 20c0 4-2 6-5 6s-5-2-5-6zM19 24h12M25 40v18M19 58h12"/></g><g transform="rotate(-16 47 36)"><path class="f" d="M41 24h12l-1 10c0 4-2 6-5 6s-5-2-5-6z"/><path d="M40 14h14l-2 20c0 4-2 6-5 6s-5-2-5-6zM41 24h12M47 40v18M41 58h12"/></g><path class="k" d="M36 4v6M28 5l2 4M44 5l-2 4"/></svg><p class="hour">6:00 pm</p><h3>Reception</h3><p>Dinner, toasts and dancing until ten.</p></li>
+</ol>
+<div class="evening rv">
+<h3>The reception</h3>
+<ol>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path d="M27 47V17l25-5v29M27 25l25-5"/><ellipse class="f" cx="20.500" cy="48" rx="7" ry="5.500" transform="rotate(-18 20.500 48)"/><ellipse cx="20.500" cy="48" rx="7" ry="5.500" transform="rotate(-18 20.500 48)"/><ellipse class="f" cx="45.500" cy="42" rx="7" ry="5.500" transform="rotate(-18 45.500 42)"/><ellipse cx="45.500" cy="42" rx="7" ry="5.500" transform="rotate(-18 45.500 42)"/><path class="g" d="M39 52c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2zM14 20c-1.500-2-4.500-.5-3.700 1.800.7 1.600 2.300 2.800 3.700 4.200 1.400-1.400 3-2.600 3.700-4.200.8-2.300-2.200-3.800-3.700-1.800z"/></svg><p class="hour">6:00</p><p>Grand entrance &amp; first dance</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><circle class="f" cx="36" cy="38" r="16"/><circle cx="36" cy="38" r="16"/><circle cx="36" cy="38" r="10.500"/><path d="M11 18v9c0 3 1.500 4.500 4 4.500s4-1.500 4-4.500v-9M15 18v42M57 60V18c4 2 6 8 6 14 0 4-2 6-6 7"/><path class="g" d="M36 35c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/></svg><p class="hour">6:20</p><p>Dinner is served</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><g transform="rotate(32 36 34)"><path class="f" d="M25 17a11 11 0 0 1 22 0v5H25z"/><path d="M25 18a11 11 0 0 1 22 0v4H25zM24 22h24v5H24zM28 27l3 33h10l3-33M30 9l12 11M27 14l8 8M37 7l9 9M42 9 30 20M45 14l-8 8M35 7l-9 9"/></g><path class="g" d="M14 22c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/><path class="k" d="M58 42v7M54.500 45.500h7"/></svg><p class="hour">7:10</p><p>Toasts</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path d="M36 5v11"/><circle class="f" cx="36" cy="36" r="20"/><circle cx="36" cy="36" r="20"/><path d="M16 36h40M19 26h34M19 46h34M36 16c-13 10-13 30 0 40M36 16c13 10 13 30 0 40M36 16v40"/><path class="g" d="M36 26h8l1 10h-9zM24 36h-7l2 10h7z" /><path class="k" d="M62 13v7M58.500 16.500h7M9 50v6M6 53h6M60 56v5M57.500 58.500h5"/></svg><p class="hour">7:30</p><p>Dance floor opens</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M14 44h44v14H14zM20 31h32v13H20z"/><path d="M14 44h44v14H14zM20 31h32v13H20zM26 19h20v12H26zM9 58h54M14 49c3.700 4 7.300 4 11 0 3.700 4 7.300 4 11 0 3.700 4 7.300 4 11 0 3.700 4 7.300 4 11 0M20 35c2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0 2.700 3 5.300 3 8 0"/><path class="g" d="M36 8c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/></svg><p class="hour">8:30</p><p>Cake &amp; dessert</p></li>
+<li><svg viewBox="0 0 72 66" aria-hidden="true"><path class="f" d="M44 10a25 25 0 1 0 17 37A21 21 0 0 1 44 10z"/><path d="M44 10a25 25 0 1 0 17 37A21 21 0 0 1 44 10z"/><path class="g" d="M55 15l1.700 4.300L61 21l-4.300 1.700L55 27l-1.700-4.300L49 21l4.300-1.700z"/><path class="k" d="M63 33v5M60.500 35.500h5"/><path d="M26 40c2 2 5 2 7 0M38 44c2 2 5 2 7 0M33 50c2 1.500 4 1.500 6 0"/></svg><p class="hour">9:50</p><p>Last dance &amp; farewell</p></li>
+</ol>
 </div>
+<p class="rv" style="margin: 36px 0 0; text-align: center; color: #efe6c8">Times may shift a little as we finalize the day. <a href="wedding.ics" style="color: #fbf8ef; font-weight: 600; white-space: nowrap">Add to calendar</a></p>
 </div>
 </section>
 

@@ -18,7 +18,7 @@ Last synced with the live site: **December 15, 2026** (commit `7b6e284`).
 | Venue | Secret Gardens Miami |
 | Address | 14450 SW 248th St, Homestead, Florida 33032 |
 | Venue website | https://www.secretgardensmiami.com/ |
-| Ceremony time | To be announced |
+| Ceremony time | 4:30 pm (draft, to confirm with the planner) |
 | Thanksgiving gathering | Considering Thursday, November 25 (to be confirmed) |
 | Dress code | Garden party formal |
 | RSVP | Not open yet; deadline announced with the invitations |
@@ -56,20 +56,19 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 - [x] Natalia & Martin · ARE GETTING MARRIED!
 - [x] Friday, November 26, 2027 · Secret Gardens Miami · Florida
 - [x] Live countdown
-- [x] Explore the weekend button
+- [x] See the schedule button
 - [ ] **Broken:** Add to calendar — `wedding.ics` is missing
 - [ ] **Broken:** Corner art — `botanical.svg` is missing
 
 #### 3. Our love story (`#story`)
 - [x] Intro: From Gainesville to a garden in Miami.
-- [x] Seven moments written — Missed connection · Twelve hours in San Diego · The first official date · Five hours apart · No more goodbyes · Back where it all began · The big day!
+- [x] Seven moments written — Missed connection · Martin’s first time in San Diego · The first official date · Five hours apart · No more goodbyes · Back where it all began · The big day!
 - [ ] Seven love story photos — all polaroids are placeholders
 
-#### 4. A weekend of love (`#weekend`)
-- [x] Ceremony & reception card
-- [ ] Ceremony time
-- [ ] Thanksgiving gathering: yes or no, time and place
-- [ ] **Broken:** Add to calendar — `wedding.ics` is missing
+#### 4. A day of love (`#schedule`)
+- [x] Draft timeline with icons
+- [ ] Final times — refine with the planner
+- [x] Add to calendar
 
 #### 5. Meet us in the garden (`#venue`)
 - [x] Swan photo
@@ -131,7 +130,7 @@ The site has an opening screen (the envelope), then one long page of sections in
 
 ### Menu
 
-Home · Our story · Weekend · The garden · What to wear · Travel · FAQs · RSVP
+Home · Our story · Schedule · The garden · What to wear · Travel · FAQs · RSVP
 
 (Gallery and Registry are on the page but not in the menu.)
 
@@ -142,7 +141,7 @@ Home · Our story · Weekend · The garden · What to wear · Travel · FAQs · 
 - Friday, November 26, 2027
   Secret Gardens Miami · Florida
 - Live countdown: Days / Hours / Minutes / Seconds, to midnight Miami time on November 26, 2027
-- Button: **Explore the weekend** (goes to Weekend)
+- Button: **See the schedule** (goes to Schedule)
 - Link: **Add to calendar** (`wedding.ics`, currently missing)
 
 ### 3. Our love story (`#story`)
@@ -156,7 +155,7 @@ Seven moments, each a polaroid with a handwritten caption. All seven photos are 
 Caption: *go gators!*
 Natalia and Martin both studied mechanical engineering at the University of Florida, Martin from 2015 to 2020 and Natalia from 2016 to 2021. They walked the same halls for years without ever sharing a class, but Martin noticed her all along. Eventually they connected on social media, and for the next six years a string of lighthearted messages kept them in each other’s orbit.
 
-**November 11, 2022 · Twelve hours in San Diego**
+**November 11, 2022 · Martin’s first time in San Diego**
 Caption: *san diego*
 In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.
 
@@ -180,18 +179,36 @@ A little over three years into their love story, Martin brought Natalia back to 
 Caption: *see you there ♥*
 And now, our favorite chapter yet. We can’t wait to celebrate with you at Secret Gardens Miami.
 
-### 4. A weekend of love (`#weekend`)
+### 4. A day of love (`#schedule`)
 
-- Heading: **A weekend of love**
-- Intro: Gather with us over Thanksgiving weekend in South Florida.
+- Heading: **A day of love**
+- Friday, November 26, 2027 · Secret Gardens Miami
 
-**Thu · Nov 25 · Thanksgiving gathering** *(To be confirmed)*
-We are considering a gathering on Thursday, November 25. Details will be shared once confirmed.
+*Draft times, to refine with the planner.* Each moment has its own icon.
 
-**Fri · Nov 26 · Wedding ceremony & reception**
-Secret Gardens Miami
-Time to be announced.
-Link: Add to calendar (`wedding.ics`, currently missing)
+**4:00 pm · Arrival**
+Leave your keys with the valet, wander the gardens, say hello to the swans and find a seat.
+
+**4:30 pm · Ceremony**
+Thirty minutes, two vows and one kiss, in the last golden light of the day.
+
+**5:00 pm · Cocktail hour**
+Sunset over the water, signature drinks and passed bites.
+
+**6:00 pm · Reception**
+Dinner, toasts and dancing until ten.
+
+The reception:
+
+- 6:00 · Grand entrance & first dance
+- 6:20 · Dinner is served
+- 7:10 · Toasts
+- 7:30 · Dance floor opens
+- 8:30 · Cake & dessert
+- 9:50 · Last dance & farewell
+
+Note: Times may shift a little as we finalize the day.
+Link: Add to calendar (`wedding.ics`)
 
 ### 5. Meet us in the garden (`#venue`)
 
