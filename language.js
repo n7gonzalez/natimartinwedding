@@ -8,7 +8,7 @@
   const ES = {
     // Envelope (both pages)
     "open me": "ábreme",
-    "A letter for you, from": "Una carta para ti, de parte de",
+    "A letter from": "Una carta de",
     "Skip animation": "Saltar animación",
     "Open the envelope": "Abrir el sobre",
 
