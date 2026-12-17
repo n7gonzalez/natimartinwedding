@@ -158,23 +158,23 @@ Natalia and Martin both studied mechanical engineering at the University of Flor
 
 **November 11, 2022 · Twelve hours in San Diego**
 Caption: *san diego*
-In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. After all those years of almost, they hit it off instantly.
+In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.
 
 **Holidays 2022 · The first official date**
 Caption: *date #1*
-From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: an easy day of skateboarding by the water, good food, and endless laughter.
+From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.
 
 **2023 · Five hours apart**
 Caption: *joshua tree*
-The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego and her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
+The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
 
 **March 2024 · No more goodbyes**
 Caption: *same city at last*
-With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their climbing gym. They spent the next year on the wall side by side, growing stronger together.
+With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their local climbing gym. They spent the next year on the wall side by side, growing stronger together.
 
 **February 11, 2026 · Back where it all began**
 Caption: *engaged!*
-A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him.
+A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!
 
 **November 26, 2027 · The big day!**
 Caption: *see you there ♥*
