@@ -152,3 +152,11 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .stars i{position:absolute;inset:0 auto 0 0;width:calc(var(--r) / 5 * 100%);overflow:hidden;white-space:nowrap;color:#b8862b}
 .stars i::before{content:"★★★★★"}
 .hotel .hotel-photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+/* Cards with a drawing match the photo cards beside them */
+.guide .spots:not(.hotels) .spot:not(.shot) .pic{height:112px}.guide .spots:not(.hotels) .spot:not(.shot) .pic svg{width:72px;height:66px}
+.guide .spots:not(.hotels) .spot:not(.shot) .say{padding:8px 16px 10px}.guide .spots:not(.hotels) .spot:not(.shot) h4{font-size:21px;margin-bottom:2px}
+.guide .spots:not(.hotels) .spot:not(.shot) .when{margin-bottom:4px;font-size:14px;line-height:1.35}.guide .spots:not(.hotels) .spot:not(.shot) p{font-size:15px;line-height:1.4}
+.guide .spots:not(.hotels) .spot:not(.shot) .go{gap:18px;padding-top:4px}.guide .spots:not(.hotels) .spot:not(.shot) .go a{min-height:32px;font-size:14px}
+.guide .shot .say,.guide .spots:not(.hotels) .spot:not(.shot) .say{padding-top:12px}
+@media (max-width:640px){.guide .spots:not(.hotels) .spot:not(.shot){flex-direction:row}.guide .spots:not(.hotels) .spot:not(.shot) .pic{width:112px;height:auto;min-height:112px;align-items:center;padding:0}
+.guide .spots:not(.hotels) .spot:not(.shot) .pic svg{width:62px;height:57px}.guide .spots:not(.hotels) .spot:not(.shot) .say{min-width:0;padding:10px 14px 4px}.guide .spots:not(.hotels) .spot:not(.shot) .go a{min-height:40px}}

@@ -166,36 +166,30 @@
       "Cómo llegar a la boda",
     "Secret Gardens is in Homestead, so plan to drive or share a ride. Valet parking at the venue is complimentary.":
       "Secret Gardens está en Homestead: vayan en carro o en Uber. El valet en el lugar es gratis.",
-    "Shoppers walking through Dadeland Mall under an oval skylight, with restaurants on both sides":
-      "Gente paseando por Dadeland Mall bajo un tragaluz ovalado, con restaurantes a ambos lados",
     "6 to 10 min walk from the hotels":
       "De 6 a 10 min a pie de los hoteles",
     "Macy’s, Nordstrom, Saks and plenty of food.":
       "Macy’s, Nordstrom, Saks y mucha comida.",
     "Map":
       "Mapa",
-    "A street in Downtown Dadeland at night, with star-shaped lights strung between the buildings":
-      "Una calle de Downtown Dadeland de noche, con luces en forma de estrella entre los edificios",
     "Steps from our partner hotels":
       "A pasos de nuestros hoteles aliados",
     "Casual restaurants, cafes and bars.":
       "Restaurantes informales, cafés y bares.",
-    "Cafe tables under shady trees on Giralda Plaza in Coral Gables, with gold streamers hanging overhead":
-      "Mesas de café bajo los árboles en Giralda Plaza, en Coral Gables, con cintas doradas colgadas en lo alto",
     "Douglas Road station, 10 min":
       "Estación Douglas Road, 10 min",
     "Shops and restaurants. Free trolley, except Sundays and Thanksgiving.":
       "Tiendas y restaurantes. Trolley gratis, menos los domingos y Acción de Gracias.",
     "Trolley":
       "Trolley",
-    "People strolling and sitting under umbrellas and a tall shady tree at CocoWalk in Coconut Grove":
-      "Gente paseando y sentada bajo sombrillas y un árbol alto en CocoWalk, en Coconut Grove",
+    "The Barnacle, a historic house with a red tile roof in Coconut Grove":
+      "The Barnacle, una casa histórica con techo de tejas rojas en Coconut Grove",
     "Coconut Grove station, 13 min":
       "Estación Coconut Grove, 13 min",
     "Bayside cafes and boutiques, a mile from the station.":
       "Cafés y boutiques junto a la bahía, a una milla de la estación.",
-    "The villa at Vizcaya seen across its formal gardens and a pond":
-      "La villa de Vizcaya vista desde sus jardines formales y un estanque",
+    "Palm trees along the stone seawall at Vizcaya, on Biscayne Bay":
+      "Palmeras junto al malecón de piedra de Vizcaya, en Biscayne Bay",
     "Vizcaya station, 15 min":
       "Estación Vizcaya, 15 min",
     "A 1916 bayfront estate. Book ahead; closed Tuesdays.":

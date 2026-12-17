@@ -376,6 +376,6 @@ Story photos are set in `index.html` near the bottom: add `img: "photos/first-da
 ## Travel page photos
 
 - Photos are in `photos/travel/`. Most come from Wikimedia Commons under free licences; each one is credited (with author and licence) in the "Photo credits" list at the bottom of `travel.html` (only photos whose license asks for credit; CC0 and public domain are left out). If a photo is swapped, update its credit too.
-- Photos Nati supplied: Dadeland Mall, Downtown Dadeland, Coral Gables, Coconut Grove (the "What to see" card), Vizcaya. Check that we have permission to use them; the Downtown Dadeland one has a faint copyright mark.
+- Photos from Google Maps were taken out (not free to reuse). Dadeland Mall, Downtown Dadeland and the "What to see" Coral Gables card show drawings until we have our own photos or permission.
 - Dish photos are typical examples, not from the restaurants. Versailles and the Knaus Berry Farm rolls are the real thing.
 - Hotel cards take a photo: put it in `photos/hotels/` and set `photo` in `hotel.js`. Ask each hotel's sales contact for one we may use.
