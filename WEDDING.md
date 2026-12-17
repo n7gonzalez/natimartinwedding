@@ -62,7 +62,7 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 
 #### 3. Our love story (`#story`)
 - [x] Intro: From Gainesville to a garden in Miami.
-- [x] Seven moments written — Missed connection · Martin’s first time in San Diego · The first official date · Five hours apart · No more goodbyes · Back where it all began · The big day!
+- [x] Seven moments written — Missed connection · Martin’s first time in San Diego · The first date · Five hours apart · No more goodbyes · Back where it all began · The big day!
 - [ ] Seven love story photos — 6 of 7 added; still need *see you there ♥*
 
 #### 4. A day of love (`#schedule`)
@@ -159,8 +159,8 @@ Natalia and Martin both studied mechanical engineering at the University of Flor
 Caption: *first meet up*
 In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.
 
-**Holidays 2022 · The first official date**
-Caption: *first date*
+**December 2022 · The first date**
+Caption: *Miami date*
 From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.
 
 **2023 · Five hours apart**
