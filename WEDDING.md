@@ -159,11 +159,11 @@ Caption: *11.11.22*
 On his way home from Taiwan, Martin stopped in San Diego and messaged Natalia for recommendations. She offered to show him around herself, and they spent twelve dreamy hours wandering the city. A month later, back home in Miami, they had their first real date.
 
 **2023 – 2024 · Five hours apart**
-Caption: *02.03.22*
+Caption: *02.03.23*
 Work took Martin to Phoenix while Natalia continued her doctorate in San Diego. Every month they gladly crossed the five hours of desert between them, until Martin packed up and followed his heart to San Diego for good.
 
-**February 11, 2026 · Back where it all began**
-Caption: *02.06.26*
+**February 7, 2026 · Back where it all began**
+Caption: *02.07.26*
 Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!
 
 Closing line: And now, our favorite chapter yet. We can’t wait to celebrate with you.
@@ -233,7 +233,7 @@ Secret Gardens is in Homestead, well south of the city, so plan on a rental car 
 
 - Heading: **Little moments**
 - A revolving album of 27 photos, in `photos/gallery/` (plus `photos/climbing-gym-wall.jpg`). It turns by itself every few seconds; guests can also swipe, use the arrows, or tap a dot. Captions, in order:
-  1. (no caption yet) — `the-lift`
+  1. She said yes! — `the-lift`
   2. Hot air balloon over San Diego — `balloon`
   3. Glacier National Park — `mountain-kiss`
   4. Rosarito, Mexico — `umbrella`

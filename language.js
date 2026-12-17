@@ -78,7 +78,7 @@
     "With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their local climbing gym. They spent the next year on the wall side by side, growing stronger together.":
       "Con el corazón ya en San Diego, Martin hizo las maletas y se fue tras él. Natalia lo ayudó a instalarse en un nuevo apartamento, convenientemente cerca del gimnasio de escalada. Pasaron el año siguiente escalando lado a lado, haciéndose más fuertes juntos.",
     "climbing buddies": "compañeros de escalada",
-    "February 11, 2026": "11 de febrero de 2026",
+    "February 7, 2026": "7 de febrero de 2026",
     "Back where it all began": "Donde todo comenzó",
     "A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!":
       "Poco más de tres años después de que empezara su historia de amor, Martin llevó a Natalia de vuelta a la isla de Coronado, al mismo lugar donde se dieron su primer beso. Allí, con San Diego al otro lado del agua, le pidió que se casara con él. ¡Y ella dijo que SÍ!",
@@ -230,6 +230,7 @@
     "Coronado Island engagement": "Compromiso en la isla de Coronado",
     "She was excited, if you can’t tell": "Estaba emocionada, por si no se nota",
     "first date": "primera cita",
+    "She said yes!": "¡Dijo que sí!",
     "Little moments photos": "Fotos de pequeños momentos",
     "Previous photo": "Foto anterior",
     "Next photo": "Foto siguiente",
