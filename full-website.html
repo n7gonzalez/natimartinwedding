@@ -80,6 +80,8 @@ details{border-bottom:1px solid #d9d0b4}
 .s-peek .pocket{transition:opacity .25s linear}
 .s-card .pocket,.s-zoom .pocket,.s-done .pocket{transition:none}
 .s-card .card,.s-zoom .card,.s-done .card{transform:translateY(-111%);transition:transform 2.4s cubic-bezier(.45,0,.2,1)}
+/* glide down while the flap lifts, so its tip never touches the top of the screen */
+.s-open .frame,.s-peek .frame{transform:translateY(max(0px,calc((max(56.25cqw,min(100cqh,92.81cqw)) - 100cqh)/2 + 7cqh)));transition:transform 1.5s cubic-bezier(.45,0,.3,1) 1s}
 .s-card .frame{transform:translateY(20%);transition:transform 2.4s cubic-bezier(.45,0,.2,1)}
 .s-zoom .frame,.s-done .frame{transform:translateY(38.6%) scale(3.15);transition:transform 1.6s cubic-bezier(.65,0,.25,1)}
 @media (orientation:portrait){.s-zoom .frame,.s-done .frame{transform:translateY(38.6%) scale(8.14)}}
