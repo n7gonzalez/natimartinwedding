@@ -159,7 +159,7 @@
       "Martin de traje, pensando en Natalia con su toga de graduación junto al letrero de Ingeniería Mecánica y Aeroespacial de la Universidad de Florida",
     "Martin smiling and making a peace sign at a seaside lunch in San Diego": "Martin sonriendo y haciendo el signo de la paz en un almuerzo frente al mar en San Diego",
     "Natalia and Martin smiling by the turquoise water in Miami": "Natalia y Martin sonriendo junto al agua turquesa en Miami",
-    "Natalia and Martin kneeling on their snowboards on a sunny, snowy slope": "Natalia y Martin arrodillados en sus tablas de snowboard en una pista nevada y soleada",
+    "Natalia and Martin smiling on a desert hike in Arizona, with saguaros and a wide valley behind them": "Natalia y Martin sonriendo en una caminata por el desierto de Arizona, con saguaros y un amplio valle detrás",
     "Natalia and Martin at their climbing gym": "Natalia y Martin en su gimnasio de escalada",
     "Martin on one knee proposing to Natalia across the water from the San Diego skyline": "Martin de rodillas pidiéndole matrimonio a Natalia frente a San Diego, al otro lado del agua",
     "The ceremony space at Secret Gardens Miami from above: a white aisle leading to a deck by the water, surrounded by palms":
