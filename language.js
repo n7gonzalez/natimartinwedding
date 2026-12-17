@@ -44,6 +44,16 @@
     "See the schedule": "Ver el programa",
 
     // Our love story
+    "November 2022": "Noviembre de 2022",
+    "Natalia and Martin both studied mechanical engineering at the University of Florida, walking the same halls for years without ever sharing a class. But Martin noticed her all along, and a string of lighthearted messages kept them in each other’s orbit.":
+      "Natalia y Martin estudiaron ingeniería mecánica en la Universidad de Florida y caminaron por los mismos pasillos durante años sin compartir ni una sola clase. Pero Martin siempre se fijó en ella, y un ir y venir de mensajes alegres los mantuvo cerca el uno del otro.",
+    "On his way home from Taiwan, Martin stopped in San Diego and messaged Natalia for recommendations. She offered to show him around herself, and they spent twelve dreamy hours wandering the city. A month later, back home in Miami, they had their first real date.":
+      "De regreso a casa desde Taiwán, Martin hizo una parada en San Diego y le escribió a Natalia para pedirle recomendaciones. Ella se ofreció a mostrarle la ciudad, y pasaron doce horas de ensueño recorriéndola juntos. Un mes después, de vuelta en Miami, tuvieron su primera cita de verdad.",
+    "Work took Martin to Phoenix while Natalia continued her doctorate in San Diego. Every month they gladly crossed the five hours of desert between them, until Martin packed up and followed his heart to San Diego for good.":
+      "El trabajo llevó a Martin a Phoenix mientras Natalia continuaba su doctorado en San Diego. Cada mes cruzaban con gusto las cinco horas de desierto que los separaban, hasta que Martin hizo las maletas y siguió a su corazón a San Diego para quedarse.",
+    "Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!":
+      "Martin llevó a Natalia de vuelta a la isla de Coronado, al mismo lugar donde se dieron su primer beso. Allí, con San Diego al otro lado del agua, le pidió que se casara con él. ¡Y ella dijo que SÍ!",
+    "And now, our favorite chapter yet. We can’t wait to celebrate with you.": "Y ahora, nuestro capítulo favorito hasta hoy. No vemos la hora de celebrar con ustedes.",
     "Our love story": "Nuestra historia de amor",
     "Photo to come": "Foto próximamente",
     "Missed connection": "Tan cerca y tan lejos",
