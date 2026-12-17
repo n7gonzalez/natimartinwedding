@@ -86,7 +86,7 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 - [ ] **Broken:** Intro still says "coming soon" — sits above the three filled-in tips
 
 #### 8. Little moments (`#gallery`)
-- [ ] Four gallery photos — sunday mornings · us · road trip · family
+- [x] Gallery photos: 27 added
 - [ ] **Broken:** Not in the menu
 
 #### 9. Will you join us? (`#rsvp`)
@@ -147,7 +147,6 @@ Home · Our Story · Schedule · The Garden · What to Wear · Travel · FAQs ·
 ### 3. Our love story (`#story`)
 
 - Heading: **Our love story**
-- Intro: From Gainesville to a garden in Miami.
 
 Four moments, each a polaroid. After *go gators!*, the captions are the dates the photos were taken (MM.DD.YY in English, DD.MM.YY in Spanish).
 
@@ -168,120 +167,6 @@ Caption: *02.06.26*
 Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!
 
 Closing line: And now, our favorite chapter yet. We can’t wait to celebrate with you.
-
-### 4. A day of love (`#schedule`)
-- [x] Draft timeline with icons
-- [ ] Final times — refine with the planner
-- [x] Add to calendar
-
-#### 5. Meet us in the garden (`#venue`)
-- [x] Venue photo, credited to secretgardensmiami.com
-- [x] Address
-- [x] Map and Directions button
-
-#### 6. What to wear (`#attire`)
-- [x] Garden party formal
-- [x] Seven earthy colour swatches
-- [x] "Wear something already loved" note
-
-#### 7. Getting here (`#travel`)
-- [x] Tips: Flying in · Book early · Getting around
-- [ ] Hotel, accommodation and parking recommendations
-- [ ] **Broken:** Intro still says "coming soon" — sits above the three filled-in tips
-
-#### 8. Little moments (`#gallery`)
-- [ ] Four gallery photos — sunday mornings · us · road trip · family
-- [ ] **Broken:** Not in the menu
-
-#### 9. Will you join us? (`#rsvp`)
-- [x] Heading and message
-- [ ] RSVP Google Form link
-- [ ] RSVP deadline
-- [ ] **Broken:** Nowhere to add the form link — `config.js` is missing
-
-#### 10. Registry (`#registry`)
-- [ ] Registry link
-- [ ] **Broken:** Not in the menu
-
-#### 11. A few little details (`#faq`)
-- [x] When is the wedding?
-- [x] Where is the wedding?
-- [x] Will there be a Thanksgiving gathering?
-- [x] When should I RSVP? — answer updates once the deadline is set
-
-#### 12. Footer
-- [x] N & M monogram
-- [x] Natalia & Martin · 11.26.2027
-- [x] Open our invitation again
-
----
-
-## Page content
-
-The site has an opening screen (the envelope), then one long page of sections in this order. Section ids are in brackets, which is what the menu links to.
-
-### Browser tab title
-
-> Natalia & Martin | November 26, 2027
-
-### 1. Opening screen (`#intro`)
-
-- Eyebrow: **A love letter from**
-- Heading: **Natalia + Martin**
-- Lace envelope with a card; tapping it opens the site
-- Hint: **Tap card to open your invitation**
-- Link: **Skip animation**
-
-### Menu
-
-Home · Our Story · Schedule · The Garden · What to Wear · Travel · FAQs · RSVP
-
-(Gallery and Registry are on the page but not in the menu.)
-
-### 2. Home (`#home`)
-
-- Heading: **Natalia & Martin**
-- Eyebrow: **ARE GETTING MARRIED!**
-- Friday, November 26, 2027
-  Secret Gardens Miami · Florida
-- Live countdown: Days / Hours / Minutes / Seconds, to midnight Miami time on November 26, 2027
-- Button: **See the schedule** (goes to Schedule)
-- Link: **Add to calendar** (`wedding.ics`, currently missing)
-
-### 3. Our love story (`#story`)
-
-- Heading: **Our love story**
-- Intro: From Gainesville to a garden in Miami.
-
-Seven moments, each a polaroid with a handwritten caption. Six photos are in the `photos/` folder; *see you there ♥* is still a placeholder.
-
-**2015 – 2021 · Missed connection**
-Caption: *go gators!*
-Natalia and Martin both studied mechanical engineering at the University of Florida, Martin from 2015 to 2020 and Natalia from 2016 to 2021. They walked the same halls for years without ever sharing a class, but Martin noticed her all along. Eventually they connected on social media, and for the next six years a string of lighthearted messages kept them in each other’s orbit.
-
-**November 11, 2022 · Martin’s first time in San Diego**
-Caption: *first meet up*
-In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.
-
-**December 2022 · The first date**
-Caption: *Miami date*
-From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.
-
-**2023 · Five hours apart**
-Caption: *Arizona fun*
-The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
-
-**March 2024 · No more goodbyes**
-Caption: *climbing buddies*
-With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their local climbing gym. They spent the next year on the wall side by side, growing stronger together.
-
-**February 11, 2026 · Back where it all began**
-Caption: *engaged!*
-A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!
-
-**November 26, 2027 · The big day!**
-Caption: *see you there ♥*
-And now, our favorite chapter yet. We can’t wait to celebrate with you at Secret Gardens Miami.
 
 ### 4. A day of love (`#schedule`)
 
@@ -347,8 +232,7 @@ Secret Gardens is in Homestead, well south of the city, so plan on a rental car 
 ### 8. Little moments (`#gallery`)
 
 - Heading: **Little moments**
-- Four polaroids, all placeholders ("Add a photo"), with captions:
-  *sunday mornings* · *us* · *road trip* · *family*
+- A revolving album of 27 photos, in `photos/gallery/` (plus `photos/climbing-gym-wall.jpg`). It turns by itself every few seconds; guests can also swipe, use the arrows, or tap a dot. Two photos have captions: *climbing buddies* and *Miami date*.
 
 ### 9. Will you join us? (`#rsvp`)
 

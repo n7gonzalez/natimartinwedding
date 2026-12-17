@@ -181,6 +181,31 @@
     "Burnt orange: cracked amber": "Naranja quemado: ámbar agrietado",
     "Deep red: cherries": "Rojo intenso: cerezas",
     "Dark brown: glossy leather": "Marrón oscuro: cuero brillante",
+    "Martin lifting Natalia off her feet in a kiss between two palm trees, with the San Diego skyline behind them": "Martin levantando a Natalia en un beso entre dos palmeras, con San Diego de fondo",
+    "Natalia and Martin smiling under a colorful hot air balloon": "Natalia y Martin sonriendo bajo un globo aerostático de colores",
+    "Martin kissing Natalia on the cheek in front of a rocky mountain peak": "Martin besando a Natalia en la mejilla frente a un pico rocoso",
+    "Natalia and Martin smiling in warm light under a patio umbrella": "Natalia y Martin sonriendo bajo una sombrilla con luz cálida",
+    "Natalia and Martin laughing while belaying on red desert rock": "Natalia y Martin riendo mientras aseguran la cuerda de escalada en roca roja del desierto",
+    "Natalia and Martin cheek to cheek behind a chocolate cake with a tall sparkler": "Natalia y Martin mejilla con mejilla detrás de una torta de chocolate con una bengala",
+    "Natalia and Martin holding each other by the ocean under big clouds": "Natalia y Martin abrazados junto al mar bajo grandes nubes",
+    "Natalia and Martin with five others on a mountain boardwalk": "Natalia y Martin con otras cinco personas en un sendero de madera en la montaña",
+    "Natalia and Martin kissing on a balcony at sunset": "Natalia y Martin besándose en un balcón al atardecer",
+    "Natalia and Martin in matching Joshua Tree race shirts at sunrise": "Natalia y Martin con camisetas iguales de la carrera de Joshua Tree al amanecer",
+    "Martin and Natalia in snow gear posing under an icy trail sign": "Martin y Natalia con ropa de nieve posando bajo un letrero cubierto de hielo",
+    "Martin on one knee holding out the ring while Natalia covers her face in surprise": "Martin de rodillas ofreciendo el anillo mientras Natalia se cubre la cara de la sorpresa",
+    "Natalia and Martin beside a pond at dusk on a bike ride": "Natalia y Martin junto a un estanque al anochecer durante un paseo en bicicleta",
+    "Natalia and Martin kissing on a green trail above the ocean": "Natalia y Martin besándose en un sendero verde sobre el mar",
+    "Natalia and Martin leaning close on a deck above the sparkling ocean": "Natalia y Martin muy juntos en una terraza frente al mar",
+    "Natalia with a purple flower in her hair beside Martin, in front of a wall of morning glories": "Natalia con una flor morada en el cabello junto a Martin, frente a un muro de flores",
+    "Natalia and Martin with four friends on a green coastline": "Natalia y Martin con un grupo de amigos en una costa verde",
+    "Martin with Natalia in her doctoral cap and gown": "Martin con Natalia en su toga y birrete de doctorado",
+    "Natalia and Martin hugging in a mountain garden": "Natalia y Martin abrazados en un jardín de montaña",
+    "Natalia leaning in to Martin on a high mountain ridge": "Natalia recostada sobre Martin en lo alto de una montaña",
+    "Martin kissing Natalia on the cheek as she holds a vase of sunflowers": "Martin besando a Natalia en la mejilla mientras ella sostiene un florero con girasoles",
+    "Natalia and Martin with three others on a windy mountain pass": "Natalia y Martin con otras tres personas en un paso de montaña con viento",
+    "Natalia smiling over Martin’s shoulder in a big hug": "Natalia sonriendo sobre el hombro de Martin en un gran abrazo",
+    "Natalia and Martin holding each other with a bouquet across the water from San Diego": "Natalia y Martin abrazados con un ramo de flores, con San Diego al otro lado del agua",
+    "Natalia showing off her ring with a shout of joy while Martin laughs, across the water from San Diego": "Natalia mostrando su anillo con un grito de alegría mientras Martin ríe, con San Diego al otro lado del agua",
     "Little moments photos": "Fotos de pequeños momentos",
     "Previous photo": "Foto anterior",
     "Next photo": "Foto siguiente",
@@ -232,12 +257,16 @@ html:not(.env-on) .in-menu .long{display:none}html:not(.env-on) .in-menu .short{
 html:not(.env-on) .in-menu button{font-family:Karla,system-ui,sans-serif;text-shadow:0 1px 8px rgba(20,24,10,.35)}
 @media (min-width:761px){.hero>nav.nav{padding-left:112px!important;padding-right:112px!important}html:not(.env-on) .lang.in-menu{height:56px;padding-top:2px}}
 @media (min-width:761px) and (max-width:1120px){.hero>nav.nav{gap:8px 16px!important;font-size:14px!important}}
+@media (min-width:761px){.menu-back{display:none}}
 @media (max-width:760px){
 .hero>nav.nav{right:96px}
 html:not(.env-on) .lang.in-menu{width:96px;justify-content:center;padding:4px 6px 0}
 html:not(.env-on) .in-menu::before{content:"";position:absolute;left:0;top:30%;bottom:22%;width:1px;background:rgba(251,248,239,.35)}
-.nav.solid{box-shadow:none}
-html.menu-solid:not(.env-on) .lang.in-menu{background:rgba(40,46,24,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+/* plain olive on phones: drawn behind the menu, because the menu's own background can vanish once it is scrolled sideways */
+.nav.solid{box-shadow:none;background:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.menu-back{position:fixed;top:0;left:0;right:0;height:var(--navh,54px);z-index:49;background:#3a3f28;opacity:0;pointer-events:none;transition:opacity .45s}
+html.menu-solid:not(.env-on) .menu-back{opacity:1}
+html.menu-solid:not(.env-on) .lang.in-menu{background:none}
 }
 html[lang=es] #rsvp h2{font-size:min(88px,16vw)!important}
 @media (max-width:760px){
@@ -263,6 +292,7 @@ html:not(.env-on) .in-menu button:focus-visible{outline:2px solid #e3c48f;outlin
   const menu = document.querySelector('.hero>.nav');
   if (menu) {
     bar.classList.add('in-menu'); document.querySelector('.site').after(bar);
+    const back = document.createElement('i'); back.className = 'menu-back'; back.setAttribute('aria-hidden', 'true'); menu.before(back);
     const tint = () => html.classList.toggle('menu-solid', menu.classList.contains('solid'));
     new MutationObserver(tint).observe(menu, { attributes: true, attributeFilter: ['class'] });
   } else document.querySelector('.root').append(bar);
