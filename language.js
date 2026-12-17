@@ -234,11 +234,21 @@ html[lang=es] #rsvp h2{font-size:min(88px,16vw)!important}
 .root.s-done>.lang .long{display:none}.root.s-done>.lang .short{display:inline}.root.s-done>.lang button{min-height:40px}
 }
 @media (max-width:760px) and (max-height:650px){.root .std .words{padding-top:62px!important}}
+/* Main site menu: the chosen language sits inside a thin gold heart */
+html:not(.env-on) .in-menu{gap:4px}
+html:not(.env-on) .in-menu button{box-sizing:border-box;width:48px;min-height:0;height:44px;padding:0 0 5px;display:grid;place-items:center;font:700 10.5px/1 Karla,system-ui,sans-serif;letter-spacing:.08em;color:rgba(251,248,239,.62);opacity:1;text-decoration:none;background:none 50% 50%/contain no-repeat;transition:color .25s,transform .2s}
+html:not(.env-on) .in-menu button+button::before{content:none}
+html:not(.env-on) .in-menu button:hover{transform:scale(1.08)}
+html:not(.env-on) .in-menu button[aria-pressed=true]{color:#fbf8ef;text-decoration:none;font-weight:700;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 22'%3E%3Cpath d='M12 20.5s-8.3-5-10.3-10.1C.4 6.1 3 2 7 2c2.2 0 4 1.2 5 3 1-1.8 2.8-3 5-3 4 0 6.6 4.1 5.3 8.4C20.3 15.5 12 20.5 12 20.5z' fill='none' stroke='%23e3c48f' stroke-width='0.8' stroke-linejoin='round'/%3E%3C/svg%3E");animation:langbeat .7s ease-out 1}
+html:not(.env-on) .in-menu button:focus-visible{outline:2px solid #e3c48f;outline-offset:2px;border-radius:8px}
+@keyframes langbeat{0%{transform:scale(1)}18%{transform:scale(1.28)}34%{transform:scale(.96)}52%{transform:scale(1.2)}100%{transform:scale(1)}}
+@media (prefers-reduced-motion:reduce){html:not(.env-on) .in-menu button[aria-pressed=true]{animation:none}}
+@media (max-width:760px){html:not(.env-on) .in-menu{gap:0}html:not(.env-on) .in-menu button{width:42px;height:40px;font-size:9.5px}}
 @media print{.lang{display:none}}`;
   document.head.append(style);
   const bar = document.createElement('div');
   bar.className = 'lang'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Language / Idioma');
-  bar.innerHTML = '<button type="button" lang="en" aria-label="English"><b class="long">English</b><b class="short">EN</b></button><button type="button" lang="es" aria-label="Español"><b class="long">Español</b><b class="short">ES</b></button>';
+  bar.innerHTML = '<button type="button" lang="en" aria-label="English"><b class="long">English</b><b class="short">ENG</b></button><button type="button" lang="es" aria-label="Español"><b class="long">Español</b><b class="short">ESP</b></button>';
   const menu = document.querySelector('.hero>.nav');
   if (menu) {
     bar.classList.add('in-menu'); document.querySelector('.site').after(bar);
