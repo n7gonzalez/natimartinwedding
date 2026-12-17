@@ -149,6 +149,110 @@ Home · Our Story · Schedule · The Garden · What to Wear · Travel · FAQs ·
 - Heading: **Our love story**
 - Intro: From Gainesville to a garden in Miami.
 
+Four moments, each a polaroid. After *go gators!*, the captions are the dates the photos were taken (MM.DD.YY in English, DD.MM.YY in Spanish).
+
+**2015 – 2021 · Missed connection**
+Caption: *go gators!*
+Natalia and Martin both studied mechanical engineering at the University of Florida, walking the same halls for years without ever sharing a class. But Martin noticed her all along, and a string of lighthearted messages kept them in each other’s orbit.
+
+**November 2022 · Martin’s first time in San Diego**
+Caption: *11.11.22*
+On his way home from Taiwan, Martin stopped in San Diego and messaged Natalia for recommendations. She offered to show him around herself, and they spent twelve dreamy hours wandering the city. A month later, back home in Miami, they had their first real date.
+
+**2023 – 2024 · Five hours apart**
+Caption: *02.03.22*
+Work took Martin to Phoenix while Natalia continued her doctorate in San Diego. Every month they gladly crossed the five hours of desert between them, until Martin packed up and followed his heart to San Diego for good.
+
+**February 11, 2026 · Back where it all began**
+Caption: *02.06.26*
+Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him. She said YES!
+
+Closing line: And now, our favorite chapter yet. We can’t wait to celebrate with you.
+
+### 4. A day of love (`#schedule`)
+- [x] Draft timeline with icons
+- [ ] Final times — refine with the planner
+- [x] Add to calendar
+
+#### 5. Meet us in the garden (`#venue`)
+- [x] Venue photo, credited to secretgardensmiami.com
+- [x] Address
+- [x] Map and Directions button
+
+#### 6. What to wear (`#attire`)
+- [x] Garden party formal
+- [x] Seven earthy colour swatches
+- [x] "Wear something already loved" note
+
+#### 7. Getting here (`#travel`)
+- [x] Tips: Flying in · Book early · Getting around
+- [ ] Hotel, accommodation and parking recommendations
+- [ ] **Broken:** Intro still says "coming soon" — sits above the three filled-in tips
+
+#### 8. Little moments (`#gallery`)
+- [ ] Four gallery photos — sunday mornings · us · road trip · family
+- [ ] **Broken:** Not in the menu
+
+#### 9. Will you join us? (`#rsvp`)
+- [x] Heading and message
+- [ ] RSVP Google Form link
+- [ ] RSVP deadline
+- [ ] **Broken:** Nowhere to add the form link — `config.js` is missing
+
+#### 10. Registry (`#registry`)
+- [ ] Registry link
+- [ ] **Broken:** Not in the menu
+
+#### 11. A few little details (`#faq`)
+- [x] When is the wedding?
+- [x] Where is the wedding?
+- [x] Will there be a Thanksgiving gathering?
+- [x] When should I RSVP? — answer updates once the deadline is set
+
+#### 12. Footer
+- [x] N & M monogram
+- [x] Natalia & Martin · 11.26.2027
+- [x] Open our invitation again
+
+---
+
+## Page content
+
+The site has an opening screen (the envelope), then one long page of sections in this order. Section ids are in brackets, which is what the menu links to.
+
+### Browser tab title
+
+> Natalia & Martin | November 26, 2027
+
+### 1. Opening screen (`#intro`)
+
+- Eyebrow: **A love letter from**
+- Heading: **Natalia + Martin**
+- Lace envelope with a card; tapping it opens the site
+- Hint: **Tap card to open your invitation**
+- Link: **Skip animation**
+
+### Menu
+
+Home · Our Story · Schedule · The Garden · What to Wear · Travel · FAQs · RSVP
+
+(Gallery and Registry are on the page but not in the menu.)
+
+### 2. Home (`#home`)
+
+- Heading: **Natalia & Martin**
+- Eyebrow: **ARE GETTING MARRIED!**
+- Friday, November 26, 2027
+  Secret Gardens Miami · Florida
+- Live countdown: Days / Hours / Minutes / Seconds, to midnight Miami time on November 26, 2027
+- Button: **See the schedule** (goes to Schedule)
+- Link: **Add to calendar** (`wedding.ics`, currently missing)
+
+### 3. Our love story (`#story`)
+
+- Heading: **Our love story**
+- Intro: From Gainesville to a garden in Miami.
+
 Seven moments, each a polaroid with a handwritten caption. Six photos are in the `photos/` folder; *see you there ♥* is still a placeholder.
 
 **2015 – 2021 · Missed connection**

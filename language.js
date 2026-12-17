@@ -186,8 +186,8 @@
     "Next photo": "Foto siguiente",
     "Choose a photo": "Elegir una foto"
   };
-  // Times and the gallery dots follow a pattern
-  const PATTERNS = [[/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
+  // Photo dates (month.day.year becomes day.month.year), times and the gallery dots follow a pattern
+  const PATTERNS = [[/^(\d\d)\.(\d\d)\.(\d\d)$/, '$2.$1.$3'], [/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
 
   const html = document.documentElement, KEY = 'wedding-language';
   const spanish = (t, node) => {
