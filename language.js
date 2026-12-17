@@ -288,28 +288,26 @@
       "Orquídeas rosas y blancas en Pinecrest Gardens",
     "Dadeland, Pinecrest and South Miami":
       "Dadeland, Pinecrest y South Miami",
-    "Near our partner hotels":
-      "Cerca de nuestros hoteles aliados",
-    "Shops, restaurants and the train close by.":
-      "Tiendas, restaurantes y el tren a mano.",
+    "15 to 19 miles from the venue":
+      "De 15 a 19 millas del lugar de la boda",
+    "Near our partner hotels, shops and the train.":
+      "Cerca de nuestros hoteles aliados, las tiendas y el tren.",
     "The Biltmore Hotel in Coral Gables":
       "El hotel Biltmore en Coral Gables",
-    "10 min by train from Dadeland":
-      "A 10 min en tren desde Dadeland",
+    "About 23 miles from the venue":
+      "A unas 23 millas del lugar de la boda",
     "Leafy streets and plenty of restaurants.":
       "Calles arboladas y muchos restaurantes.",
     "Boats at Dinner Key Marina in Coconut Grove":
       "Barcos en Dinner Key Marina, en Coconut Grove",
-    "13 min by train from Dadeland":
-      "A 13 min en tren desde Dadeland",
-    "Walkable and by the bay, but further from the wedding.":
-      "Para caminar junto a la bahía, aunque más lejos de la boda.",
+    "Walkable and by the bay, with cafes and boutiques.":
+      "Para caminar junto a la bahía, con cafés y boutiques.",
     "Banana plants and fruit trees in the Redland":
       "Matas de plátano y árboles frutales en el Redland",
     "Homestead and the Redland":
       "Homestead y el Redland",
-    "Closest to Secret Gardens":
-      "Lo más cerca de Secret Gardens",
+    "About 7 miles from the venue":
+      "A unas 7 millas del lugar de la boda",
     "Quiet farm country. You’ll need a car.":
       "Campo tranquilo. Van a necesitar carro.",
     "Pabellón criollo: shredded beef, black beans, rice and fried plantains":
