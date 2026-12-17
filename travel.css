@@ -144,3 +144,10 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 #travel .hotel dl:not(.deal) div{display:block;padding:0;border:0;font-size:14px;line-height:1.35}#travel .hotel dl:not(.deal) dd{max-width:none;text-align:left}
 #travel .hotel .deal{margin-top:10px;padding:4px 12px;font-size:14px}#travel .hotel .deal div{padding:5px 0}#travel .hotel .wait{margin-top:10px;padding:10px 12px;font-size:14px}
 #travel .stay-go{gap:8px;padding-top:12px}#travel .stay-go>*{min-height:40px;padding:0 14px;font-size:14px}
+/* Google star rating on the hotel cards */
+.hotel .rating{display:flex;align-items:center;gap:6px;margin:2px 0 4px;font-size:14px;line-height:1.2;color:#4f5634}
+.hotel .rating b{font-weight:600;color:#3b3022}
+.stars{position:relative;display:inline-block;font-size:16px;line-height:1;letter-spacing:1px;color:#d6ccb0}
+.stars::before{content:"★★★★★"}
+.stars i{position:absolute;inset:0 auto 0 0;width:calc(var(--r) / 5 * 100%);overflow:hidden;white-space:nowrap;color:#b8862b}
+.stars i::before{content:"★★★★★"}

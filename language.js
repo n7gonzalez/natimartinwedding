@@ -412,6 +412,8 @@
       "Créditos de las fotos",
     "Photos from Wikimedia Commons, cropped to fit.":
       "Fotos de Wikimedia Commons, recortadas para ajustarlas.",
+    "on Google":
+      "en Google",
     "Good value, with an outdoor pool.":
       "A buen precio, con piscina al aire libre.",
     "Full service, with a restaurant, bar and pool.":
