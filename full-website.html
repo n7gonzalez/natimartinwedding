@@ -479,7 +479,8 @@ details{border-bottom:1px solid #d9d0b4}
     for (const e of els) {
       const r = e.parentElement.getBoundingClientRect();
       if (r.bottom < -vh || r.top > vh * 2) continue;
-      const c = e.parentElement.tagName === 'SECTION' ? r.top : r.top + r.height / 2 - vh / 2;
+      const c = e.classList.contains('leaf') ? r.bottom - vh  // leaves grow from the bottom edge, so measure from there
+        : e.parentElement.tagName === 'SECTION' ? r.top : r.top + r.height / 2 - vh / 2;
       e.style.translate = '0 ' + (c * e.dataset.speed * k).toFixed(1) + 'px';
     }
   };
