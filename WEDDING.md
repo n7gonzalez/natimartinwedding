@@ -71,7 +71,7 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 - [x] Add to calendar
 
 #### 5. Meet us in the garden (`#venue`)
-- [x] Swan photo
+- [x] Venue photo, credited to secretgardensmiami.com
 - [x] Address
 - [x] Map and Directions button
 
@@ -130,7 +130,7 @@ The site has an opening screen (the envelope), then one long page of sections in
 
 ### Menu
 
-Home · Our story · Schedule · The garden · What to wear · Travel · FAQs · RSVP
+Home · Our story · Schedule · The Garden · What to wear · Travel · FAQs · RSVP
 
 (Gallery and Registry are on the page but not in the menu.)
 
@@ -213,7 +213,7 @@ Link: Add to calendar (`wedding.ics`)
 ### 5. Meet us in the garden (`#venue`)
 
 - Heading: **Meet us in the garden**
-- Photo: two white swans in a palm-lined pond (`assets/swan-garden.jpg`), no photo credit
+- Photo: the ceremony space from above (`wedding-media/garden-aisle.jpg`), credited and linked to secretgardensmiami.com
 - Address: Secret Gardens Miami, 14450 SW 248th St, Homestead, Florida 33032
 - Fold-out: **View on map** (embedded Google Map)
 - Button: **Directions** (opens Google Maps)
