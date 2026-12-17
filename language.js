@@ -135,24 +135,21 @@
     "Booking link coming soon": "Pronto: enlace para reservar",
     "Book a room": "Reservar habitación",
     "See it on a map": "Ver en el mapa",
-    "From the hotel": "Desde el hotel",
     "Miami airport (MIA)": "Aeropuerto de Miami (MIA)",
     "Metrorail, Dadeland North": "Metrorail, estación Dadeland North",
-    "Drive times are for a weekday afternoon, so leave extra time on the holiday weekend. The Metrorail also reaches the airport, Vizcaya and downtown Miami.":
-      "Los tiempos en carro son de una tarde entre semana, así que salgan con tiempo de sobra durante el fin de semana festivo. El Metrorail también llega al aeropuerto, a Vizcaya y al centro de Miami.",
     "Flying in": "En avión",
     "Book early": "Reserven con tiempo",
     "Getting around": "Cómo moverse",
 
-    // Travel page (travel.html)
+    // Travel page (travel.html) and hotel cards (hotel.js)
     "Miami International (MIA) is the closest major airport. Fort Lauderdale (FLL) is a little further but often cheaper.":
       "El Aeropuerto Internacional de Miami (MIA) es el aeropuerto principal más cercano. El de Fort Lauderdale (FLL) queda un poco más lejos, pero suele ser más económico.",
-    "From MIA to the hotel":
-      "Del aeropuerto (MIA) al hotel",
-    "On weekdays, take the Metrorail Orange Line straight to Dadeland North. On weekends and holidays, ride it to Earlington Heights and switch to a southbound train. A rideshare takes about 30 minutes.":
-      "Entre semana, tomen la línea naranja del Metrorail directo a Dadeland North. Los fines de semana y feriados, vayan hasta Earlington Heights y cambien a un tren hacia el sur. En Uber o Lyft son unos 30 minutos.",
-    "The hotel has no airport shuttle.":
-      "El hotel no tiene transporte al aeropuerto.",
+    "From MIA to our partner hotels":
+      "Del aeropuerto (MIA) a nuestros hoteles",
+    "On weekdays, the Metrorail Orange Line goes straight to Dadeland North (Hampton Inn) and Dadeland South (both Marriotts). On weekends and holidays, change at Earlington Heights to a southbound train. A rideshare takes about 30 minutes.":
+      "Entre semana, la línea naranja del Metrorail va directo a Dadeland North (Hampton Inn) y Dadeland South (los dos Marriott). Los fines de semana y feriados, cambien en Earlington Heights a un tren hacia el sur. En Uber o Lyft son unos 30 minutos.",
+    "None of the hotels has an airport shuttle.":
+      "Ninguno de los hoteles tiene transporte al aeropuerto.",
     "Riding the Metrorail":
       "En el Metrorail",
     "Trains run from 5 am to midnight. Pay by tapping a contactless card or phone at the gate, since cash isn’t accepted. Downtown, the Metromover is free.":
@@ -163,10 +160,10 @@
       "Horarios",
     "Getting to the wedding":
       "Cómo llegar a la boda",
-    "Secret Gardens is in Homestead, about 18 miles south of the hotel, so plan on a rental car or rideshare. Parking details are on the way.":
-      "Secret Gardens está en Homestead, a unas 18 millas al sur del hotel, así que cuenten con alquilar un carro o usar Uber o Lyft. Pronto daremos detalles del estacionamiento.",
-    "10 min walk":
-      "10 min a pie",
+    "Secret Gardens is in Homestead, 17 to 18 miles south of our partner hotels, so plan on driving or a rideshare. Parking details are on the way.":
+      "Secret Gardens está en Homestead, a unas 17 o 18 millas al sur de nuestros hoteles aliados, así que cuenten con ir en carro o en Uber o Lyft. Pronto daremos detalles del estacionamiento.",
+    "6 to 10 min walk from our partner hotels":
+      "De 6 a 10 min a pie desde nuestros hoteles aliados",
     "Macy’s, Nordstrom, Saks and plenty of food. It’s the obvious stop for Black Friday shopping.":
       "Macy’s, Nordstrom, Saks y mucha comida. Es la parada ideal para las compras del Black Friday.",
     "See map":
@@ -217,16 +214,38 @@
       "De 20 a 25 min desde el centro",
     "Art Deco hotels on Ocean Drive, the beach at Lummus Park and Lincoln Road.":
       "Hoteles art déco en Ocean Drive, la playa de Lummus Park y Lincoln Road.",
-    "15 min from the hotel":
-      "15 min desde el hotel",
+    "15 min from our partner hotels":
+      "15 min desde nuestros hoteles aliados",
     "83 acres of palms, orchids and lakes.":
       "Más de 33 hectáreas de palmas, orquídeas y lagos.",
     "Daily, 10 am to 5 pm. Adults from $24.95 online":
       "Todos los días de 10 a. m. a 5 p. m. Adultos desde $24.95 en línea",
-    "30 min from the hotel":
-      "30 min desde el hotel",
+    "30 min from our partner hotels":
+      "30 min desde nuestros hoteles aliados",
     "Quieter beaches and the Cape Florida Lighthouse.":
       "Playas más tranquilas y el faro de Cape Florida.",
+    "Dadeland, Pinecrest and South Miami":
+      "Dadeland, Pinecrest y South Miami",
+    "Around our partner hotels":
+      "Cerca de nuestros hoteles aliados",
+    "Near the other out-of-town guests, with shops, restaurants and the Metrorail close by.":
+      "Cerca de los demás invitados que vienen de fuera, con tiendas, restaurantes y el Metrorail a mano.",
+    "About 10 min by train from Dadeland":
+      "A unos 10 min en tren desde Dadeland",
+    "Leafy streets, with plenty of restaurants around Miracle Mile and Ponce de Leon Blvd.":
+      "Calles arboladas, con muchos restaurantes cerca de Miracle Mile y Ponce de Leon Blvd.",
+    "About 13 min by train from Dadeland":
+      "A unos 13 min en tren desde Dadeland",
+    "Walkable and by the bay, with cafes and boutiques. It’s a longer drive to the wedding.":
+      "Para caminar junto a la bahía, con cafés y boutiques. Queda más lejos de la boda.",
+    "Homestead and the Redland":
+      "Homestead y el Redland",
+    "Closest to Secret Gardens":
+      "Lo más cerca de Secret Gardens",
+    "Quiet farm country near the national parks and the shortest drive home after the party. You’ll need a car.":
+      "Campo tranquilo cerca de los parques nacionales y el regreso más corto después de la fiesta. Van a necesitar carro.",
+    "See the route from where you are":
+      "Ver la ruta desde donde están",
     "15 min from Secret Gardens":
       "15 min desde Secret Gardens",
     "A famous fruit stand since 1959, with fresh-fruit milkshakes and a free petting zoo.":
@@ -261,26 +280,114 @@
       "Recorran la pasarela Anhinga Trail, en Royal Palm, para ver caimanes y aves zancudas.",
     "$35 per car for 7 days. Open Thanksgiving Day":
       "$35 por carro por 7 días. Abre el Día de Acción de Gracias",
+    "Venezuelan, near Dadeland South station":
+      "Venezolana, cerca de la estación Dadeland South",
+    "A small family-run spot where Dadeland meets Pinecrest. Go for the pabellón and empanadas.":
+      "Un lugar pequeño y familiar donde Dadeland se une con Pinecrest. Pidan el pabellón y las empanadas.",
+    "Indian, Downtown Dadeland":
+      "India, en Downtown Dadeland",
+    "Modern Indian cooking, with plenty for vegetarians. It’s small, so reserve.":
+      "Cocina india moderna, con muchas opciones vegetarianas. Es pequeño, así que reserven.",
+    "Michelin Bib Gourmand":
+      "Bib Gourmand de Michelin",
+    "Peruvian, at Dadeland Mall":
+      "Peruana, en Dadeland Mall",
+    "Ceviches and big plates to share, in a lively room that works well for groups.":
+      "Ceviches y platos grandes para compartir, en un ambiente animado y bueno para grupos.",
+    "Cuban, Coral Gables":
+      "Cubana, en Coral Gables",
+    "Generous plates of Cuban classics, such as vaca frita, plus good mojitos. It’s a short ride from Douglas Road station.":
+      "Platos generosos de clásicos cubanos, como la vaca frita, y buenos mojitos. Queda cerca de la estación Douglas Road, en Uber.",
+    "Cuban sandwiches, Coral Gables":
+      "Sándwiches cubanos, en Coral Gables",
+    "Pressed sandwiches, croquetas and cafecito on Ponce de Leon Blvd. Breakfast and lunch only.":
+      "Sándwiches a la plancha, croquetas y cafecito en Ponce de Leon Blvd. Solo desayuno y almuerzo.",
+    "Cuban-American, Coconut Grove":
+      "Cubano-americana, en Coconut Grove",
+    "A neighborhood diner known for its cast-iron pancake and ham croquetas. Expect a wait at brunch.":
+      "Un diner de barrio conocido por su panqueque en sartén de hierro y sus croquetas de jamón. Cuenten con esperar a la hora del brunch.",
+    "Venezuelan, Coral Way":
+      "Venezolana, en Coral Way",
+    "Arepas, patacones and tequeños, open from breakfast until late. Take a short ride from Vizcaya station.":
+      "Arepas, patacones y tequeños, desde el desayuno hasta tarde. Queda cerca de la estación Vizcaya, en Uber.",
+    "Cuban, Little Havana":
+      "Cubana, en La Pequeña Habana",
+    "The Miami classic since 1971. Have dinner, or just a cafecito and a pastelito at the window.":
+      "El clásico de Miami desde 1971. Cenen, o tómense un cafecito con un pastelito en la ventanita.",
+    "Mexican, Coconut Grove":
+      "Mexicana, en Coconut Grove",
+    "For a special dinner out, with regional Mexican cooking. Book well ahead.":
+      "Para una cena especial, con cocina regional mexicana. Reserven con mucha anticipación.",
+    "One Michelin star":
+      "Una estrella Michelin",
+    "A Homestead favorite for ribs, brisket and corn soufflé at long picnic tables.":
+      "Un favorito de Homestead para costillas, brisket y suflé de maíz en mesas largas de picnic.",
+    "Tiny and much loved, with Jamaican and Haitian cooking and a whole vegan menu.":
+      "Pequeñito y muy querido, con cocina jamaiquina y haitiana y un menú vegano completo.",
+    "Mexican plates and margaritas in a colorful dining room in downtown Homestead.":
+      "Platos mexicanos y margaritas en un comedor lleno de color en el centro de Homestead.",
     "Travel | Natalia & Martin":
       "Viaje | Natalia & Martin",
     "← Back to the website":
       "← Volver al sitio",
     "Your guide to Miami":
       "Su guía de Miami",
-    "Where to stay, how to get around and what to see while you’re here. Plan to be in town from Thursday, November 25 through Sunday, November 28, 2027.":
-      "Dónde quedarse, cómo moverse y qué ver mientras estén aquí. Planeen estar en la ciudad del jueves 25 al domingo 28 de noviembre de 2027.",
+    "Whether you’re flying in or live down the road, here’s where to stay, how to get around, and what to eat and see. If you’re traveling, plan to be in town from Thursday, November 25 through Sunday, November 28, 2027.":
+      "Vengan de lejos o vivan a la vuelta de la esquina, aquí les contamos dónde quedarse, cómo moverse, y qué comer y ver. Si viajan, planeen estar en la ciudad del jueves 25 al domingo 28 de noviembre de 2027.",
+    "Where to eat":
+      "Dónde comer",
     "What to see":
       "Qué ver",
     "Thanksgiving weekend":
       "Fin de semana de Acción de Gracias",
+    "Partner hotels":
+      "Hoteles aliados",
+    "We’re arranging special rates for you at the hotels below. Please book with the button on each hotel’s card once it’s ready. They’re all around Dadeland Mall: the two Marriotts are across the street from each other, and the Hampton Inn is about a mile away, on the other side of the mall.":
+      "Estamos gestionando tarifas especiales para ustedes en estos hoteles. Por favor, reserven con el botón de cada hotel cuando esté listo. Todos están alrededor de Dadeland Mall: los dos Marriott quedan uno frente al otro, y el Hampton Inn a una milla, del otro lado del centro comercial.",
+    "Secret Gardens":
+      "Secret Gardens",
+    "17 to 18 miles, about 55 min":
+      "17 a 18 millas, unos 55 min",
+    "Fairchild Tropical Garden":
+      "Fairchild Tropical Garden",
+    "Vizcaya Museum & Gardens":
+      "Vizcaya Museum & Gardens",
+    "Driving from our partner hotels on a weekday afternoon. Leave extra time on the holiday weekend.":
+      "En carro desde nuestros hoteles aliados, una tarde entre semana. Salgan con tiempo de sobra durante el fin de semana festivo.",
+    "Airbnbs and other stays":
+      "Airbnb y otras opciones",
+    "If you’d rather rent a place, these are good areas to look in.":
+      "Si prefieren alquilar un lugar, estas son buenas zonas para buscar.",
+    "Already in Florida?":
+      "¿Ya viven en Florida?",
+    "Your drive":
+      "El camino",
+    "Arrival starts at 4:00 pm, and a valet will take your car. Friday traffic can be slow, so check the route before you go.":
+      "La llegada empieza a las 4:00 p. m. y habrá valet para su carro. El tráfico del viernes puede ser lento, así que revisen la ruta antes de salir.",
+    "Getting home":
+      "El regreso",
+    "The reception ends at 10:30 pm. If you plan to drink, share a rideshare with friends or choose a driver ahead of time.":
+      "La recepción termina a las 10:30 p. m. Si piensan tomar, compartan un Uber con amigos o elijan conductor con anticipación.",
+    "Make a night of it":
+      "Quédense a dormir",
+    "Prefer to skip the late drive? Our group rates are for local guests too.":
+      "¿Prefieren no manejar tarde? Nuestras tarifas de grupo también son para los invitados locales.",
+    "A few good places near the hotels, the train and the wedding. Many restaurants close or offer a set menu on Thanksgiving Day, so call ahead and reserve early.":
+      "Algunos buenos lugares cerca de los hoteles, el tren y la boda. Muchos restaurantes cierran o tienen un menú fijo el Día de Acción de Gracias, así que llamen antes y reserven con tiempo.",
+    "Steps from our partner hotels":
+      "A pasos de nuestros hoteles aliados",
+    "A train or short ride away":
+      "En tren o a poca distancia",
+    "In Homestead, near the wedding":
+      "En Homestead, cerca de la boda",
     "Times are approximate. Hours and prices change, so check each place’s website the week before.":
       "Los tiempos son aproximados. Los horarios y precios cambian, así que revisen el sitio web de cada lugar la semana antes.",
-    "Steps from the hotel":
-      "A pasos del hotel",
+    "If you stay at any of our partner hotels, these are within walking distance.":
+      "Si se quedan en cualquiera de nuestros hoteles aliados, pueden llegar a pie.",
     "Along the Metrorail":
       "En la ruta del Metrorail",
-    "No car needed. Each stop is a northbound ride from Dadeland North.":
-      "No hace falta carro. A cada parada se llega en el tren hacia el norte desde Dadeland North.",
+    "No car needed. Ride times are from Dadeland, heading north. If you’re staying somewhere else, hop on at the station nearest you.":
+      "No hace falta carro. Los tiempos son desde Dadeland, hacia el norte. Si se quedan en otra zona, súbanse en la estación más cercana.",
     "Worth a short ride":
       "Vale la pena el viaje",
     "The train doesn’t reach these, but they’re easy by car or rideshare.":
@@ -303,12 +410,32 @@
       "Sábado y domingo",
     "The best days for day trips. The airport train needs a change at Earlington Heights on weekends.":
       "Los mejores días para pasear. Los fines de semana, el tren al aeropuerto requiere un cambio en Earlington Heights.",
-    "We’ve arranged a group rate here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.":
-      "Conseguimos una tarifa de grupo aquí para nuestros invitados. El desayuno caliente, el estacionamiento y el wifi son gratis, y hay piscina al aire libre.",
+    "An easy, good-value stay on the north side of Dadeland Mall, with an outdoor pool.":
+      "Una opción sencilla y a buen precio al norte de Dadeland Mall, con piscina al aire libre.",
+    "A full-service hotel with a restaurant, a bar and an outdoor pool, next to the Metrorail.":
+      "Un hotel con todos los servicios: restaurante, bar y piscina al aire libre, al lado del Metrorail.",
+    "A smaller, more casual Marriott with an outdoor pool, right across the street from the other one.":
+      "Un Marriott más pequeño e informal, con piscina al aire libre, justo enfrente del otro.",
+    "Breakfast":
+      "Desayuno",
+    "Parking":
+      "Estacionamiento",
+    "Free":
+      "Gratis",
+    "For a fee":
+      "Con costo",
+    "Valet, for a fee":
+      "Valet, con costo",
+    "Metrorail, Dadeland South":
+      "Metrorail, estación Dadeland South",
+    "We’re arranging a group rate here. Please wait for the details before you book.":
+      "Estamos gestionando una tarifa de grupo aquí. Por favor, esperen los detalles antes de reservar.",
+    "Our partner hotels are all around Dadeland Mall, 17 to 18 miles from Secret Gardens.":
+      "Nuestros hoteles aliados están alrededor de Dadeland Mall, a unas 17 o 18 millas de Secret Gardens.",
+    "Staying in an Airbnb, or already live in Florida? Our travel guide is for you too, with how to get around, where to eat and what to see.":
+      "¿Se quedan en un Airbnb o ya viven en Florida? Nuestra guía de viaje también es para ustedes: cómo moverse, dónde comer y qué ver.",
     "Total per night, with tax":
       "Total por noche, con impuestos",
-    "We put together a guide to getting around, what to see in Miami, and where to stop near Secret Gardens.":
-      "Preparamos una guía sobre cómo moverse, qué ver en Miami y dónde parar cerca de Secret Gardens.",
     "See the full travel guide":
       "Ver la guía de viaje completa",
 

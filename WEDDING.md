@@ -82,10 +82,12 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 
 #### 7. Travel (`#travel`, plus its own page `travel.html`)
 - [x] Travel page: getting around, what to see, Thanksgiving weekend (English and Spanish)
-- [ ] Where to eat (nothing yet)
-- [x] Hotel card: Hampton Inn Miami Dadeland, distances, map button
+- [x] Where to eat: 12 places, Cuban and Venezuelan included
+- [x] Airbnb areas, and notes for guests who live in Florida
+- [x] Partner hotel cards: Hampton Inn, Miami Marriott and Courtyard by Marriott, all Dadeland
 - [x] Room block: $189 per night + tax ($213.57 total), book by November 11, 2027
-- [ ] Room block: booking link and nights covered (top of `hotel.js`; shows on both pages)
+- [ ] Hampton Inn: booking link and nights covered (top of `hotel.js`)
+- [ ] Both Marriotts: rates, dates and booking links, or set `show: false` in `hotel.js` if a deal falls through
 - [ ] Parking recommendations
 
 #### 8. Little moments (`#gallery`)
@@ -222,7 +224,7 @@ Link: Add to calendar (`wedding.ics`)
 
 - Heading: **Travel**
 - Intro: Where to stay, and how to find us
-- Hotel card: Hampton Inn Miami Dadeland, 8200 SW 70th Ave, Miami, Florida 33143. The rate, dates and booking link live at the top of `hotel.js`.
+- Partner hotel cards: everything about the hotels lives at the top of `hotel.js` and shows on both pages.
 - Button: See the full travel guide, opens `travel.html`
 
 The words of the guide are in `travel.html`, its look is in `travel.css`, and its Spanish is in `language.js` under "Travel page". Its menu links point to `full-website.html`; change them if that file is ever renamed.

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&amp;family=Pinyon+Script&amp;family=Karla:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="travel.css?v=1">
+<link rel="stylesheet" href="travel.css?v=2">
 <style>
 /* Nav type: Karla, the body font */
 .hero>nav.nav{font:500 15px/1.2 Karla,system-ui,sans-serif!important;letter-spacing:.02em}
@@ -432,35 +432,10 @@ details{border-bottom:1px solid #d9d0b4}
 <img class="leaf hang" src="wedding-media/tropical-hang.webp" width="910" height="735" loading="lazy" alt="">
 <div style="max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
 <div class="rv" style="text-align: center"><h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Travel</h2><p style="margin: 8px 0 0; font: italic 400 22px 'Cormorant Garamond', serif; color: #4f5634">Where to stay, and how to find us</p></div>
-<div class="stay rv">
-<div class="stay-main">
-<h4>Where to stay</h4>
-<h3>Hampton Inn Miami Dadeland</h3>
-<p>8200 SW 70th Ave, Miami, Florida 33143</p>
-<p>We’ve arranged a group rate here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.</p>
-<dl class="deal">
-<div><dt>Our group rate</dt><dd data-room="rate"></dd></div>
-<div><dt>Total per night, with tax</dt><dd data-room="total"></dd></div>
-<div><dt>Nights at this rate</dt><dd data-room="nights"></dd></div>
-<div><dt>Book by</dt><dd data-room="bookBy"></dd></div>
-</dl>
-<div class="stay-go"><span class="book">Booking link coming soon</span><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Hampton+Inn+Miami+Dadeland&amp;query_place_id=ChIJCVU1gb3H2YgR7y9nKN_tEuc" target="_blank" rel="noopener">See it on a map</a></div>
-</div>
-<div>
-<h4>From the hotel</h4>
-<dl>
-<div><dt>Secret Gardens Miami</dt><dd>18 miles, about 50 min</dd></div>
-<div><dt>Miami airport (MIA)</dt><dd>12 miles, about 30 min</dd></div>
-<div><dt>Metrorail, Dadeland North</dt><dd>10 min walk</dd></div>
-<div><dt>Dadeland Mall</dt><dd>10 min walk</dd></div>
-<div><dt>Fairchild Tropical Garden</dt><dd>4 miles, about 15 min</dd></div>
-<div><dt>Vizcaya Museum &amp; Gardens</dt><dd>8 miles, about 30 min</dd></div>
-</dl>
-<p class="note">Drive times are for a weekday afternoon, so leave extra time on the holiday weekend. The Metrorail also reaches the airport, Vizcaya and downtown Miami.</p>
-</div>
-</div>
+<p class="stay-intro rv">Our partner hotels are all around Dadeland Mall, 17 to 18 miles from Secret Gardens.</p>
+<ul class="spots hotels rv" data-hotels></ul>
 <div class="more rv">
-<p>We put together a guide to getting around, what to see in Miami, and where to stop near Secret Gardens.</p>
+<p>Staying in an Airbnb, or already live in Florida? Our travel guide is for you too, with how to get around, where to eat and what to see.</p>
 <a href="travel.html">See the full travel guide</a>
 </div>
 </div>
@@ -542,8 +517,8 @@ details{border-bottom:1px solid #d9d0b4}
 </footer>
 </div>
 </div>
-<script src="hotel.js?v=1"></script>
-<script src="language.js?v=7"></script>
+<script src="hotel.js?v=2"></script>
+<script src="language.js?v=8"></script>
 <script>
 (() => {
   const html = document.documentElement, root = document.querySelector('.envelope'), site = document.querySelector('.site'), hero = document.querySelector('.hero');

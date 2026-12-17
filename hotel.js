@@ -1,23 +1,62 @@
-/* ===== HOTEL ROOM BLOCK: FILL THIS IN =====
-   Type between the quotes. It shows on the main website and on the Travel page.
-   Anything left empty says "Coming soon".
-   Write dates in English like the examples; the Spanish version is made for you. */
-const ROOM_BLOCK = {
-  link:   '',                    // the booking link from the hotel, e.g. 'https://www.hilton.com/...'
-  rate:   '$189',                // price per night before tax
-  total:  '$213.57',             // price per night with taxes and fees
-  nights: '',                    // nights guests can stay at that rate, e.g. 'November 1–5, 2027'
-  bookBy: 'November 11, 2027'    // last day to book at that rate
-};
+/* ===== HOTELS: FILL THIS IN =====
+   These cards show on the main website and on the Travel page.
+   Type between the quotes. While a rate is empty, the card asks guests to wait for the details.
+   To hide a hotel, change its  show: true  to  show: false .
+   Write dates in English like the examples; the Spanish version is made for you.
+
+     link     the hotel's booking link, starting with https://
+     rate     price per night before tax, like '$189'
+     total    price per night with taxes and fees, like '$213.57'
+     nights   nights guests can stay at that rate, like 'November 1–5, 2027'
+     bookBy   last day to book at that rate, like 'November 11, 2027'            */
+const HOTELS = [
+  {
+    name: 'Hampton Inn Miami Dadeland', show: true,
+    link: '', rate: '$189', total: '$213.57', nights: '', bookBy: 'November 11, 2027',
+
+    address: '8200 SW 70th Ave, Miami, FL 33143',
+    about: 'An easy, good-value stay on the north side of Dadeland Mall, with an outdoor pool.',
+    facts: [['Breakfast', 'Free'], ['Parking', 'Free'], ['Metrorail, Dadeland North', '10 min walk'], ['Dadeland Mall', '10 min walk']],
+    map: 'Hampton+Inn+Miami+Dadeland&query_place_id=ChIJCVU1gb3H2YgR7y9nKN_tEuc',
+    art: '<path class="f" d="M16 20h26v38H16z"/><path d="M16 58V20h26v38M42 32h16v26M10 58h52M23 28h4M31 28h4M23 36h4M31 36h4M48 40h4M48 48h4M25 58V47h8v11"/><path class="g" d="M29 11c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'
+  },
+  {
+    name: 'Miami Marriott Dadeland', show: true,
+    link: '', rate: '', total: '', nights: '', bookBy: '',
+
+    address: '9090 S Dadeland Blvd, Miami, FL 33156',
+    about: 'A full-service hotel with a restaurant, a bar and an outdoor pool, next to the Metrorail.',
+    facts: [['Breakfast', 'For a fee'], ['Parking', 'Valet, for a fee'], ['Metrorail, Dadeland South', '4 min walk'], ['Dadeland Mall', '6 min walk']],
+    map: 'Miami+Marriott+Dadeland&query_place_id=ChIJv2OQTqTH2YgRP8Fh3xVfWCU',
+    art: '<path class="f" d="M24 12h24v46H24z"/><path d="M24 58V12h24v46M14 58V40h10M48 40h10v18M8 58h56M30 20h4M38 20h4M30 28h4M38 28h4M30 36h4M38 36h4M18 47h3M51 47h3M32 58V46h8v12M24 12l12-6 12 6"/><path class="g" d="M58 14l1.500 3.800 3.800 1.500-3.800 1.500L58 24.600l-1.500-3.800-3.800-1.500 3.800-1.500z"/>'
+  },
+  {
+    name: 'Courtyard by Marriott Miami Dadeland', show: true,
+    link: '', rate: '', total: '', nights: '', bookBy: '',
+
+    address: '9075 S Dadeland Blvd, Miami, FL 33156',
+    about: 'A smaller, more casual Marriott with an outdoor pool, right across the street from the other one.',
+    facts: [['Breakfast', 'For a fee'], ['Parking', 'Valet, for a fee'], ['Metrorail, Dadeland South', '4 min walk'], ['Dadeland Mall', '6 min walk']],
+    map: 'Courtyard+by+Marriott+Miami+Dadeland&query_place_id=ChIJ61UTy6XH2YgRkDQcQ7UKwW8',
+    art: '<path class="f" d="M12 26h14v32H12zM46 26h14v32H46z"/><path d="M12 58V26h14v32M46 58V26h14v32M8 58h56M17 34h4M17 42h4M51 34h4M51 42h4M36 58V42M36 42c-3-6-8-6-11-2 4-1 8 0 11 2zM36 42c3-6 8-6 11-2-4-1-8 0-11 2zM36 42c-2-6 0-10 3-12 1 5 0 9-3 12z"/><path class="g" d="M36 14c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'
+  }
+];
 
 (() => {
-  const say = { rate: (v) => v + ' per night + tax' };
-  document.querySelectorAll('[data-room]').forEach((e) => {
-    const k = e.dataset.room, v = (ROOM_BLOCK[k] || '').trim();
-    e.textContent = v ? (say[k] ? say[k](v) : v) : 'Coming soon'; e.classList.toggle('soon', !v);
-  });
-  const link = ROOM_BLOCK.link.trim();
-  if (/^https:\/\//.test(link)) document.querySelectorAll('.stay .book').forEach((b) => {
-    const a = document.createElement('a'); a.className = 'book'; a.href = link; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Book a room'; b.replaceWith(a);
-  });
+  const row = (a, b, soon) => `<div><dt>${a}</dt><dd${soon ? ' class="soon"' : ''}>${b}</dd></div>`;
+  const line = (a, v, text) => v ? row(a, text || v) : row(a, 'Coming soon', true);
+  const card = (h) => {
+    const link = /^https:\/\//.test(h.link.trim()) ? h.link.trim().replace(/"/g, '%22') : '';
+    const deal = h.rate
+      ? `<dl class="deal">${line('Our group rate', h.rate, h.rate + ' per night + tax')}${line('Total per night, with tax', h.total)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}</dl>`
+      : '<p class="wait">We’re arranging a group rate here. Please wait for the details before you book.</p>';
+    const book = link ? `<a class="book" href="${link}" target="_blank" rel="noopener">Book a room</a>` : h.rate ? '<span class="book">Booking link coming soon</span>' : '';
+    return `<li class="spot hotel"><div class="pic"><svg viewBox="0 0 72 66" aria-hidden="true">${h.art}</svg></div><div class="say">
+<h4>${h.name}</h4><p class="when">${h.address}</p><p>${h.about}</p>
+<dl>${h.facts.map(([a, b]) => row(a, b)).join('')}</dl>
+${deal}
+<div class="stay-go">${book}<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${h.map}" target="_blank" rel="noopener">See it on a map</a></div></div></li>`;
+  };
+  const list = HOTELS.filter((h) => h.show);
+  document.querySelectorAll('[data-hotels]').forEach((e) => { e.innerHTML = list.map(card).join(''); e.dataset.hotels = list.length; });
 })();
