@@ -219,7 +219,7 @@
 .root.s-done>.lang{top:calc(clamp(14px,2.2vw,32px) + 14px);right:calc(clamp(14px,2.2vw,32px) + 14px);border-color:rgba(251,248,239,.5);background:rgba(30,34,18,.45);color:#fbf8ef}
 html:not(.env-on) .lang.in-menu{z-index:51;top:0;right:0;height:var(--navh,60px);padding:4px 14px 0 8px;box-sizing:border-box;border:0;border-radius:0;background:none;color:#fbf8ef;transition:opacity .5s,background .45s}
 html:not(.env-on) .in-menu .long{display:none}html:not(.env-on) .in-menu .short{display:inline}
-html:not(.env-on) .in-menu button{font-family:'DM Sans',system-ui,sans-serif;text-shadow:0 1px 8px rgba(20,24,10,.35)}
+html:not(.env-on) .in-menu button{font-family:Karla,system-ui,sans-serif;text-shadow:0 1px 8px rgba(20,24,10,.35)}
 @media (min-width:761px){.hero>nav.nav{padding-left:112px!important;padding-right:112px!important}html:not(.env-on) .lang.in-menu{height:56px;padding-top:2px}}
 @media (max-width:760px){
 .hero>nav.nav{right:96px}
