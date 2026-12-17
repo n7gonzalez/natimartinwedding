@@ -61,7 +61,7 @@
       "Natalia y Martin estudiaron ingeniería mecánica en la Universidad de Florida: Martin, de 2015 a 2020, y Natalia, de 2016 a 2021. Durante años caminaron por los mismos pasillos sin compartir ni una sola clase, aunque Martin siempre se fijó en ella. Con el tiempo se conectaron por las redes sociales y, durante los seis años siguientes, un ir y venir de mensajes alegres los mantuvo cerca el uno del otro.",
     "go gators!": "go gators!",
     "November 11, 2022": "11 de noviembre de 2022",
-    "Martin’s first time in San Diego": "La primera vez de Martin en San Diego",
+    "Martin and Nati meet in San Diego": "Martin y Nati se conocen en San Diego",
     "In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.":
       "En 2021, Natalia se mudó al oeste para empezar su doctorado en UC San Diego. Un año después, Martin regresaba a casa desde Taiwán e hizo una parada en la ciudad para ver a unos viejos amigos. Llevaba años admirando las fotos que Natalia publicaba de San Diego, así que le escribió para pedirle recomendaciones. Ella le mandó la lista de sus lugares favoritos y luego se ofreció a mostrárselos ella misma. Al día siguiente pasaron doce horas de ensueño paseando de un lugar a otro. La conexión fue inmediata, y pronto se dieron cuenta de todo lo que tenían en común.",
     "first meet up": "primer encuentro",
