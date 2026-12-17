@@ -1,0 +1,89 @@
+/* The hotel card (main website and Travel page) */
+.stay{display:grid;grid-template-columns:1.1fr 1fr;gap:40px 56px;padding:36px;background:#fbf8ef;border-radius:6px;border-top:4px solid #6e1430}
+.stay h3{margin:0;font:500 36px/1.1 'Cormorant Garamond',serif;color:#3b3022}
+.stay h4{margin:0 0 6px;font:italic 400 24px/1.2 'Cormorant Garamond',serif;color:#8a5a2b}
+.stay p{margin:0}.stay-main{display:flex;flex-direction:column;gap:16px}.stay-main h4{margin-bottom:-10px}
+.stay dl{margin:0}.stay dl div{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:10px 0;border-bottom:1px solid #ded6bb}
+.stay dt{color:#3b3022}.stay dd{margin:0;flex:none;max-width:58%;text-wrap:balance;text-align:right;font-weight:600;color:#4f5634}
+.stay .deal{border-top:1px solid #ded6bb}.stay .deal dd{color:#6e1430}.stay .deal dd.soon{font-weight:400;font-style:italic;color:#6b6a4c}
+.stay .note{margin-top:12px;font-size:14px;color:#6b6a4c}
+.stay-go{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.stay-go>*{display:inline-flex;align-items:center;min-height:48px;box-sizing:border-box;padding:0 26px;border-radius:999px;border:1px solid #4f5634;font:600 15px Karla,sans-serif;text-decoration:none}
+.stay-go .book{background:#6e1430;border-color:#6e1430;color:#fbf8ef}.stay-go .book:hover{background:#4a0c20}
+.stay-go span.book{background:none;border:1px dashed #b9ad86;color:#6b6a4c}.stay-go span.book:hover{background:none}
+.stay-go .map{color:#4f5634}.stay-go .map:hover{background:#4f5634;color:#fbf8ef}
+@media (max-width:860px){.stay{grid-template-columns:1fr;gap:32px;padding:28px 24px}}
+@media (max-width:480px){.stay dl:not(.deal) dd{max-width:7.2em}}
+.more{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.more p{margin:0;max-width:560px;font:italic 400 24px/1.35 'Cormorant Garamond',serif;color:#4f5634}
+.more a{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#4f5634;color:#fbf8ef;text-decoration:none;font:600 15px Karla,sans-serif}
+.more a:hover{background:#3a3f28;color:#fbf8ef}
+
+/* ===== The Travel page ===== */
+html:has(body.guide){scroll-behavior:smooth}
+body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;background:#e4dfd3}
+.guide::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(243,238,221,.62),rgba(243,238,221,.62)),#e4dfd3 url(wedding-media/linen.jpg) 50% 50%/cover no-repeat}
+.guide .wrap{position:relative;max-width:1080px;margin:0 auto;padding:0 24px}
+.guide section[id]{scroll-margin-top:calc(var(--navh,60px) + 24px);padding-bottom:104px}
+.guide a{color:#6e1430}.guide a:focus-visible{outline:2px solid #6e1430;outline-offset:3px;border-radius:4px}
+.guide .hero>nav.nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;box-sizing:border-box;padding:20px 24px 14px;font:500 15px/1.2 Karla,system-ui,sans-serif;letter-spacing:.02em;background:#3a3f28;box-shadow:0 8px 24px rgba(20,24,10,.18)}
+.guide .nav a{padding:4px 0;color:#fbf8ef;text-decoration:none;-webkit-font-smoothing:antialiased}
+.guide .nav a:hover{color:#e3d9b8}.guide .nav a:focus-visible{outline-color:#e3c48f}
+.guide .nav [aria-current]{box-shadow:0 2px #e3c48f}
+.guide .nav .home{position:absolute;left:24px;top:20px;color:#e3d9b8}
+@media (max-width:1280px){.guide .nav .home{position:static}}
+.guide .hero{position:relative;padding:170px 0 72px}
+.guide .hang{position:absolute;top:0;right:-30px;width:min(34vw,520px);height:auto;pointer-events:none}
+.guide .over{margin:0;font:italic 400 28px/1.2 'Cormorant Garamond',serif;color:#8a5a2b}
+.guide h1{margin:6px 0 20px;font:400 clamp(84px,10vw,124px)/1 'Pinyon Script',cursive;color:#6e1430}
+.guide .intro{margin:0;max-width:600px;font-size:18px}
+.guide .jump{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
+.guide .jump a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid #8c8f6a;border-radius:999px;color:#3a3f28;text-decoration:none;font-weight:600;font-size:15px}
+.guide .jump a:hover{background:#4f5634;border-color:#4f5634;color:#fbf8ef}
+.guide h2{margin:0 0 28px;font:500 52px/1.1 'Cormorant Garamond',serif;color:#3b3022}
+.guide .lead{margin:0 0 24px;max-width:640px}
+.guide h2+.lead{margin-top:-14px}
+.guide .set+.set,.guide .lead+.set{margin-top:56px}
+.guide h3{margin:0 0 6px;font:italic 400 32px/1.2 'Cormorant Garamond',serif;color:#6e1430}
+.guide .set>h3+.spots{margin-top:20px}
+.spots{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.spots.two{grid-template-columns:repeat(2,1fr)}
+.spot{display:flex;flex-direction:column;background:#fbf8ef;border-radius:6px;overflow:hidden}
+.pic{display:grid;place-items:center;height:150px;background:#dfe0c6}
+.spot:nth-child(3n+2) .pic{background:#ecd9c8}.spot:nth-child(3n) .pic{background:#d8dfe2}
+.spots.two .spot:nth-child(4n+3) .pic{background:#d8dfe2}.spots.two .spot:nth-child(4n) .pic{background:#e6d5da}
+.pic img{width:100%;height:100%;object-fit:cover}
+.pic svg{width:116px;height:106px;fill:none;stroke:#3a3f28;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.pic .f{fill:rgba(251,248,239,.8);stroke:none}.pic .g{fill:#6e1430;stroke:none}.pic .k{stroke:#8a5a2b}
+.say{display:flex;flex-direction:column;flex:1;padding:24px 26px 22px}
+.say p{margin:0}.guide .say h4{margin:0 0 4px;font:500 27px/1.15 'Cormorant Garamond',serif;color:#3b3022}
+.say .when{margin-bottom:10px;font-weight:600;font-size:15px;line-height:1.4;color:#8a5a2b}
+.say h4+p:not(.when){margin-top:6px}
+.say .fine{margin-top:12px;font-size:15px;line-height:1.5;color:#5b5c40}
+.say .go{display:flex;gap:24px;margin-top:auto;padding-top:12px}
+.say .go a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;text-underline-offset:4px}
+.tips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:36px 56px}
+.tips li{padding-top:20px;border-top:1px solid #a9a27c}
+.tips h4{margin:0 0 6px;font:500 28px/1.15 'Cormorant Garamond',serif;color:#3b3022}.tips p{margin:0}
+.guide .band{background:url(wedding-media/painting.webp) 50% 80%/cover}
+@media (max-width:980px){.spots{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+.guide .hero>nav.nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;gap:0 22px;padding:16px 24px 12px}
+.guide .nav::-webkit-scrollbar{display:none}.guide .nav a{flex:none}
+.guide .hero{padding:190px 0 56px}.guide .hang{width:230px;right:-20px}
+.guide section[id]{padding-bottom:80px}.guide h2{font-size:44px}.guide .pic{height:130px}
+.tips{grid-template-columns:1fr;gap:28px}
+}
+@media (max-width:640px){.spots,.spots.two{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html:has(body.guide){scroll-behavior:auto}}
+.guide .stay h3{margin:0;font:500 36px/1.1 'Cormorant Garamond',serif;color:#3b3022}
+.guide .stay-go .book{color:#fbf8ef}.guide .stay-go span.book{color:#6b6a4c}.guide .stay-go .map{color:#4f5634}.guide .stay-go .map:hover{color:#fbf8ef}
+.guide .site{overflow-x:clip}
+/* phones: the picture sits beside the words, so the list stays short */
+@media (max-width:640px){
+.spots,.spots.two{gap:14px}
+.spot{flex-direction:row}.guide .pic{flex:none;width:84px;height:auto;align-items:start;padding-top:20px;box-sizing:border-box}
+.pic svg{width:62px;height:57px}
+.say{padding:18px 20px 12px}.guide .say h4{font-size:25px}
+}
+@media (max-width:760px){.guide .hero>nav.nav{right:96px;background:none;box-shadow:none}.guide .menu-back{opacity:1!important}}

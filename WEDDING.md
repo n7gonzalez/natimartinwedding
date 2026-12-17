@@ -80,10 +80,12 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 - [x] Seven earthy colour swatches
 - [x] "Wear something already loved" note
 
-#### 7. Getting here (`#travel`)
-- [x] Tips: Flying in · Book early · Getting around
+#### 7. Travel (`#travel`, plus its own page `travel.html`)
+- [x] Travel page: getting around, what to see, Thanksgiving weekend (English and Spanish)
+- [ ] Where to eat (nothing yet)
 - [x] Hotel card: Hampton Inn Miami Dadeland, distances, map button
-- [ ] Room block: booking link, rate, nights and book-by date (search `ROOM_BLOCK` in `full-website.html`)
+- [x] Room block: $189 per night + tax ($213.57 total), book by November 11, 2027
+- [ ] Room block: booking link and nights covered (top of `hotel.js`; shows on both pages)
 - [ ] Parking recommendations
 
 #### 8. Little moments (`#gallery`)
@@ -216,25 +218,14 @@ Link: Add to calendar (`wedding.ics`)
 - Seven colour swatches: `#5d7a2b` `#7B825A` `#8494A1` `#937C91` `#b15a03` `#681b14` `#491B12`
 - In the spirit of our love for the environment, we warmly encourage you to wear something already loved — whether borrowed, thrifted, or rediscovered in your own wardrobe.
 
-### 7. Getting here (`#travel`)
+### 7. Travel (`#travel`)
 
-- Heading: **Getting here**
+- Heading: **Travel**
 - Intro: Where to stay, and how to find us
+- Hotel card: Hampton Inn Miami Dadeland, 8200 SW 70th Ave, Miami, Florida 33143. The rate, dates and booking link live at the top of `hotel.js`.
+- Button: See the full travel guide, opens `travel.html`
 
-**Where to stay: Hampton Inn Miami Dadeland**
-8200 SW 70th Ave, Miami, Florida 33143
-We’re reserving a block of rooms here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.
-Group rate, nights, book-by date and booking link: coming soon (fill in `ROOM_BLOCK` in `full-website.html`).
-From the hotel: Secret Gardens 18 miles, about 50 min · MIA 12 miles, about 30 min · Metrorail Dadeland North 10 min walk · Dadeland Mall 10 min walk · Fairchild 4 miles, about 15 min · Vizcaya 8 miles, about 30 min
-
-**Flying in**
-Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.
-
-**Book early**
-The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.
-
-**Getting around**
-Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Parking details are on the way.
+The words of the guide are in `travel.html`, its look is in `travel.css`, and its Spanish is in `language.js` under "Travel page". Its menu links point to `full-website.html`; change them if that file is ever renamed.
 
 ### 8. Little moments (`#gallery`)
 

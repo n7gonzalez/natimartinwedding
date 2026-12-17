@@ -126,11 +126,8 @@
       "Por nuestro amor al medio ambiente, los animamos con mucho cariño a usar algo que ya haya sido querido: prestado, de segunda mano o redescubierto en su propio clóset.",
 
     // Travel
-    "Getting here": "Cómo llegar",
     "Where to stay, and how to find us": "Dónde quedarse y cómo encontrarnos",
     "Where to stay": "Dónde quedarse",
-    "We’re reserving a block of rooms here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.":
-      "Estamos reservando un grupo de habitaciones aquí para nuestros invitados. El desayuno caliente, el estacionamiento y el wifi son gratis, y hay piscina al aire libre.",
     "Our group rate": "Nuestra tarifa de grupo",
     "Nights at this rate": "Noches con esta tarifa",
     "Book by": "Reservar hasta el",
@@ -144,14 +141,176 @@
     "Drive times are for a weekday afternoon, so leave extra time on the holiday weekend. The Metrorail also reaches the airport, Vizcaya and downtown Miami.":
       "Los tiempos en carro son de una tarde entre semana, así que salgan con tiempo de sobra durante el fin de semana festivo. El Metrorail también llega al aeropuerto, a Vizcaya y al centro de Miami.",
     "Flying in": "En avión",
-    "Miami International (MIA) is the closest major airport, about an hour's drive north of Homestead. Fort Lauderdale (FLL) is a little further but often cheaper.":
-      "El Aeropuerto Internacional de Miami (MIA) es el aeropuerto principal más cercano, a una hora en carro al norte de Homestead. El de Fort Lauderdale (FLL) queda un poco más lejos, pero suele ser más económico.",
     "Book early": "Reserven con tiempo",
-    "The wedding falls on the day after Thanksgiving, one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.":
-      "La boda es el día después de Acción de Gracias (Thanksgiving), uno de los fines de semana con más viajeros del año. Reserven vuelos y habitaciones lo antes posible.",
     "Getting around": "Cómo moverse",
-    "Secret Gardens is in Homestead, well south of the city, so plan on a rental car or rideshare. Parking details are on the way.":
-      "Secret Gardens está en Homestead, bastante al sur de la ciudad, así que cuenten con alquilar un carro o usar Uber o Lyft. Pronto daremos detalles del estacionamiento.",
+
+    // Travel page (travel.html)
+    "Miami International (MIA) is the closest major airport. Fort Lauderdale (FLL) is a little further but often cheaper.":
+      "El Aeropuerto Internacional de Miami (MIA) es el aeropuerto principal más cercano. El de Fort Lauderdale (FLL) queda un poco más lejos, pero suele ser más económico.",
+    "From MIA to the hotel":
+      "Del aeropuerto (MIA) al hotel",
+    "On weekdays, take the Metrorail Orange Line straight to Dadeland North. On weekends and holidays, ride it to Earlington Heights and switch to a southbound train. A rideshare takes about 30 minutes.":
+      "Entre semana, tomen la línea naranja del Metrorail directo a Dadeland North. Los fines de semana y feriados, vayan hasta Earlington Heights y cambien a un tren hacia el sur. En Uber o Lyft son unos 30 minutos.",
+    "The hotel has no airport shuttle.":
+      "El hotel no tiene transporte al aeropuerto.",
+    "Riding the Metrorail":
+      "En el Metrorail",
+    "Trains run from 5 am to midnight. Pay by tapping a contactless card or phone at the gate, since cash isn’t accepted. Downtown, the Metromover is free.":
+      "Los trenes funcionan de 5 a. m. a medianoche. Paguen acercando una tarjeta sin contacto o el teléfono a la entrada, porque no aceptan efectivo. En el centro, el Metromover es gratis.",
+    "A ride is $2.75 starting in February 2027.":
+      "El pasaje cuesta $2.75 a partir de febrero de 2027.",
+    "Schedules":
+      "Horarios",
+    "Getting to the wedding":
+      "Cómo llegar a la boda",
+    "Secret Gardens is in Homestead, about 18 miles south of the hotel, so plan on a rental car or rideshare. Parking details are on the way.":
+      "Secret Gardens está en Homestead, a unas 18 millas al sur del hotel, así que cuenten con alquilar un carro o usar Uber o Lyft. Pronto daremos detalles del estacionamiento.",
+    "10 min walk":
+      "10 min a pie",
+    "Macy’s, Nordstrom, Saks and plenty of food. It’s the obvious stop for Black Friday shopping.":
+      "Macy’s, Nordstrom, Saks y mucha comida. Es la parada ideal para las compras del Black Friday.",
+    "See map":
+      "Ver mapa",
+    "Between the two Dadeland stations":
+      "Entre las dos estaciones de Dadeland",
+    "Walkable blocks of casual restaurants, cafes and bars, good for an easy dinner or a nightcap.":
+      "Calles para caminar, con restaurantes informales, cafés y bares, perfectas para una cena sencilla o un último trago.",
+    "Douglas Road station, about 10 min":
+      "Estación Douglas Road, unos 10 min",
+    "Hop on the free trolley up Ponce de Leon Blvd for shops and restaurants.":
+      "Súbanse al trolley gratis por Ponce de Leon Blvd para ir de tiendas y restaurantes.",
+    "The trolley doesn’t run on Sundays or Thanksgiving Day.":
+      "El trolley no funciona los domingos ni el Día de Acción de Gracias.",
+    "Website":
+      "Sitio web",
+    "Coconut Grove station, about 13 min":
+      "Estación Coconut Grove, unos 13 min",
+    "A bayside village with sidewalk cafes, boutiques, CocoWalk, Peacock Park and Dinner Key Marina. It’s about a mile from the station by free trolley or rideshare.":
+      "Un barrio junto a la bahía con cafés en la acera, boutiques, CocoWalk, Peacock Park y Dinner Key Marina. Queda a una milla de la estación, en trolley gratis o Uber.",
+    "Vizcaya station, about 15 min":
+      "Estación Vizcaya, unos 15 min",
+    "A 1916 bayfront estate with formal gardens. Buy timed tickets ahead.":
+      "Una mansión de 1916 frente a la bahía, con jardines formales. Compren las entradas con hora por adelantado.",
+    "9:30 am to 4:30 pm, closed Tuesdays":
+      "9:30 a. m. a 4:30 p. m., cierra los martes",
+    "Brickell station, about 18 min":
+      "Estación Brickell, unos 18 min",
+    "High-rise dining and nightlife at Brickell City Centre and Mary Brickell Village. You can switch to the free Metromover here.":
+      "Restaurantes y vida nocturna entre rascacielos, en Brickell City Centre y Mary Brickell Village. Aquí pueden cambiar al Metromover, que es gratis.",
+    "Downtown Miami":
+      "Centro de Miami",
+    "Government Center station, about 22 min":
+      "Estación Government Center, unos 22 min",
+    "The free Metromover loops to Bayside Marketplace, Bayfront Park, the Pérez Art Museum and the Frost Science Museum.":
+      "El Metromover gratis pasa por Bayside Marketplace, Bayfront Park, el Pérez Art Museum y el Frost Science Museum.",
+    "10 min from Government Center station":
+      "10 min desde la estación Government Center",
+    "Street-art murals, galleries, breweries and rooftop bars.":
+      "Murales de arte urbano, galerías, cervecerías y bares en azoteas.",
+    "Little Havana":
+      "La Pequeña Habana",
+    "10 min from Brickell":
+      "10 min desde Brickell",
+    "Calle Ocho, Domino Park, Cuban coffee windows and live salsa at night.":
+      "La Calle Ocho, el Parque del Dominó, ventanitas de café cubano y salsa en vivo por la noche.",
+    "20 to 25 min from downtown":
+      "De 20 a 25 min desde el centro",
+    "Art Deco hotels on Ocean Drive, the beach at Lummus Park and Lincoln Road.":
+      "Hoteles art déco en Ocean Drive, la playa de Lummus Park y Lincoln Road.",
+    "15 min from the hotel":
+      "15 min desde el hotel",
+    "83 acres of palms, orchids and lakes.":
+      "Más de 33 hectáreas de palmas, orquídeas y lagos.",
+    "Daily, 10 am to 5 pm. Adults from $24.95 online":
+      "Todos los días de 10 a. m. a 5 p. m. Adultos desde $24.95 en línea",
+    "30 min from the hotel":
+      "30 min desde el hotel",
+    "Quieter beaches and the Cape Florida Lighthouse.":
+      "Playas más tranquilas y el faro de Cape Florida.",
+    "15 min from Secret Gardens":
+      "15 min desde Secret Gardens",
+    "A famous fruit stand since 1959, with fresh-fruit milkshakes and a free petting zoo.":
+      "Un puesto de frutas famoso desde 1959, con batidos de fruta fresca y una granjita gratis para visitar a los animales.",
+    "Daily, 9 am to 6 pm. Closed Thanksgiving Day":
+      "Todos los días de 9 a. m. a 6 p. m. Cierra el Día de Acción de Gracias",
+    "Cult-favorite cinnamon rolls, now at 16790 SW 177th Ave. Expect a line.":
+      "Los roles de canela más queridos de la zona, ahora en 16790 SW 177th Ave. Cuenten con hacer fila.",
+    "Tuesday to Sunday, 8 am to 5:30 pm in season":
+      "De martes a domingo, de 8 a. m. a 5:30 p. m. en temporada",
+    "10 min from Secret Gardens":
+      "10 min desde Secret Gardens",
+    "A garden of carved coral rock that one man built over 28 years.":
+      "Un jardín de piedra de coral tallada que un solo hombre construyó en 28 años.",
+    "Daily, 9 am to 8 pm. Adults $25, ages 5 to 12 $10":
+      "Todos los días de 9 a. m. a 8 p. m. Adultos $25, de 5 a 12 años $10",
+    "A 37-acre grove of tropical fruit trees, with tastings.":
+      "Quince hectáreas de árboles frutales tropicales, con degustaciones.",
+    "Daily, 10 am to 5 pm. Adults $15, ages 6 to 11 $8. Closed Thanksgiving Day":
+      "Todos los días de 10 a. m. a 5 p. m. Adultos $15, de 6 a 11 años $8. Cierra el Día de Acción de Gracias",
+    "Tropical fruit wines and a taproom among waterfalls and tiki huts.":
+      "Vinos de frutas tropicales y cervecería entre cascadas y chozas tiki.",
+    "20 min from Secret Gardens":
+      "20 min desde Secret Gardens",
+    "A bay and reef park. Book a boat, paddle or snorkel tour with the Biscayne National Park Institute.":
+      "Un parque de bahía y arrecifes. Reserven un paseo en bote, en kayak o de snorkel con el Biscayne National Park Institute.",
+    "Visitor center 9 am to 5 pm, closed Thanksgiving Day":
+      "Centro de visitantes de 9 a. m. a 5 p. m., cierra el Día de Acción de Gracias",
+    "25 to 35 min from Secret Gardens":
+      "25 a 35 min desde Secret Gardens",
+    "Walk the Anhinga Trail boardwalk at Royal Palm to see alligators and wading birds.":
+      "Recorran la pasarela Anhinga Trail, en Royal Palm, para ver caimanes y aves zancudas.",
+    "$35 per car for 7 days. Open Thanksgiving Day":
+      "$35 por carro por 7 días. Abre el Día de Acción de Gracias",
+    "Travel | Natalia & Martin":
+      "Viaje | Natalia & Martin",
+    "← Back to the website":
+      "← Volver al sitio",
+    "Your guide to Miami":
+      "Su guía de Miami",
+    "Where to stay, how to get around and what to see while you’re here. Plan to be in town from Thursday, November 25 through Sunday, November 28, 2027.":
+      "Dónde quedarse, cómo moverse y qué ver mientras estén aquí. Planeen estar en la ciudad del jueves 25 al domingo 28 de noviembre de 2027.",
+    "What to see":
+      "Qué ver",
+    "Thanksgiving weekend":
+      "Fin de semana de Acción de Gracias",
+    "Times are approximate. Hours and prices change, so check each place’s website the week before.":
+      "Los tiempos son aproximados. Los horarios y precios cambian, así que revisen el sitio web de cada lugar la semana antes.",
+    "Steps from the hotel":
+      "A pasos del hotel",
+    "Along the Metrorail":
+      "En la ruta del Metrorail",
+    "No car needed. Each stop is a northbound ride from Dadeland North.":
+      "No hace falta carro. A cada parada se llega en el tren hacia el norte desde Dadeland North.",
+    "Worth a short ride":
+      "Vale la pena el viaje",
+    "The train doesn’t reach these, but they’re easy by car or rideshare.":
+      "El tren no llega a estos lugares, pero es fácil ir en carro o en Uber.",
+    "Near Secret Gardens":
+      "Cerca de Secret Gardens",
+    "Homestead and the Redland are farm country, with two national parks next door. You’ll need a car.":
+      "Homestead y el Redland son tierra de cultivo, con dos parques nacionales al lado. Van a necesitar carro.",
+    "It’s one of the busiest travel weekends of the year. Lock in flights and rooms as soon as you can.":
+      "Es uno de los fines de semana con más viajeros del año. Reserven vuelos y habitaciones lo antes posible.",
+    "Thursday, November 25":
+      "Jueves 25 de noviembre",
+    "Thanksgiving is the quiet day, and many places close. Everglades National Park stays open. Book dinner reservations early.":
+      "Acción de Gracias es el día tranquilo y muchos lugares cierran. El Everglades National Park sí abre. Reserven la cena con tiempo.",
+    "Friday, November 26":
+      "Viernes 26 de noviembre",
+    "It’s the wedding, and it’s also Black Friday. Leave extra time on the road to Secret Gardens.":
+      "Es la boda, y también es Black Friday. Salgan con tiempo de sobra hacia Secret Gardens.",
+    "Saturday and Sunday":
+      "Sábado y domingo",
+    "The best days for day trips. The airport train needs a change at Earlington Heights on weekends.":
+      "Los mejores días para pasear. Los fines de semana, el tren al aeropuerto requiere un cambio en Earlington Heights.",
+    "We’ve arranged a group rate here for our guests. Hot breakfast, parking and Wi-Fi are free, and there’s an outdoor pool.":
+      "Conseguimos una tarifa de grupo aquí para nuestros invitados. El desayuno caliente, el estacionamiento y el wifi son gratis, y hay piscina al aire libre.",
+    "Total per night, with tax":
+      "Total por noche, con impuestos",
+    "We put together a guide to getting around, what to see in Miami, and where to stop near Secret Gardens.":
+      "Preparamos una guía sobre cómo moverse, qué ver en Miami y dónde parar cerca de Secret Gardens.",
+    "See the full travel guide":
+      "Ver la guía de viaje completa",
 
     // Gallery
     "Little moments": "Pequeños momentos",
@@ -255,7 +414,7 @@
   const MONTHS = { January: 'enero', February: 'febrero', March: 'marzo', April: 'abril', May: 'mayo', June: 'junio', July: 'julio', August: 'agosto', September: 'septiembre', October: 'octubre', November: 'noviembre', December: 'diciembre' };
   const DATES = new RegExp('^(' + Object.keys(MONTHS).join('|') + ') (\\d+)(?:\\s*[–-]\\s*(?:(' + Object.keys(MONTHS).join('|') + ') )?(\\d+))?, (\\d{4})$');
   const PATTERNS = [[DATES, (x, m, d, m2, d2, y) => d + (!d2 ? '' : m2 ? ' de ' + MONTHS[m] + ' al ' + d2 : '–' + d2) + ' de ' + MONTHS[m2 || m] + ' de ' + y],
-    [/^(\S+) per night$/, '$1 por noche'], [/^(\d+) miles, about (\d+) min$/, '$1 millas, unos $2 min'], [/^(\d+) min walk$/, '$1 min a pie'], [/^(\d\d)\.(\d\d)\.(\d\d)$/, '$2.$1.$3'], [/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
+    [/^(\S+) per night \+ tax$/, '$1 por noche + impuestos'], [/^(\d+) miles, about (\d+) min$/, '$1 millas, unos $2 min'], [/^(\d+) min walk$/, '$1 min a pie'], [/^(\d\d)\.(\d\d)\.(\d\d)$/, '$2.$1.$3'], [/^(\d+:\d\d) pm$/, '$1 p. m.'], [/^Photo (\d+) of (\d+)$/, 'Foto $1 de $2']];
 
   const html = document.documentElement, KEY = 'wedding-language';
   const spanish = (t, node) => {
