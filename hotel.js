@@ -15,7 +15,7 @@ const HOTELS = [
     link: '', rate: '$189', total: '$213.57', nights: '', bookBy: 'November 11, 2027',
 
     address: '8200 SW 70th Ave, Miami, FL 33143',
-    about: 'An easy, good-value stay on the north side of Dadeland Mall, with an outdoor pool.',
+    about: 'Good value, with an outdoor pool.',
     facts: [['Breakfast', 'Free'], ['Parking', 'Free'], ['Metrorail, Dadeland North', '10 min walk'], ['Dadeland Mall', '10 min walk']],
     map: 'Hampton+Inn+Miami+Dadeland&query_place_id=ChIJCVU1gb3H2YgR7y9nKN_tEuc',
     art: '<path class="f" d="M16 20h26v38H16z"/><path d="M16 58V20h26v38M42 32h16v26M10 58h52M23 28h4M31 28h4M23 36h4M31 36h4M48 40h4M48 48h4M25 58V47h8v11"/><path class="g" d="M29 11c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'
@@ -25,7 +25,7 @@ const HOTELS = [
     link: '', rate: '', total: '', nights: '', bookBy: '',
 
     address: '9090 S Dadeland Blvd, Miami, FL 33156',
-    about: 'A full-service hotel with a restaurant, a bar and an outdoor pool, next to the Metrorail.',
+    about: 'Full service, with a restaurant, bar and pool.',
     facts: [['Breakfast', 'For a fee'], ['Parking', 'Valet, for a fee'], ['Metrorail, Dadeland South', '4 min walk'], ['Dadeland Mall', '6 min walk']],
     map: 'Miami+Marriott+Dadeland&query_place_id=ChIJv2OQTqTH2YgRP8Fh3xVfWCU',
     art: '<path class="f" d="M24 12h24v46H24z"/><path d="M24 58V12h24v46M14 58V40h10M48 40h10v18M8 58h56M30 20h4M38 20h4M30 28h4M38 28h4M30 36h4M38 36h4M18 47h3M51 47h3M32 58V46h8v12M24 12l12-6 12 6"/><path class="g" d="M58 14l1.500 3.800 3.800 1.500-3.800 1.500L58 24.600l-1.500-3.800-3.800-1.500 3.800-1.500z"/>'
@@ -35,7 +35,7 @@ const HOTELS = [
     link: '', rate: '', total: '', nights: '', bookBy: '',
 
     address: '9075 S Dadeland Blvd, Miami, FL 33156',
-    about: 'A smaller, more casual Marriott with an outdoor pool, right across the street from the other one.',
+    about: 'Smaller and more casual, with a pool.',
     facts: [['Breakfast', 'For a fee'], ['Parking', 'Valet, for a fee'], ['Metrorail, Dadeland South', '4 min walk'], ['Dadeland Mall', '6 min walk']],
     map: 'Courtyard+by+Marriott+Miami+Dadeland&query_place_id=ChIJ61UTy6XH2YgRkDQcQ7UKwW8',
     art: '<path class="f" d="M12 26h14v32H12zM46 26h14v32H46z"/><path d="M12 58V26h14v32M46 58V26h14v32M8 58h56M17 34h4M17 42h4M51 34h4M51 42h4M36 58V42M36 42c-3-6-8-6-11-2 4-1 8 0 11 2zM36 42c3-6 8-6 11-2-4-1-8 0-11 2zM36 42c-2-6 0-10 3-12 1 5 0 9-3 12z"/><path class="g" d="M36 14c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'

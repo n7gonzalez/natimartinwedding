@@ -96,8 +96,30 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 /* on phones the hotel cards need the full width for their details */
 @media (max-width:640px){.spot.hotel{flex-direction:column}.spots .hotel .pic{width:auto;height:96px;padding-top:0;align-items:center}}
 @media (max-width:640px){.guide .spots:has(.shot) .spot:not(.shot) .pic{height:auto}.spot.shot{flex-direction:column}.guide .spots .spot.shot .pic{width:auto;height:190px;padding:0}}
-/* Photo credits at the bottom of the Travel page */
-.credits{margin:0 0 70px;font-size:15px;line-height:1.5;color:#5b5c40}
-.credits summary{cursor:pointer;padding:10px 0;width:fit-content}.credits p{max-width:640px;margin:8px 0 16px;font-size:inherit;line-height:inherit}
-.credits ul{list-style:none;margin:0;padding:0;columns:2 300px;column-gap:40px}.credits li{margin:0 0 8px;break-inside:avoid}
-.credits a{color:inherit}.credits span::before{content:"· "}.credits span::after{content:" ·"}
+/* Compact layout for the Travel page, so the guide stays short */
+.guide{font-size:16px;line-height:1.5}
+.guide .hero{padding:120px 0 40px}.guide h1{font-size:clamp(76px,8vw,100px);margin:2px 0 12px}.guide .jump{margin-top:20px}
+.guide section[id]{padding-bottom:60px}.guide h2{margin-bottom:16px;font-size:42px}.guide h2+.lead{margin-top:-8px}
+.guide h3{font-size:27px}.guide .lead{margin-bottom:16px}.guide .set+.set,.guide .lead+.set{margin-top:32px}.guide .set>h3+.spots{margin-top:12px}
+.guide .spots:not(.hotels){grid-template-columns:repeat(4,1fr);gap:16px}
+.guide .spots .spot.shot .pic{height:auto;background:none}.guide .shot .pic img{height:112px}
+.cred{display:block;padding:5px 16px 0;font-size:11px;line-height:1.35;color:#5b5c40}.guide .cred a{color:inherit;text-decoration:none}.guide .cred a:hover{text-decoration:underline}.cred i{font-style:normal}
+.guide .shot .say{padding:8px 16px 10px}.guide .shot h4{font-size:21px;margin-bottom:2px}
+.guide .shot .when{margin-bottom:4px;font-size:14px;line-height:1.35}.guide .shot p{font-size:15px;line-height:1.4}
+.guide .shot .go{gap:18px;padding-top:4px}.guide .shot .go a{min-height:32px;font-size:14px}
+.guide .fine-print{margin-top:14px}
+.guide .hotels{gap:16px}.guide .hotel .pic{display:none}.guide .hotel .say{padding:18px 20px 16px}
+.guide .hotel h4{font-size:24px}.guide .hotel .when{margin-bottom:4px;font-size:14px}.guide .hotel p{font-size:15px}
+.guide .hotel dl:not(.deal){display:grid;grid-template-columns:auto auto;justify-content:space-between;gap:6px 16px;margin-top:10px;padding-top:10px}
+.guide .hotel dl:not(.deal) div{display:block;padding:0;border:0;font-size:14px;line-height:1.35}.guide .hotel dl:not(.deal) dd{max-width:none;text-align:left}
+.guide .hotel .deal{margin-top:10px;padding:4px 12px;font-size:14px}.guide .hotel .deal div{padding:5px 0}.guide .hotel .wait{margin-top:10px;padding:10px 12px;font-size:14px}
+.guide .stay-go{gap:8px;padding-top:12px}.guide .stay-go>*{min-height:40px;padding:0 14px;font-size:14px}
+.guide .tips{grid-template-columns:repeat(4,1fr);gap:20px 24px}.guide .tips li{padding-top:12px}.guide .tips h4{font-size:22px}
+@media (max-width:980px){.guide .spots:not(.hotels){grid-template-columns:repeat(3,1fr)}.guide .tips{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.guide .hero{padding:130px 0 32px}.guide section[id]{padding-bottom:48px}.guide h2{font-size:38px}.guide .spots:not(.hotels){grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){ /* phones: a small picture beside the words */
+.guide .spots:not(.hotels){grid-template-columns:1fr;gap:10px}
+.guide .spot.shot{flex-direction:row}.guide .spots .spot.shot .pic{display:flex;flex-direction:column;width:112px}
+.guide .shot .pic img{flex:1 1 112px;height:0;min-height:112px}.cred{padding:4px 4px 6px 10px}.guide .shot .say{min-width:0;padding:10px 14px 4px}.guide .shot .go a{min-height:40px}.guide .shot .go{padding-top:0}
+.guide .tips{grid-template-columns:1fr;gap:14px}.guide .tips li{padding-top:10px}
+.guide .jump{gap:8px}.guide .jump a{padding:0 15px;font-size:14px}}
