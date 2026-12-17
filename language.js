@@ -200,8 +200,8 @@
       "Estación Coconut Grove, unos 13 min",
     "A bayside village with sidewalk cafes, boutiques, CocoWalk, Peacock Park and Dinner Key Marina. It’s about a mile from the station by free trolley or rideshare.":
       "Un barrio junto a la bahía con cafés en la acera, boutiques, CocoWalk, Peacock Park y Dinner Key Marina. Queda a una milla de la estación, en trolley gratis o Uber.",
-    "Palm trees along the stone seawall at Vizcaya, on Biscayne Bay":
-      "Palmeras junto al malecón de piedra de Vizcaya, en Biscayne Bay",
+    "The villa at Vizcaya seen across its formal gardens and a pond":
+      "La villa de Vizcaya vista desde sus jardines formales y un estanque",
     "Vizcaya station, about 15 min":
       "Estación Vizcaya, unos 15 min",
     "A 1916 bayfront estate with formal gardens. Buy timed tickets ahead.":
