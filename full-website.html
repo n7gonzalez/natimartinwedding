@@ -182,9 +182,8 @@ details{border-bottom:1px solid #d9d0b4}
 .frame{position:relative;flex:none;width:max(100cqw,min(177.78cqh,165cqw));aspect-ratio:16/9;transform-origin:50% 11.37%}
 .tall{position:absolute;left:0;top:-100%;width:100%;height:266.667%;display:block;object-fit:fill}
 .photo{position:absolute;inset:0}
-.photo .film{opacity:0}
-.photo .paper{pointer-events:none}
-.seals{display:none}
+/* the opening: still pictures drawn over the closed envelope (no video, so it plays the same in every browser) */
+.photo .paper{position:absolute;left:29.1667%;top:-5.5556%;width:50%;height:91.6667%;pointer-events:none}
 .cardclip{position:absolute;inset:0;clip-path:polygon(-60% -400%,160% -400%,160% 77.4%,-60% 77.4%);pointer-events:none}
 .card{position:absolute;left:33.333%;top:33%;width:33.333%;aspect-ratio:1.68;box-sizing:border-box;padding:.88%;background:#f4efe2;box-shadow:0 2px 3px rgba(40,35,20,.18),0 14px 40px rgba(40,35,20,.22);opacity:0;transform:translateY(58%)}
 .card i{display:block;width:100%;height:100%;background:url(wedding-media/painting.webp) 50% 50%/cover}
@@ -269,7 +268,7 @@ details{border-bottom:1px solid #d9d0b4}
 <body>
 <div class="envelope s-closed">
 <div class="stage" aria-hidden="true"><div class="frame">
-<div class="photo"><video class="tall film" muted playsinline preload="auto" src="wedding-media/envelope-opening.mp4#t=0.001"></video><img class="tall" src="wedding-media/envelope.webp" alt=""><canvas class="tall paper" width="1920" height="2880"></canvas><img class="seals" src="wedding-media/seal-frames.webp" alt=""></div>
+<div class="photo"><img class="tall" src="wedding-media/envelope.webp" alt=""><canvas class="paper" width="960" height="990"></canvas></div>
 <div class="cardclip"><div class="card"><i></i></div></div>
 <div class="pocket"><img src="wedding-media/envelope-pocket.jpg" alt=""></div>
 <p class="intro hint">open me</p>
@@ -489,18 +488,23 @@ details{border-bottom:1px solid #d9d0b4}
   fit(); addEventListener('resize', fit);
   if (!html.classList.contains('env-on')) { root.remove(); return; }
 
-  const v = root.querySelector('.film'), cv = root.querySelector('.paper'), seals = root.querySelector('.seals');
+  const cv = root.querySelector('.paper');
+  // The flap opening, 24 steps a second: which picture from wedding-media/envelope-frames shows at each step
+  const SEQ = [0,0,0,0,0,0,0,0,0,0,0,0,1,2,2,2,3,4,5,5,5,6,6,6,7,7,8,8,8,9,9,9,10,10,11,11,11,11,12,12,12,13,14,15,15,15,16,17,18,19,20,21,21,22,22,23,24,25,26,27,28,29,30,31,31,32,32,32,33,33,34,34,35,35,36,36,37];
+  const pics = Array.from({ length: 38 }, (_, i) => { const p = new Image(); p.src = 'wedding-media/envelope-frames/' + String(i).padStart(2, '0') + '.webp'; return p; });
+  const ready = Promise.all(pics.map((p) => p.decode().catch(() => {})));
   const PEEK = 2.9, PULL = 3.2;
-  const MAP = [[0,0,111,120,911,1678],[113,0,111,120,911,1678],[226,0,111,120,911,1678],[339,0,111,120,911,1678],[452,0,112,120,911,1678],[566,0,112,120,911,1678],[680,0,112,120,911,1678],[794,0,112,120,911,1678],[908,0,112,120,911,1678],[1022,0,112,120,911,1678],[1136,0,112,121,911,1677],[1250,0,112,121,911,1677],[1364,0,112,120,911,1678],[1478,0,112,120,911,1678],[0,123,111,120,911,1678],[113,123,111,121,911,1677],[226,123,113,122,910,1676],[341,123,113,122,910,1676],[456,123,114,125,909,1668],[572,123,114,125,909,1668],[688,123,114,126,909,1668],[804,123,114,126,909,1667],[920,123,114,126,909,1667],[1036,123,114,126,909,1667],[1152,123,114,125,908,1666],[1268,123,114,125,908,1666],[1384,123,115,125,908,1664],[0,251,115,125,908,1664],[117,251,115,125,908,1664],[234,251,114,125,909,1664],[350,251,113,125,909,1664],[465,251,113,125,909,1664],[580,251,113,131,910,1659],[695,251,113,131,910,1659],[810,251,113,131,910,1659],[925,251,113,131,910,1659],[1040,251,113,131,910,1659],[1155,251,113,131,910,1659],[1270,251,115,144,908,1646],[1387,251,115,144,908,1646],[0,397,115,145,908,1645],[117,397,116,157,908,1633],[235,397,116,157,908,1633],[353,397,115,177,909,1611],[470,397,115,177,909,1611],[587,397,115,177,909,1611],[704,397,117,213,909,1575],[823,397,117,213,909,1575],[942,397,116,231,909,1557],[1060,397,117,231,909,1557],[1179,397,120,282,909,1506],[1301,397,120,282,909,1506],[1423,397,120,282,909,1506],[0,681,120,362,909,1426],[122,681,120,362,909,1426],[244,681,120,361,909,1426],[366,681,115,104,908,1683],[483,681,115,104,908,1683],[600,681,114,104,909,1683],[716,681,115,105,908,1683],[833,681,115,105,908,1683],[950,681,115,105,908,1683],[1067,681,115,105,908,1683],[1184,681,115,104,908,1683],[1301,681,115,104,908,1683],[1418,681,115,104,908,1683],[0,1045,115,104,908,1683],[117,1045,115,104,908,1683],[234,1045,115,104,908,1683],[351,1045,115,104,908,1683],[468,1045,115,104,908,1683],[585,1045,115,104,908,1683],[702,1045,115,104,908,1683],[819,1045,115,104,908,1683],[936,1045,115,104,908,1683],[1053,1045,115,104,908,1683],[1170,1045,115,104,908,1683],[1287,1045,115,104,908,1683],[1404,1045,115,104,908,1683],[0,1151,115,104,908,1683],[117,1151,115,104,908,1683],[234,1151,115,104,908,1683],[351,1151,115,104,908,1683],[468,1151,115,104,908,1683]];
   let stage = 'closed', timers = [], raf = 0, over = false;
   site.inert = true;
   const go = (s) => { root.classList.replace('s-' + stage, 's-' + s); stage = s; };
   const later = (ms, f) => timers.push(setTimeout(f, ms));
   const stop = () => { timers.forEach(clearTimeout); timers = []; cancelAnimationFrame(raf); };
+  let shown = -1;
   const paint = (time) => {
-    const g = cv.getContext('2d'), s = MAP[Math.max(0, Math.min(MAP.length - 1, Math.floor(time * 24 + 0.01)))];
-    g.drawImage(v, 0, 0, 1920, 2880);
-    g.drawImage(seals, s[0], s[1], s[2], s[3], s[4], s[5], s[2], s[3]);
+    const n = SEQ[Math.min(SEQ.length - 1, Math.floor(time * 24))], p = pics[n];
+    if (n === shown || !p.naturalWidth) return;
+    const g = cv.getContext('2d'); shown = n;
+    g.clearRect(0, 0, 960, 990); g.drawImage(p, 0, 0);
   };
   const frame = root.querySelector('.frame'), cardEl = root.querySelector('.card'), pic = cardEl.querySelector('i');
   const aim = () => {
@@ -513,7 +517,7 @@ details{border-bottom:1px solid #d9d0b4}
   };
   const finish = () => {
     if (over) return; over = true;
-    stop(); v.pause(); site.inert = false;
+    stop(); site.inert = false;
     root.style.display = 'block'; root.classList.add('gone'); html.classList.remove('env-on');
     setTimeout(() => root.remove(), 1200);
   };
@@ -524,19 +528,19 @@ details{border-bottom:1px solid #d9d0b4}
     if (stage !== 'closed' || over) return;
     if (matchMedia('(prefers-reduced-motion: reduce)').matches) { finish(); return; }
     aim();
-    const frames = 'requestVideoFrameCallback' in v;
-    const onFrame = (now, meta) => { if (over) return; paint(meta.mediaTime); v.requestVideoFrameCallback(onFrame); };
-    v.currentTime = 0;
-    if (frames) v.requestVideoFrameCallback(onFrame);
-    const p = v.play(); if (p && p.catch) p.catch(() => {});
     go('open');
-    const tick = () => {
-      if (!frames && !v.paused && v.readyState > 1) paint(v.currentTime);
-      if (v.currentTime >= PEEK && stage === 'open') go('peek');
-      if (v.currentTime >= PULL || v.ended) { card(); return; }
+    ready.then(() => {
+      if (over || stage !== 'open') return;
+      const start = performance.now();
+      const tick = (now) => {
+        const t = Math.max(0, now - start) / 1000;
+        paint(t);
+        if (t >= PEEK && stage === 'open') go('peek');
+        if (t >= PULL) { card(); return; }
+        raf = requestAnimationFrame(tick);
+      };
       raf = requestAnimationFrame(tick);
-    };
-    raf = requestAnimationFrame(tick);
+    });
     later(9000, finish);  // slow connection: show the site anyway
   });
 })();
