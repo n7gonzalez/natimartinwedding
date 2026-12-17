@@ -160,11 +160,11 @@ Caption: *first meet up*
 In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.
 
 **Holidays 2022 · The first official date**
-Caption: *date #1*
+Caption: *first date*
 From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: a romantic day of skateboarding by the water, good food, and endless laughter.
 
 **2023 · Five hours apart**
-Caption: *snow days*
+Caption: *Arizona fun*
 The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
 
 **March 2024 · No more goodbyes**
