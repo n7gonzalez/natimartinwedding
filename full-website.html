@@ -10,8 +10,39 @@
 <meta property="og:image" content="https://www.natimartinwedding.com/wedding-media/share.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&amp;family=Pinyon+Script&amp;family=Karla:wght@400;600&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400;1,500&amp;family=Pinyon+Script&amp;family=Karla:wght@400;600&amp;family=DM+Sans:opsz,wght@9..40,500;9..40,600&amp;display=swap">
 <style>
+/* Nav type: DM Sans, a plain, very readable sans serif */
+.hero>nav.nav{font:500 15px/1.2 'DM Sans',system-ui,sans-serif!important;letter-spacing:.02em}
+.nav a{-webkit-font-smoothing:antialiased;text-shadow:0 1px 8px rgba(20,24,10,.35)}
+/* Sticky nav: floats over the painting, turns olive once you scroll past it; a gold line follows the section you're in */
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:calc(var(--navh,60px) - 1px)}
+.hero>nav.nav{position:fixed!important;top:0;left:0;right:0;z-index:50;padding:20px 24px 14px!important;transition:opacity 1.3s ease .5s,background .45s,box-shadow .45s,backdrop-filter .45s}
+.nav.solid{background:rgba(40,46,24,.9);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 8px 24px rgba(20,24,10,.18)}
+.nav a{position:relative;padding:4px 0}
+.nav-line{position:absolute;left:0;top:0;height:2px;width:0;border-radius:2px;background:#e3c48f;opacity:0;pointer-events:none;transition:opacity .35s}
+#story .head{top:var(--navh,0)!important}
+@media (max-width:760px){
+.hero>nav.nav{flex-wrap:nowrap!important;justify-content:flex-start!important;overflow-x:auto;scrollbar-width:none;gap:0 22px!important;padding:16px 24px 12px!important}
+.nav::-webkit-scrollbar{display:none}.nav a{flex:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* Sticky rope: the line holds still in the middle of the screen, a bead marks "now", dots light up as they pass it */
+#story{overflow:clip!important}
+.line::before{display:none}
+.rope{position:absolute;left:50%;top:10px;bottom:10px;width:0;pointer-events:none}
+.rope i{position:sticky;top:calc(var(--navh,0px) + var(--headh,0px));display:block;height:calc(100vh - var(--navh,0px) - var(--headh,0px));width:1px;margin-left:-.5px;background:linear-gradient(#b9ad8600,#b9ad86 18%,#b9ad86 82%,#b9ad8600)}
+.rope i::after{content:"";position:absolute;left:50%;top:calc(50vh - var(--navh,0px) - var(--headh,0px));width:21px;height:21px;margin:-10.5px 0 0 -10.5px;border-radius:50%;border:1px solid #6e1430;box-sizing:border-box;opacity:.55}
+.fill{position:absolute;left:50%;top:10px;width:1px;margin-left:-.5px;height:0;background:#6e1430;pointer-events:none}
+.beat::before{background:#f3eedd!important;transition:background .35s,transform .35s}
+.beat.lit::before{background:#6e1430!important;transform:scale(1.25)}
+@media (max-width:760px){.rope,.fill{left:6px}}
+/* The heading holds at the top while the story scrolls up under it */
+#story .head{animation:none!important;opacity:1;position:sticky;top:0;z-index:3;margin:0 -24px;padding:30px 24px 26px;background:#f3eedd}
+#story .head::after{content:"";position:absolute;left:0;right:0;top:100%;height:46px;background:linear-gradient(#f3eedd,#f3eedd00);pointer-events:none}
+@media (max-width:760px){#story .head h2{font-size:54px!important}#story .head p{font-size:20px!important}#story .head{padding:18px 24px 30px}}
+#story [data-speed]{will-change:translate}
 body{margin:0}
 a{color:#6e1430}a:hover{color:#4a0c20}
 .hero{background:url(wedding-media/painting.webp) 62% 50%/max(100vw,174.62vh) auto fixed}
@@ -154,7 +185,7 @@ details{border-bottom:1px solid #d9d0b4}
 <nav class="nav" aria-label="Wedding" style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 28px; padding: 24px 24px 0; font: 600 15px Karla, sans-serif">
 <a href="#story">Our story</a><a href="#weekend">Weekend</a><a href="#garden">The garden</a><a href="#attire">What to wear</a><a href="#travel">Travel</a><a href="#gallery">Gallery</a><a href="#registry">Registry</a><a href="#faq">FAQs</a><a href="#rsvp">RSVP</a>
 </nav>
-<div style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-align: center; gap: 10px; padding: 0 24px 96px">
+<div style="position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 0 24px 9vh">
 <p style="margin: 0; font: italic 400 28px/1.2 'Cormorant Garamond', serif; color: #efe6c8">We're getting married</p>
 <h1 style="margin: 0; font: 400 clamp(72px, 11vw, 150px)/1 'Pinyon Script', cursive; text-shadow: 0 2px 30px rgba(20,24,10,.5)">Natalia <span style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: .82em; padding: 0 .06em">&amp;</span> Martin</h1>
 <p style="margin: 6px 0 0; font: 500 clamp(24px, 2.6vw, 32px)/1.3 'Cormorant Garamond', serif">Friday, November 26, 2027 · Secret Gardens Miami</p>
@@ -166,39 +197,40 @@ details{border-bottom:1px solid #d9d0b4}
 </header>
 
 <section id="story" style="position: relative; padding: 112px 24px; overflow: hidden">
-<img class="fl" src="wedding-media/olive-branch.webp" alt="" style="width: 300px; right: -40px; top: 40px; opacity: .9">
-<img class="leaf spray" src="wedding-media/tropical-spray.webp" width="704" height="1017" loading="lazy" alt="">
+<img class="fl" data-speed="-0.3" src="wedding-media/olive-branch.webp" alt="" style="width: 300px; right: -40px; top: 40px; opacity: .9">
+<img class="leaf spray" data-speed="-0.18" src="wedding-media/tropical-spray.webp" width="704" height="1017" loading="lazy" alt="">
 <div style="max-width: 1080px; margin: 0 auto">
-<div class="rv" style="text-align: center">
+<div class="rv head" style="text-align: center">
 <h2 style="margin: 0; font: 400 72px/1 'Pinyon Script', cursive; color: #6e1430">Our love story</h2>
 <p style="margin: 10px 0 0; font: italic 400 24px/1.3 'Cormorant Garamond', serif; color: #4f5634">From Gainesville to a garden in Miami.</p>
 </div>
 <!-- TO ADD A PHOTO: put the file in the photos folder, then replace <div class="empty">Photo to come</div> with
      <img src="photos/your-file.jpg" alt="Describe the photo"> -->
 <ol class="line">
+<li class="rope" aria-hidden="true"><i></i></li><li class="fill" aria-hidden="true"></li>
 <li class="beat">
-<div class="tell rv"><p class="when">2015 – 2021</p><h3>Distanced acquaintances</h3><p>We both studied mechanical engineering at the University of Florida: Martin from 2015 to 2020, and Natalia from 2016 to 2021. We never shared a class, but Martin noticed Natalia throughout the program and through friends of friends. Eventually he followed her on Instagram, and for the next six years we traded lighthearted messages over social media.</p></div>
-<figure class="snap rv"><div class="empty">Photo to come</div><figcaption>go gators</figcaption></figure>
+<div class="tell rv" data-speed="0.03"><p class="when">2015 – 2021</p><h3>Distanced acquaintances</h3><p>We both studied mechanical engineering at the University of Florida: Martin from 2015 to 2020, and Natalia from 2016 to 2021. We never shared a class, but Martin noticed Natalia throughout the program and through friends of friends. Eventually he followed her on Instagram, and for the next six years we traded lighthearted messages over social media.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>go gators</figcaption></figure>
 </li>
 <li class="beat">
-<div class="tell rv"><p class="when">How we met</p><h3>The first hello</h3><p>When Martin moved back to the US from Taiwan, he visited San Diego for the first time to catch up with old friends. Natalia had moved there for her PhD at UCSD, so Martin messaged her on Instagram asking for recommendations. She shared her neatly organized iPhone notes and even offered to show him around.</p></div>
-<figure class="snap rv"><div class="empty">Photo to come</div><figcaption>san diego</figcaption></figure>
+<div class="tell rv" data-speed="0.03"><p class="when">How we met</p><h3>The first hello</h3><p>When Martin moved back to the US from Taiwan, he visited San Diego for the first time to catch up with old friends. Natalia had moved there for her PhD at UCSD, so Martin messaged her on Instagram asking for recommendations. She shared her neatly organized iPhone notes and even offered to show him around.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>san diego</figcaption></figure>
 </li>
 <li class="beat">
-<div class="tell rv"><p class="when">Our first date</p><h3>Home for the holidays</h3><p>We spent most of that weekend together and stayed in touch afterward. Then we met up in South Florida while visiting family for the holidays. It was our first real date, and the first time we got to know each other beyond that weekend.</p></div>
-<figure class="snap rv"><div class="empty">Photo to come</div><figcaption>date #1</figcaption></figure>
+<div class="tell rv" data-speed="0.03"><p class="when">Our first date</p><h3>Home for the holidays</h3><p>We spent most of that weekend together and stayed in touch afterward. Then we met up in South Florida while visiting family for the holidays. It was our first real date, and the first time we got to know each other beyond that weekend.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>date #1</figcaption></figure>
 </li>
 <li class="beat">
-<div class="tell rv"><p class="when">The adventures</p><h3>Phoenix to San Diego, and back again</h3><p>Martin moved back to Phoenix to help build TSMC’s 4nm factory from the ground up, and Natalia returned to San Diego to continue her doctoral program. Every month, one or both of us made the five-hour drive between the two cities. Natalia helped Martin set up his new apartment, we went camping in Joshua Tree, and Martin quickly fell in love with San Diego. The adventures never slowed down.</p></div>
-<figure class="snap rv"><div class="empty">Photo to come</div><figcaption>joshua tree</figcaption></figure>
+<div class="tell rv" data-speed="0.03"><p class="when">The adventures</p><h3>Phoenix to San Diego, and back again</h3><p>Martin moved back to Phoenix to help build TSMC’s 4nm factory from the ground up, and Natalia returned to San Diego to continue her doctoral program. Every month, one or both of us made the five-hour drive between the two cities. Natalia helped Martin set up his new apartment, we went camping in Joshua Tree, and Martin quickly fell in love with San Diego. The adventures never slowed down.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>joshua tree</figcaption></figure>
 </li>
 <li class="beat">
-<div class="tell rv"><p class="when">February 11, 2026</p><h3>Back where it began</h3><p>After a little over three years together, Martin proposed on Coronado Island, overlooking the San Diego skyline. It was the same spot where we shared our first kiss.</p></div>
-<figure class="snap rv"><div class="empty">Photo to come</div><figcaption>engaged!</figcaption></figure>
+<div class="tell rv" data-speed="0.03"><p class="when">February 11, 2026</p><h3>Back where it began</h3><p>After a little over three years together, Martin proposed on Coronado Island, overlooking the San Diego skyline. It was the same spot where we shared our first kiss.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>engaged!</figcaption></figure>
 </li>
 <li class="beat">
-<div class="tell rv"><p class="when">November 26, 2027</p><h3>Our wedding day</h3><p>And now, the next chapter. We can’t wait to celebrate with you at Secret Gardens Miami.</p></div>
-<figure class="snap rv"><div class="empty">Photo to come</div><figcaption>see you there ♥</figcaption></figure>
+<div class="tell rv" data-speed="0.03"><p class="when">November 26, 2027</p><h3>Our wedding day</h3><p>And now, the next chapter. We can’t wait to celebrate with you at Secret Gardens Miami.</p></div>
+<figure class="snap rv" data-speed="0.16"><div class="empty">Photo to come</div><figcaption>see you there ♥</figcaption></figure>
 </li>
 </ol>
 </div>
@@ -434,6 +466,64 @@ details{border-bottom:1px solid #d9d0b4}
   figs.forEach((f) => { const im = f.querySelector('img'); if (im && !im.complete) im.addEventListener('load', () => draw(true)); });
   addEventListener('resize', () => draw(true));
   draw(true);
+})();
+</script>
+<script>
+/* Parallax: photos drift faster than the words, plants drift slower, all tied to scroll */
+(() => {
+  const els = [...document.querySelectorAll('#story [data-speed]')];
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let on = false;
+  let run = () => {
+    on = false;
+    const vh = innerHeight, k = innerWidth < 760 ? 0.5 : 1;
+    for (const e of els) {
+      const r = e.parentElement.getBoundingClientRect();
+      if (r.bottom < -vh || r.top > vh * 2) continue;
+      const c = e.parentElement.tagName === 'SECTION' ? r.top : r.top + r.height / 2 - vh / 2;
+      e.style.translate = '0 ' + (c * e.dataset.speed * k).toFixed(1) + 'px';
+    }
+  };
+  const line = document.querySelector('.line'), fill = line.querySelector('.fill'), beats = [...line.querySelectorAll('.beat')];
+  const rope = () => {
+    const mid = innerHeight / 2, top = line.getBoundingClientRect().top;
+    fill.style.height = Math.max(0, Math.min(line.offsetHeight - 20, mid - top - 10)) + 'px';
+    for (const b of beats) { const r = b.getBoundingClientRect(); b.classList.toggle('lit', r.top + r.height / 2 <= mid); }
+  };
+  const run0 = run; run = () => { run0(); rope(); };
+  addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(run); } }, { passive: true });
+  addEventListener('resize', run); run();
+})();
+</script>
+<script>
+(() => {
+  const nav = document.querySelector('.nav'), hero = document.querySelector('.hero'), root = document.documentElement;
+  const line = document.createElement('i'); line.className = 'nav-line'; line.setAttribute('aria-hidden', 'true'); nav.append(line);
+  const secs = [...document.querySelectorAll('section[id]')].filter((s) => nav.querySelector('a[href="#' + s.id + '"]'));
+  const link = (k) => nav.querySelector('a[href="#' + secs[k].id + '"]');
+  const ease = (t) => t * t * (3 - 2 * t);
+  let shown = -1, on = false;
+  const place = () => {
+    on = false;
+    const nh = nav.offsetHeight; root.style.setProperty('--navh', nh + 'px'); root.style.setProperty('--headh', document.querySelector('#story .head').offsetHeight + 'px');
+    nav.classList.toggle('solid', hero.getBoundingClientRect().bottom < nh + 40);
+    const probe = innerHeight * 0.35, zone = innerHeight * 0.45;
+    const tops = secs.map((s) => s.getBoundingClientRect().top - probe);
+    let i = -1; tops.forEach((t, k) => { if (t <= 0) i = k; });
+    if (i < 0) { line.style.opacity = 0; nav.querySelectorAll('[aria-current]').forEach((a) => a.removeAttribute('aria-current')); shown = -1; return; }
+    const a = link(i); let x = a.offsetLeft, w = a.offsetWidth, y = a.offsetTop + a.offsetHeight;
+    if (i + 1 < secs.length) {  // slide toward the next section's link as it comes up the screen
+      const t = ease(1 - Math.min(1, Math.max(0, tops[i + 1] / zone)));
+      if (t > 0) { const b = link(i + 1); x += (b.offsetLeft - x) * t; w += (b.offsetWidth - w) * t; y += (b.offsetTop + b.offsetHeight - y) * t; }
+    }
+    line.style.opacity = 1; line.style.width = w + 'px'; line.style.transform = 'translate(' + x + 'px,' + (y + 3) + 'px)';
+    if (i !== shown) {
+      shown = i; nav.querySelectorAll('a').forEach((l) => l === a ? l.setAttribute('aria-current', 'true') : l.removeAttribute('aria-current'));
+      if (nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: a.offsetLeft - (nav.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+    }
+  };
+  addEventListener('scroll', () => { if (!on) { on = true; requestAnimationFrame(place); } }, { passive: true });
+  addEventListener('resize', place); addEventListener('load', place); place();
 })();
 </script>
 </body>
