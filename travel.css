@@ -151,3 +151,4 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .stars::before{content:"★★★★★"}
 .stars i{position:absolute;inset:0 auto 0 0;width:calc(var(--r) / 5 * 100%);overflow:hidden;white-space:nowrap;color:#b8862b}
 .stars i::before{content:"★★★★★"}
+.hotel .hotel-photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
