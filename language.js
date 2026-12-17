@@ -221,6 +221,7 @@ html:not(.env-on) .lang.in-menu{z-index:51;top:0;right:0;height:var(--navh,60px)
 html:not(.env-on) .in-menu .long{display:none}html:not(.env-on) .in-menu .short{display:inline}
 html:not(.env-on) .in-menu button{font-family:Karla,system-ui,sans-serif;text-shadow:0 1px 8px rgba(20,24,10,.35)}
 @media (min-width:761px){.hero>nav.nav{padding-left:112px!important;padding-right:112px!important}html:not(.env-on) .lang.in-menu{height:56px;padding-top:2px}}
+@media (min-width:761px) and (max-width:1120px){.hero>nav.nav{gap:8px 16px!important;font-size:14px!important}}
 @media (max-width:760px){
 .hero>nav.nav{right:96px}
 html:not(.env-on) .lang.in-menu{width:96px;justify-content:center;padding:4px 6px 0}
