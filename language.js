@@ -252,8 +252,6 @@
       "La playa y los hoteles art déco de Ocean Drive.",
     "Carved coral rock at Coral Castle":
       "Piedra de coral tallada en Coral Castle",
-    "Public domain":
-      "Dominio público",
     "10 min from Secret Gardens":
       "10 min desde Secret Gardens",
     "Coral rock carved by one man over 28 years.":
@@ -410,6 +408,10 @@
       "Sábado y domingo",
     "The best days for day trips.":
       "Los mejores días para pasear.",
+    "Photo credits":
+      "Créditos de las fotos",
+    "Photos from Wikimedia Commons, cropped to fit.":
+      "Fotos de Wikimedia Commons, recortadas para ajustarlas.",
     "Good value, with an outdoor pool.":
       "A buen precio, con piscina al aire libre.",
     "Full service, with a restaurant, bar and pool.":

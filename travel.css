@@ -127,3 +127,9 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 @media (min-width:641px) and (max-width:980px){.guide .spots.four:not(.hotels){grid-template-columns:repeat(2,1fr)}}
 .cred{overflow-wrap:anywhere}
 .guide .intro,.guide .lead{max-width:700px}
+/* Photo credits: one small list at the bottom, closed until opened */
+.guide .cred{display:none}
+.guide .credits{margin:-20px 0 40px;font-size:13px;line-height:1.5;color:#5b5c40}
+.guide .credits summary{cursor:pointer;width:fit-content;min-height:32px;display:flex;align-items:center}
+.guide .credits ul{list-style:none;margin:8px 0 0;padding:0;columns:3 240px;column-gap:32px}.guide .credits li{margin:0 0 4px;break-inside:avoid}
+.guide .credits a{color:inherit}.guide .credits span::before{content:"· "}.guide .credits span::after{content:" ·"}.guide .credits p{margin:10px 0 0}
