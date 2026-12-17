@@ -125,3 +125,4 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .guide .jump{gap:8px}.guide .jump a{padding:0 15px;font-size:14px}}
 .cred{width:100%;box-sizing:border-box;text-align:left}
 @media (min-width:641px) and (max-width:980px){.guide .spots.four:not(.hotels){grid-template-columns:repeat(2,1fr)}}
+.cred{overflow-wrap:anywhere}
