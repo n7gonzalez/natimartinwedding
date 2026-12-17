@@ -156,7 +156,7 @@ Caption: *go gators!*
 Natalia and Martin both studied mechanical engineering at the University of Florida, Martin from 2015 to 2020 and Natalia from 2016 to 2021. They walked the same halls for years without ever sharing a class, but Martin noticed her all along. Eventually they connected on social media, and for the next six years a string of lighthearted messages kept them in each other’s orbit.
 
 **November 11, 2022 · Martin’s first time in San Diego**
-Caption: *san diego*
+Caption: *first meet up*
 In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. They hit it off instantly, quickly realizing that they had so much in common.
 
 **Holidays 2022 · The first official date**
