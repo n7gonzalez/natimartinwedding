@@ -13,7 +13,7 @@
      photo    a photo of the hotel, like 'photos/hotels/hampton.webp' (leave empty for none)  */
 const HOTELS = [
   {
-    name: 'Hampton Inn Miami Dadeland', show: true, photo: '', google: '4.2',
+    name: 'Hampton Inn Miami Dadeland', show: true, photo: 'photos/hotels/hampton-inn.webp', photoCredit: ['Hilton', 'https://www.hilton.com/en/hotels/miadlhx-hampton-miami-dadeland/gallery/'], google: '4.2',
     link: '', rate: '$189', total: '$213.57', nights: '', bookBy: 'November 11, 2027',
 
     address: '8200 SW 70th Ave, Miami, FL 33143',
@@ -54,7 +54,7 @@ const HOTELS = [
       ? `<dl class="deal">${line('Our group rate', h.rate, h.rate + ' per night + tax')}${line('Total per night, with tax', h.total)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}</dl>`
       : '<p class="wait">We’re arranging a group rate here. Please wait for the details before you book.</p>';
     const book = link ? `<a class="book" href="${link}" target="_blank" rel="noopener">Book a room</a>` : h.rate ? '<span class="book">Booking link coming soon</span>' : '';
-    const photo = h.photo ? `<img class="hotel-photo" src="${h.photo}" alt="${h.name}" loading="lazy">` : '';
+    const photo = h.photo ? `<img class="hotel-photo" src="${h.photo}" alt="The front of the ${h.name}, with its covered entrance and palm trees" loading="lazy">` : '';
     return `<li class="spot hotel">${photo}<div class="pic"><svg viewBox="0 0 72 66" aria-hidden="true">${h.art}</svg></div><div class="say">
 <h4>${h.name}</h4>${stars(h.google)}<p class="when">${h.address}</p><p>${h.about}</p>
 <dl>${h.facts.map(([a, b]) => row(a, b)).join('')}</dl>
@@ -62,5 +62,8 @@ ${deal}
 <div class="stay-go">${book}<a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=${h.map}" target="_blank" rel="noopener">See it on a map</a></div></div></li>`;
   };
   const list = HOTELS.filter((h) => h.show);
+  document.querySelectorAll('[data-hotel-credits]').forEach((ul) => {
+    ul.insertAdjacentHTML('afterbegin', list.filter((h) => h.photo && h.photoCredit).map((h) => `<li>${h.name} <span>${h.photoCredit[0]}</span> <a href="${h.photoCredit[1]}" target="_blank" rel="noopener">${new URL(h.photoCredit[1]).hostname.replace(/^www\./, "")}</a></li>`).join(''));
+  });
   document.querySelectorAll('[data-hotels]').forEach((e) => { e.innerHTML = list.map(card).join(''); e.dataset.hotels = list.length; });
 })();

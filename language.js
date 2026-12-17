@@ -404,8 +404,8 @@
       "Los mejores días para pasear.",
     "Photo credits":
       "Créditos de las fotos",
-    "Photos from Wikimedia Commons, cropped to fit.":
-      "Fotos de Wikimedia Commons, recortadas para ajustarlas.",
+    "Most photos are from Wikimedia Commons, cropped to fit.":
+      "La mayoría de las fotos son de Wikimedia Commons, recortadas para ajustarlas.",
     "on Google":
       "en Google",
     "Good value, with an outdoor pool.":
