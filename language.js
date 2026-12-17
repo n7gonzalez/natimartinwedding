@@ -164,8 +164,8 @@
       "El espacio de la ceremonia en Secret Gardens visto desde arriba, con un pasillo blanco rodeado de palmeras",
     "Getting to the wedding":
       "Cómo llegar a la boda",
-    "Secret Gardens is in Homestead, so plan to drive or share a ride. Parking details soon.":
-      "Secret Gardens está en Homestead: vayan en carro o en Uber. Pronto, detalles del estacionamiento.",
+    "Secret Gardens is in Homestead, so plan to drive or share a ride. Valet parking at the venue is complimentary.":
+      "Secret Gardens está en Homestead: vayan en carro o en Uber. El valet en el lugar es gratis.",
     "Shoppers walking through Dadeland Mall under an oval skylight, with restaurants on both sides":
       "Gente paseando por Dadeland Mall bajo un tragaluz ovalado, con restaurantes a ambos lados",
     "6 to 10 min walk from the hotels":
@@ -340,12 +340,6 @@
       "Sándwiches cubanos, Coral Gables",
     "Breakfast and lunch. Michelin Bib Gourmand.":
       "Desayuno y almuerzo. Bib Gourmand de Michelin.",
-    "A stack of pancakes with strawberries and blueberries":
-      "Una torre de panqueques con fresas y arándanos",
-    "Cuban-American, Coconut Grove":
-      "Cubano-americana, Coconut Grove",
-    "Known for its pancake. Michelin Bib Gourmand.":
-      "Famoso por su panqueque. Bib Gourmand de Michelin.",
     "Two freshly grilled arepas in a basket":
       "Dos arepas recién asadas en una cesta",
     "Venezuelan, Coral Way":
@@ -358,38 +352,20 @@
       "Cubana, La Pequeña Habana",
     "A Miami classic since 1971.":
       "Un clásico de Miami desde 1971.",
-    "Enmoladas covered in dark mole, sesame and fresh cheese":
-      "Enmoladas cubiertas de mole oscuro, ajonjolí y queso fresco",
-    "Mexican, Coconut Grove":
-      "Mexicana, Coconut Grove",
-    "One Michelin star. Book well ahead.":
-      "Una estrella Michelin. Reserven con tiempo.",
     "Barbecued ribs and brisket with pickles and onions":
       "Costillas y brisket a la barbacoa con pepinillos y cebolla",
     "Barbecue, near the wedding":
       "Barbacoa, cerca de la boda",
     "Ribs, brisket and corn soufflé.":
       "Costillas, brisket y suflé de maíz.",
-    "Jerk chicken with rice and peas and slaw":
-      "Pollo jerk con arroz con frijoles y ensalada de repollo",
-    "Jamaican and Haitian, near the wedding":
-      "Jamaiquina y haitiana, cerca de la boda",
-    "Tiny, with a whole vegan menu.":
-      "Pequeñito, con un menú vegano completo.",
-    "Tacos al pastor with cilantro, onion and salsa":
-      "Tacos al pastor con cilantro, cebolla y salsa",
-    "Mexican, near the wedding":
-      "Mexicana, cerca de la boda",
-    "Tacos and margaritas in a colorful room.":
-      "Tacos y margaritas en un comedor lleno de color.",
     "Travel | Natalia & Martin":
       "Viaje | Natalia & Martin",
     "← Back to the website":
       "← Volver al sitio",
     "Your guide to Miami":
       "Su guía de Miami",
-    "Where to stay, eat and explore. If you’re traveling, plan on Thursday, November 25 through Sunday, November 28, 2027.":
-      "Dónde quedarse, comer y pasear. Si viajan, planeen del jueves 25 al domingo 28 de noviembre de 2027.",
+    "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25, and stay through Sunday, November 28, 2027 if you’d like to explore Miami.":
+      "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre, y quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami.",
     "Where to eat":
       "Dónde comer",
     "What to see":
@@ -398,22 +374,22 @@
       "Fin de semana de Acción de Gracias",
     "Partner hotels":
       "Hoteles aliados",
-    "We’re arranging special rates at these hotels near Dadeland Mall. Please book with the button on each card once it’s ready.":
-      "Estamos gestionando tarifas especiales en estos hoteles cerca de Dadeland Mall. Por favor, reserven con el botón de cada hotel cuando esté listo.",
-    "By car on a weekday afternoon, Secret Gardens is about 55 min away (17 to 18 miles) and Miami airport about 30 min (12 miles).":
-      "En carro, una tarde entre semana, Secret Gardens queda a unos 55 min (17 a 18 millas) y el aeropuerto de Miami a unos 30 min (12 millas).",
+    "We arranged special rates at these hotels near Dadeland Mall. Please book with the “Book a room” button under the hotel of your choice.":
+      "Conseguimos tarifas especiales en estos hoteles cerca de Dadeland Mall. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
+    "From our partner hotels, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 to 18 miles), and Miami airport about 30 min (12 miles). All of them are within walking distance of the Metrorail, so they’re a great base for exploring Miami.":
+      "Desde nuestros hoteles aliados, Secret Gardens queda a unos 45 a 50 min en carro una tarde entre semana (17 a 18 millas), y el aeropuerto de Miami a unos 30 min (12 millas). Todos quedan a poca distancia a pie del Metrorail, así que son una gran base para conocer Miami.",
     "Airbnbs and other stays":
       "Airbnb y otras opciones",
     "Already in Florida?":
       "¿Ya viven en Florida?",
-    "Arrival is at 4:00 pm with a valet, and the reception ends at 10:30 pm. Our group rates are for local guests too, if you’d rather stay the night.":
-      "La llegada es a las 4:00 p. m., con valet, y la recepción termina a las 10:30 p. m. Nuestras tarifas de grupo también son para los invitados locales, si prefieren quedarse a dormir.",
+    "Arrival is at 4:00 pm with a valet, and the reception ends at 10:30 pm.":
+      "La llegada es a las 4:00 p. m., con valet, y la recepción termina a las 10:30 p. m.",
     "See your route":
       "Ver su ruta",
-    "Many restaurants close or offer a set menu on Thanksgiving Day, so reserve early. Food photos show typical dishes, not each restaurant’s own.":
-      "Muchos restaurantes cierran o tienen un menú fijo el Día de Acción de Gracias, así que reserven con tiempo. Las fotos de comida muestran platos típicos, no los de cada restaurante.",
-    "Times are approximate. Check hours and prices before you go.":
-      "Los tiempos son aproximados. Revisen horarios y precios antes de ir.",
+    "Many restaurants close or offer a set menu on Thanksgiving Day, so reserve early if you plan to eat out that day.":
+      "Muchos restaurantes cierran o tienen un menú fijo el Día de Acción de Gracias, así que reserven con tiempo si piensan comer fuera ese día.",
+    "Check hours and prices before you go.":
+      "Revisen horarios y precios antes de ir.",
     "On foot or by train":
       "A pie o en tren",
     "Train times are from Dadeland, near our partner hotels.":
@@ -555,6 +531,7 @@
     "Coronado Island engagement": "Compromiso en la isla de Coronado",
     "She was excited, if you can’t tell": "Estaba emocionada, por si no se nota",
     "first date": "primera cita",
+    "first date, Miami, FL": "primera cita, Miami, FL",
     "She said yes!": "¡Dijo que sí!",
     "Little moments photos": "Fotos de pequeños momentos",
     "Previous photo": "Foto anterior",

@@ -259,7 +259,7 @@ The words of the guide are in `travel.html`, its look is in `travel.css`, and it
   24. Hugging on the mountaintop — `mountain-hug`
   25. Coronado Island engagement — `bouquet-skyline`
   26. She was excited, if you can’t tell — `the-ring`
-  27. first date — `miami`
+  27. first date, Miami, FL — `miami`
 
 ### 9. Will you join us? (`#rsvp`)
 
