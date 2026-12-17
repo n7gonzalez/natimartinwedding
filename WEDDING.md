@@ -62,8 +62,8 @@ The site goes out in two waves: first the **Save the Date**, then the **full web
 
 #### 3. Our love story (`#story`)
 - [x] Intro: From Gainesville to a garden in Miami.
-- [x] Six moments written — Distanced acquaintances · The first hello · Home for the holidays · Phoenix to San Diego · Back where it began · Our wedding day
-- [ ] Six love story photos — all polaroids are placeholders
+- [x] Seven moments written — Missed connection · Twelve hours in San Diego · The first official date · Five hours apart · No more goodbyes · Back where it all began · The big day!
+- [ ] Seven love story photos — all polaroids are placeholders
 
 #### 4. A weekend of love (`#weekend`)
 - [x] Ceremony & reception card
@@ -150,31 +150,35 @@ Home · Our story · Weekend · The garden · What to wear · Travel · FAQs · 
 - Heading: **Our love story**
 - Intro: From Gainesville to a garden in Miami.
 
-Six moments, each a polaroid with a handwritten caption. All six photos are still placeholders ("Add a photo").
+Seven moments, each a polaroid with a handwritten caption. All seven photos are still placeholders ("Add a photo").
 
-**2015 – 2021 · Distanced acquaintances**
-Caption: *go gators*
-We both studied mechanical engineering at the University of Florida: Martin from 2015 to 2020, and Natalia from 2016 to 2021. We never shared a class, but Martin noticed Natalia throughout the program and through friends of friends. Eventually he followed her on Instagram, and for the next six years we traded lighthearted messages over social media.
+**2015 – 2021 · Missed connection**
+Caption: *go gators!*
+Natalia and Martin both studied mechanical engineering at the University of Florida, Martin from 2015 to 2020 and Natalia from 2016 to 2021. They walked the same halls for years without ever sharing a class, but Martin noticed her all along. Eventually they connected on social media, and for the next six years a string of lighthearted messages kept them in each other’s orbit.
 
-**How we met · The first hello**
+**November 11, 2022 · Twelve hours in San Diego**
 Caption: *san diego*
-When Martin moved back to the US from Taiwan, he visited San Diego for the first time to catch up with old friends. Natalia had moved there for her PhD at UCSD, so Martin messaged her on Instagram asking for recommendations. She shared her neatly organized iPhone notes and even offered to show him around.
+In 2021, Natalia moved west to begin her PhD at UC San Diego. A year later, Martin was on his way home from Taiwan and stopped in the city to see old friends. He had admired Natalia’s photos of San Diego for years, so he messaged her for recommendations. She sent her list of favorite places, then offered to show him around herself. The next day, they spent twelve dreamy hours wandering from one to the next. After all those years of almost, they hit it off instantly.
 
-**Our first date · Home for the holidays**
+**Holidays 2022 · The first official date**
 Caption: *date #1*
-We spent most of that weekend together and stayed in touch afterward. Then we met up in South Florida while visiting family for the holidays. It was our first real date, and the first time we got to know each other beyond that weekend.
+From then on, hardly a day went by without a message between them. When the holidays brought them both home to Miami, they finally had their first real date: an easy day of skateboarding by the water, good food, and endless laughter.
 
-**The adventures · Phoenix to San Diego, and back again**
+**2023 · Five hours apart**
 Caption: *joshua tree*
-Martin moved back to Phoenix to help build TSMC’s 4nm factory from the ground up, and Natalia returned to San Diego to continue her doctoral program. Every month, one or both of us made the five-hour drive between the two cities. Natalia helped Martin set up his new apartment, we went camping in Joshua Tree, and Martin quickly fell in love with San Diego. The adventures never slowed down.
+The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego and her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
 
-**February 11, 2026 · Back where it began**
+**March 2024 · No more goodbyes**
+Caption: *same city at last*
+With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their climbing gym. They spent the next year on the wall side by side, growing stronger together.
+
+**February 11, 2026 · Back where it all began**
 Caption: *engaged!*
-After a little over three years together, Martin proposed on Coronado Island, overlooking the San Diego skyline. It was the same spot where we shared our first kiss.
+A little over three years into their love story, Martin brought Natalia back to Coronado Island, to the very spot where they shared their first kiss. There, with the San Diego skyline across the water, he asked her to marry him.
 
-**November 26, 2027 · Our wedding day**
+**November 26, 2027 · The big day!**
 Caption: *see you there ♥*
-And now, the next chapter. We can’t wait to celebrate with you at Secret Gardens Miami.
+And now, our favorite chapter yet. We can’t wait to celebrate with you at Secret Gardens Miami.
 
 ### 4. A weekend of love (`#weekend`)
 
