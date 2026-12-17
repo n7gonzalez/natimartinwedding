@@ -168,7 +168,7 @@ Caption: *Arizona fun*
 The new year took Martin to Phoenix, to help build TSMC’s 4nm factory from the ground up, and Natalia back to San Diego to continue her doctorate. Five hours of desert lay between them, and every month one or both of them drove it gladly. They set up Martin’s new apartment together, camped under the stars in Joshua Tree, and turned every visit into an adventure. Somewhere along the way, Martin fell in love with San Diego, too.
 
 **March 2024 · No more goodbyes**
-Caption: *same city at last*
+Caption: *climbing buddies*
 With his heart already in San Diego, Martin packed up and followed it there. Natalia helped him settle into a new apartment, conveniently close to their local climbing gym. They spent the next year on the wall side by side, growing stronger together.
 
 **February 11, 2026 · Back where it all began**
