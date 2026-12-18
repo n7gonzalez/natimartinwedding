@@ -250,22 +250,22 @@
       "25 a 35 min desde Secret Gardens",
     "See alligators on the Anhinga Trail. $35 per car; open Thanksgiving.":
       "Caimanes en el Anhinga Trail. $35 por carro; abre en Acción de Gracias.",
-    "Pink and white orchids at Pinecrest Gardens":
-      "Orquídeas rosas y blancas en Pinecrest Gardens",
+    "The lake at Pinecrest Gardens, with palms and swans":
+      "El lago de Pinecrest Gardens, con palmas y cisnes",
     "Dadeland, Pinecrest and South Miami":
       "Dadeland, Pinecrest y South Miami",
     "15 to 19 miles from the venue":
       "De 15 a 19 millas del lugar de la boda",
     "Near our partner hotels, shops and the train.":
       "Cerca de nuestros hoteles aliados, las tiendas y el tren.",
-    "The Biltmore Hotel in Coral Gables":
-      "El hotel Biltmore en Coral Gables",
+    "Colorful shopfronts on a street in Coral Gables":
+      "Fachadas de colores en una calle de Coral Gables",
     "About 23 miles from the venue":
       "A unas 23 millas del lugar de la boda",
     "Leafy streets and plenty of restaurants.":
       "Calles arboladas y muchos restaurantes.",
-    "Boats at Dinner Key Marina in Coconut Grove":
-      "Barcos en Dinner Key Marina, en Coconut Grove",
+    "A tree-lined street of shops in Coconut Grove":
+      "Una calle arbolada con tiendas en Coconut Grove",
     "Walkable and by the bay, with cafes and boutiques.":
       "Para caminar junto a la bahía, con cafés y boutiques.",
     "Banana plants and fruit trees in the Redland":
@@ -308,6 +308,68 @@
       "Barbacoa, cerca de la boda",
     "Ribs, brisket and corn soufflé.":
       "Costillas, brisket y suflé de maíz.",
+    "Map of the places in this guide":
+      "Mapa de los lugares de esta guía",
+    "station":
+      "estación",
+    "Everglades":
+      "Everglades",
+    "the Redland":
+      "el Redland",
+    "Biscayne Bay":
+      "Bahía de Biscayne",
+    "Atlantic Ocean":
+      "Océano Atlántico",
+    "Miami":
+      "Miami",
+    "Homestead":
+      "Homestead",
+    "Secret Gardens, the wedding":
+      "Secret Gardens, la boda",
+    "Secret Gardens":
+      "Secret Gardens",
+    "MIA":
+      "MIA",
+    "The wedding":
+      "La boda",
+    "Airport":
+      "Aeropuerto",
+    "Metrorail Orange Line":
+      "Metrorail, línea naranja",
+    "Green Line":
+      "Línea verde",
+    "Station":
+      "Estación",
+    "Show":
+      "Mostrar",
+    "All":
+      "Todo",
+    "Partner hotels":
+      "Hoteles aliados",
+    "Food":
+      "Comida",
+    "Neighborhoods & shops":
+      "Barrios y tiendas",
+    "Gardens & parks":
+      "Jardines y parques",
+    "Beaches":
+      "Playas",
+    "Roadside stops":
+      "Paradas en el camino",
+    "Rates and booking":
+      "Tarifas y reservas",
+    "Our group rate hotel":
+      "Hotel con tarifa de grupo",
+    "Good value, with an outdoor pool.":
+      "A buen precio, con piscina al aire libre.",
+    "Full service, with a restaurant, bar and pool.":
+      "Con todos los servicios: restaurante, bar y piscina.",
+    "Smaller and more casual, with a pool.":
+      "Más pequeño e informal, con piscina.",
+    "Close":
+      "Cerrar",
+    "Drag the map sideways to see more.":
+      "Deslicen el mapa hacia los lados para ver más.",
     "Travel | Natalia & Martin":
       "Viaje | Natalia & Martin",
     "← Back to the website":
@@ -316,14 +378,10 @@
       "Su guía de Miami",
     "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25, and stay through Sunday, November 28, 2027 if you’d like to explore Miami.":
       "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre, y quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami.",
-    "Where to eat":
-      "Dónde comer",
-    "What to see":
-      "Qué ver",
+    "Eat and explore":
+      "Comer y explorar",
     "Thanksgiving weekend":
       "Fin de semana de Acción de Gracias",
-    "Partner hotels":
-      "Hoteles aliados",
     "We arranged special rates at these hotels near Dadeland Mall. Please book with the “Book a room” button under the hotel of your choice.":
       "Conseguimos tarifas especiales en estos hoteles cerca de Dadeland Mall. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
     "From our partner hotels, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 to 18 miles), and Miami airport about 30 min (12 miles). All of them are within walking distance of the Metrorail, so they’re a great base for exploring Miami.":
@@ -338,14 +396,8 @@
       "Ver su ruta",
     "Many restaurants close or offer a set menu on Thanksgiving Day, so reserve early if you plan to eat out that day.":
       "Muchos restaurantes cierran o tienen un menú fijo el Día de Acción de Gracias, así que reserven con tiempo si piensan comer fuera ese día.",
-    "Check hours and prices before you go.":
-      "Revisen horarios y precios antes de ir.",
-    "On foot or by train":
-      "A pie o en tren",
-    "Train times are from Dadeland, near our partner hotels.":
-      "Los tiempos en tren son desde Dadeland, cerca de nuestros hoteles aliados.",
-    "By car or rideshare":
-      "En carro o en Uber",
+    "Check hours and prices before you go. Tap a pin for details and links.":
+      "Revisen horarios y precios antes de ir. Toquen un marcador para ver detalles y enlaces.",
     "It’s one of the busiest travel weekends of the year.":
       "Es uno de los fines de semana con más viajeros del año.",
     "Thursday, November 25":
@@ -362,16 +414,14 @@
       "Los mejores días para pasear.",
     "Photo credits":
       "Créditos de las fotos",
+    "Google Maps photo":
+      "Foto de Google Maps",
+    "The Wall Street Journal":
+      "The Wall Street Journal",
     "Most photos are from Wikimedia Commons, cropped to fit.":
       "La mayoría de las fotos son de Wikimedia Commons, recortadas para ajustarlas.",
     "on Google":
       "en Google",
-    "Good value, with an outdoor pool.":
-      "A buen precio, con piscina al aire libre.",
-    "Full service, with a restaurant, bar and pool.":
-      "Con todos los servicios: restaurante, bar y piscina.",
-    "Smaller and more casual, with a pool.":
-      "Más pequeño e informal, con piscina.",
     "Breakfast":
       "Desayuno",
     "Parking":

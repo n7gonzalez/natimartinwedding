@@ -161,3 +161,66 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 @media (max-width:640px){.guide .spots:not(.hotels) .spot:not(.shot){flex-direction:row}.guide .spots:not(.hotels) .spot:not(.shot) .pic{width:112px;height:auto;min-height:112px;align-items:center;padding:0}
 .guide .spots:not(.hotels) .spot:not(.shot) .pic svg{width:62px;height:57px}.guide .spots:not(.hotels) .spot:not(.shot) .say{min-width:0;padding:10px 14px 4px}.guide .spots:not(.hotels) .spot:not(.shot) .go a{min-height:40px}}
 .more p{max-width:640px;text-wrap:pretty}
+/* Eat and explore: illustrated map + compact list */
+.explore{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:32px;align-items:start;margin-top:24px}
+.mapcol{position:sticky;top:calc(var(--navh,60px) + 16px)}
+.mapbox{position:relative;border-radius:10px;overflow:hidden;box-shadow:0 1px 0 #ded6bb,0 8px 24px rgba(58,63,40,.10);border:1px solid #ded6bb}
+.atlas{display:block;width:100%;height:auto;font-family:inherit}
+.atlas .road{fill:none;stroke:#cdbf98;stroke-width:2;stroke-dasharray:1 5;stroke-linecap:round}
+.atlas .rail{fill:none;stroke:#d9893a;stroke-width:2.6;stroke-dasharray:7 4;stroke-linecap:round}
+.atlas text{font-size:14px;fill:#7b7458;text-anchor:middle;letter-spacing:.04em}
+.atlas .sea{font-style:italic;fill:#5f8796;font-size:15px}
+.atlas .area{font-style:italic;fill:#6c7448;font-size:17px;letter-spacing:.12em;text-transform:uppercase}
+.atlas .small{font-size:12px}
+.atlas .town{font-size:13px;fill:#3b3022;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.atlas .tie{stroke:#7b7458;stroke-width:1;opacity:.55}.atlas .dot{fill:#3b3022;opacity:.6}
+.atlas .rose circle{fill:#fbf8ef;stroke:#a89a6f}.atlas .rose path{fill:#cdbf98}.atlas .rose .n{fill:#6e1430}.atlas .rose text{font-size:11px;fill:#3b3022}
+.gl,.gl path{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mark .gl path,.key .gl path{fill:#fff;stroke:none}.mark.air .gl path,.key li.air .gl path{fill:none;stroke:#fff;stroke-width:2}
+.pin{cursor:pointer;outline:none}.pin circle:not(.halo){stroke:#fbf8ef;stroke-width:2.5;transition:r .15s}
+.pin .halo{fill:transparent}.pin:hover .halo,.pin:focus-visible .halo,.pin.on .halo{fill:rgba(255,255,255,.75)}
+.pin.on circle:not(.halo){r:15}.pin.off{opacity:.12;pointer-events:none}
+.mark circle{stroke:#fbf8ef;stroke-width:2.5}
+.pop{position:absolute;z-index:3;width:min(270px,calc(100% - 24px));background:#fbf8ef;border-radius:8px;padding:14px 16px 6px;box-shadow:0 10px 28px rgba(40,34,20,.22);border-top:4px solid var(--c,#6e1430)}
+.pop .x{position:absolute;right:4px;top:2px;width:36px;height:36px;border:0;background:none;font-size:22px;color:#7b7458;cursor:pointer}
+.pop h4{margin:0 26px 2px 0;font-size:19px}.pop .when{display:block;font-weight:600;font-size:14px;color:#8a5a2b}
+.pop p{margin:6px 0 0;font-size:15px;line-height:1.45}.pop .go{display:flex;gap:16px}
+.pop .go a,.explore .go a{display:inline-flex;align-items:center;min-height:40px;font-weight:600;font-size:15px;color:#6e1430;text-underline-offset:4px}
+.key{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:#3b3022}
+.key li{display:flex;align-items:center;gap:6px}.key svg{width:20px;height:20px}.key .rail{display:inline-block;width:22px;border-top:3px dashed #d9893a}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.chips button{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 14px 0 8px;border-radius:999px;border:1px solid #ded6bb;background:#fbf8ef;font:inherit;font-size:14px;color:#3b3022;cursor:pointer}
+.chips button[data-kind=all]{padding-left:14px}
+.chips button[aria-pressed=true]{background:#3a3f28;border-color:#3a3f28;color:#fbf8ef}
+.chips svg{width:22px;height:22px}.chips svg circle,.kind h3 svg circle{fill:var(--c)}
+.kind{margin-top:22px}.kind[hidden]{display:none}
+.kind h3{display:flex;align-items:center;gap:10px;margin:0 0 4px;font-size:22px}.kind h3 svg{width:28px;height:28px;flex:none}
+.kind ul{list-style:none;margin:0;padding:0}
+.kind li{padding:10px 0 4px 38px;border-top:1px solid #e4dfd3;scroll-margin-top:calc(var(--navh,60px) + 20px)}
+.kind li:first-child{border-top:0}
+.kind li.on{background:linear-gradient(90deg,rgba(227,196,143,.25),transparent)}
+.kind .nm{all:unset;cursor:pointer;font-size:18px;font-weight:600;color:#3b3022;margin-right:8px}
+.kind .nm:hover,.kind .nm:focus-visible{text-decoration:underline;text-underline-offset:4px;color:#6e1430}
+.kind .when{font-size:14px;font-weight:600;color:#8a5a2b}
+.kind p{margin:2px 0 0;font-size:15px;line-height:1.45}.kind .go{display:flex;gap:16px;margin:0}
+@media (max-width:900px){.explore{grid-template-columns:1fr;gap:18px}.mapcol{position:static}.kind li{padding-left:0}}
+@media (max-width:600px){.pop{left:8px!important;right:8px;top:auto!important;bottom:8px;width:auto}}
+.kind li{padding:8px 0 6px 38px}.kind .go{display:inline-flex;gap:12px;margin-left:6px}
+.kind .go a,.pop .go a{min-height:28px;font-size:14px}.pop p .go{display:inline-flex;gap:12px;margin-left:4px}
+@media (max-width:900px){.kind li{padding-left:0}}
+.atlas .metro path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.atlas .metro .gr{stroke:#4f8a3c;stroke-width:5}.atlas .metro .or{stroke:#e08a2c;stroke-width:2.4}.atlas .metro .or.solo{stroke-width:4}
+.atlas .stn{fill:#fbf8ef;stroke:#3b3022;stroke-width:1.4}
+.atlas .tag{font-size:15px;font-weight:700;letter-spacing:.02em;fill:#3b3022;paint-order:stroke;stroke:#f1ead6;stroke-width:4px;stroke-linejoin:round}
+.atlas .tag.venue{fill:#6e1430;font-size:16px}
+.key .rail{border-top:4px solid #e08a2c}.key .rail.g{border-top-color:#4f8a3c}
+.key i.stn{display:inline-block;width:10px;height:10px;border-radius:50%;background:#fbf8ef;border:1.5px solid #3b3022}
+.pin[data-kind=stay] .gl path{fill:#fff;stroke:none}
+.drag{display:none}
+@media (max-width:600px){
+ .pan{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.pan::-webkit-scrollbar{display:none}
+ .pan .atlas{width:165%;max-width:none}
+ .drag{display:block;margin:8px 0 0;font-size:14px;font-style:italic;color:#7b7458}
+ .pop .go a{min-height:40px}.kind .go a{min-height:36px}
+}
+@media (max-width:600px){.pop.top{top:8px!important;bottom:auto}}
