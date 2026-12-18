@@ -217,7 +217,7 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .key i.stn{display:inline-block;width:10px;height:10px;border-radius:50%;background:#fbf8ef;border:1.5px solid #3b3022}
 .pin[data-kind=stay] .gl path{fill:#fff;stroke:none}
 .pan{overflow:auto;max-height:min(560px,70vh);overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab}.pan::-webkit-scrollbar{display:none}.pan.dragging{cursor:grabbing;user-select:none}
-.pan .atlas{width:160%;max-width:none}
+.pan .atlas{width:160%;max-width:none}.pan{touch-action:pan-x pan-y}
 .drag{display:block;margin:8px 0 0;font-size:14px;font-style:italic;color:#7b7458}
 .gl path.htl{fill:#fff;stroke:none;fill-rule:evenodd}
 @media (max-width:600px){
@@ -244,3 +244,18 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 @media (max-width:600px){.pan .atlas{width:330%}}
 .atlas .road0{stroke:#e2d3b0;stroke-width:6;opacity:.9}.atlas .road{stroke:#fffaf0;stroke-width:3.4}
 .atlas .shield rect{fill:#fffaf0;stroke:#a89a6f;stroke-width:1.2}.atlas .shield text{font:700 11px Karla,system-ui,sans-serif;fill:#5b4d33;text-anchor:middle}
+.atlas .tag.venue{font-size:24px;stroke-width:6px}
+.mark.venue .glow{transform-box:fill-box;transform-origin:center;animation:venueglow 2.6s ease-in-out infinite}
+@keyframes venueglow{0%,100%{transform:scale(.8);opacity:.25}50%{transform:scale(1.1);opacity:.5}}
+@media (prefers-reduced-motion:reduce){.mark.venue .glow{animation:none}}
+/* pins read as buttons: a soft shadow, a grow on hover and a brief glow when the map first shows */
+.pin>g{filter:drop-shadow(0 2px 2px rgba(40,34,20,.35))}
+.pin:hover circle:not(.halo),.pin:focus-visible circle:not(.halo){r:14}
+.pin .halo{animation:pinhint 1.8s ease-in-out 1s 3}
+@keyframes pinhint{0%,100%{fill:rgba(255,255,255,0)}50%{fill:rgba(255,255,255,.8)}}
+@media (prefers-reduced-motion:reduce){.pin .halo{animation:none}}
+.drag b{font-style:normal;font-weight:600;color:#6e1430}
+.atlas .mover>path{fill:none;stroke:#6b6b6b;stroke-width:2.6;stroke-dasharray:.5 5;stroke-linecap:round}
+.key .rail.m{border-top:3px dotted #6b6b6b}
+.atlas .mover .bus{filter:drop-shadow(0 1px 1.5px rgba(40,34,20,.3))}
+.explore>*{min-width:0}.mapbox,.pan{max-width:100%}

@@ -312,6 +312,8 @@
       "Mapa de los lugares de esta guía",
     "station":
       "estación",
+    "MIA Mover, free, about 4 min":
+      "MIA Mover, gratis, unos 4 min",
     "Everglades":
       "Everglades",
     "the Redland":
@@ -408,8 +410,10 @@
       "Más pequeño e informal, con piscina.",
     "Close":
       "Cerrar",
-    "Drag the map to see more.":
-      "Arrastren el mapa para ver más.",
+    "Tap a pin for details.":
+      "Toquen un marcador para ver detalles.",
+    "Drag to move; pinch or scroll to zoom.":
+      "Arrastren para mover; pellizquen o usen la rueda para acercar.",
     "Travel | Natalia & Martin":
       "Viaje | Natalia & Martin",
     "← Back to the website":
