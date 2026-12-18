@@ -182,96 +182,66 @@
       "Tiendas y restaurantes. Trolley gratis, menos los domingos y Acción de Gracias.",
     "Trolley":
       "Trolley",
-    "The Barnacle, a historic house with a red tile roof in Coconut Grove":
-      "The Barnacle, una casa histórica con techo de tejas rojas en Coconut Grove",
     "Coconut Grove station, 13 min":
       "Estación Coconut Grove, 13 min",
     "Bayside cafes and boutiques, a mile from the station.":
       "Cafés y boutiques junto a la bahía, a una milla de la estación.",
-    "Palm trees along the stone seawall at Vizcaya, on Biscayne Bay":
-      "Palmeras junto al malecón de piedra de Vizcaya, en Biscayne Bay",
     "Vizcaya station, 15 min":
       "Estación Vizcaya, 15 min",
     "A 1916 bayfront estate. Book ahead; closed Tuesdays.":
       "Una mansión de 1916 en la bahía. Reserven antes; cierra los martes.",
     "Website":
       "Sitio web",
-    "The Miami skyline along the water":
-      "Los rascacielos de Miami junto al agua",
     "Brickell station, 18 min":
       "Estación Brickell, 18 min",
     "Dining and nightlife among the high-rises.":
       "Restaurantes y vida nocturna entre rascacielos.",
-    "The pink Bayside sign under tall palm trees in downtown Miami":
-      "El letrero rosa de Bayside bajo palmeras altas en el centro de Miami",
     "Downtown Miami":
       "Centro de Miami",
     "Government Center station, 22 min":
       "Estación Government Center, 22 min",
     "Bayside and the museums, on the free Metromover.":
       "Bayside y los museos, en el Metromover gratis.",
-    "Giant lily pads on a pond surrounded by tropical leaves at Fairchild":
-      "Nenúfares gigantes en un estanque rodeado de hojas tropicales en Fairchild",
     "Fairchild Tropical Botanic Garden":
       "Jardín botánico Fairchild",
     "15 min from the hotels":
       "15 min desde los hoteles",
     "83 acres of palms, orchids and lakes.":
       "Más de 33 hectáreas de palmas, orquídeas y lagos.",
-    "The white Cape Florida Lighthouse on Key Biscayne":
-      "El faro blanco de Cape Florida en Key Biscayne",
     "30 min from the hotels":
       "30 min desde los hoteles",
     "Quiet beaches and a lighthouse.":
       "Playas tranquilas y un faro.",
-    "Neighbors playing dominoes at Domino Park in Little Havana":
-      "Vecinos jugando dominó en Domino Park, en La Pequeña Habana",
     "Little Havana":
       "La Pequeña Habana",
     "10 min from Brickell":
       "10 min desde Brickell",
     "Calle Ocho, dominoes, cafecito and live salsa.":
       "La Calle Ocho, dominó, cafecito y salsa en vivo.",
-    "The entrance to Wynwood Walls, with colorful murals behind it":
-      "La entrada de Wynwood Walls, con murales de colores al fondo",
     "10 min from downtown":
       "10 min desde el centro",
     "Street art, galleries and rooftop bars.":
       "Arte urbano, galerías y bares en azoteas.",
-    "A green and yellow lifeguard tower on the sand in Miami Beach":
-      "Una torre de salvavidas verde y amarilla sobre la arena en Miami Beach",
     "20 to 25 min from downtown":
       "De 20 a 25 min desde el centro",
     "The beach, and Art Deco hotels on Ocean Drive.":
       "La playa y los hoteles art déco de Ocean Drive.",
-    "Carved coral rock at Coral Castle":
-      "Piedra de coral tallada en Coral Castle",
     "10 min from Secret Gardens":
       "10 min desde Secret Gardens",
     "Coral rock carved by one man over 28 years.":
       "Piedra de coral tallada por un solo hombre en 28 años.",
-    "A pond with a fountain at Fruit & Spice Park":
-      "Un estanque con una fuente en Fruit & Spice Park",
     "Tropical fruit trees and tastings. Closed Thanksgiving.":
       "Frutas tropicales y degustaciones. Cierra en Acción de Gracias.",
-    "A tall mango milkshake":
-      "Un batido de mango en vaso alto",
     "15 min from Secret Gardens":
       "15 min desde Secret Gardens",
     "Fruit stand, milkshakes and a petting zoo. Closed Thanksgiving.":
       "Frutas, batidos y una granjita. Cierra en Acción de Gracias.",
-    "Sticky cinnamon rolls from Knaus Berry Farm":
-      "Roles de canela de Knaus Berry Farm",
     "Famous cinnamon rolls. Expect a line; closed Mondays.":
       "Famosos roles de canela. Suele haber fila; cierra los lunes.",
-    "Sailboats in the harbor at Boca Chita Key, in Biscayne National Park":
-      "Veleros en el puerto de Boca Chita Key, en Biscayne National Park",
     "20 min from Secret Gardens":
       "20 min desde Secret Gardens",
     "Boat, paddle and snorkel tours. Visitor center closed Thanksgiving.":
       "Paseos en bote, kayak y snorkel. El centro de visitantes cierra en Acción de Gracias.",
-    "The Anhinga Trail boardwalk over the water in the Everglades":
-      "El sendero Anhinga Trail sobre el agua en los Everglades",
     "25 to 35 min from Secret Gardens":
       "25 a 35 min desde Secret Gardens",
     "See alligators on the Anhinga Trail. $35 per car; open Thanksgiving.":
@@ -302,50 +272,34 @@
       "A unas 7 millas del lugar de la boda",
     "Quiet farm country. You’ll need a car.":
       "Campo tranquilo. Van a necesitar carro.",
-    "Pabellón criollo: shredded beef, black beans, rice and fried plantains":
-      "Pabellón criollo: carne mechada, caraotas negras, arroz y tajadas",
     "Venezuelan, near the hotels":
       "Venezolana, cerca de los hoteles",
     "Small and family-run. Try the pabellón.":
       "Pequeño y familiar. Prueben el pabellón.",
-    "A masala dosa with chutney and sambar":
-      "Una masala dosa con chutney y sambar",
     "Indian, near the hotels":
       "India, cerca de los hoteles",
     "Great for vegetarians. Michelin Bib Gourmand.":
       "Ideal para vegetarianos. Bib Gourmand de Michelin.",
-    "Peruvian ceviche with corn and sweet potato":
-      "Ceviche peruano con maíz y camote",
     "Peruvian, near the hotels":
       "Peruana, cerca de los hoteles",
     "Lively, and good for groups.":
       "Animado y bueno para grupos.",
-    "Ropa vieja with yellow rice and black beans":
-      "Ropa vieja con arroz amarillo y frijoles negros",
     "Cuban, Coral Gables":
       "Cubana, Coral Gables",
     "Generous Cuban classics and mojitos.":
       "Clásicos cubanos generosos y mojitos.",
-    "A pressed Cuban sandwich with potato sticks":
-      "Un sándwich cubano con papitas",
     "Cuban sandwiches, Coral Gables":
       "Sándwiches cubanos, Coral Gables",
     "Breakfast and lunch. Michelin Bib Gourmand.":
       "Desayuno y almuerzo. Bib Gourmand de Michelin.",
-    "Two freshly grilled arepas in a basket":
-      "Dos arepas recién asadas en una cesta",
     "Venezuelan, Coral Way":
       "Venezolana, Coral Way",
     "Arepas, patacones and tequeños until late.":
       "Arepas, patacones y tequeños hasta tarde.",
-    "The front of Versailles restaurant on Calle Ocho":
-      "La fachada del restaurante Versailles en la Calle Ocho",
     "Cuban, Little Havana":
       "Cubana, La Pequeña Habana",
     "A Miami classic since 1971.":
       "Un clásico de Miami desde 1971.",
-    "Barbecued ribs and brisket with pickles and onions":
-      "Costillas y brisket a la barbacoa con pepinillos y cebolla",
     "Barbecue, near the wedding":
       "Barbacoa, cerca de la boda",
     "Ribs, brisket and corn soufflé.":

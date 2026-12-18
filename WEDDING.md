@@ -379,3 +379,4 @@ Story photos are set in `index.html` near the bottom: add `img: "photos/first-da
 - Photos from Google Maps were taken out (not free to reuse). Dadeland Mall, Downtown Dadeland and the "What to see" Coral Gables card show drawings until we have our own photos or permission.
 - Dish photos are typical examples, not from the restaurants. Versailles and the Knaus Berry Farm rolls are the real thing.
 - All three hotel photos: from the hotels' own galleries (credited, with a link, under Photo credits; set `photoCredit` in `hotel.js`). Hotel cards take a photo: put it in `photos/hotels/` and set `photo` in `hotel.js`. Ask each hotel's sales contact for one we may use.
+- Only the hotel cards, Airbnb areas and Getting around have photos. Where to eat and What to see use drawings, so the page loads faster.
