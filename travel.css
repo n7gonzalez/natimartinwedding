@@ -262,7 +262,7 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .kind .rating,.pop .rating{margin:2px 0 0;font-size:13px}.kind .rating .stars,.pop .rating .stars{font-size:14px}
 .kind .nm+.rating{display:flex;margin:2px 0 0}
 .kind .rating>span:last-child{margin-left:4px}
-.kind .rating+.when{display:block}
+.kind .rating+.when,.kind .when{display:block}
 /* Map icon colors, brighter, taken from the dress code swatches */
 .pin[data-kind=stay] circle:not(.halo){fill:#8e5c8a}.chips button[data-kind=stay],.kind[data-kind=stay]{--c:#8e5c8a!important}
 .pin[data-kind=eat] circle:not(.halo){fill:#b3293f}.chips button[data-kind=eat],.kind[data-kind=eat]{--c:#b3293f!important}
