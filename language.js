@@ -380,6 +380,8 @@
       "Línea verde",
     "Station":
       "Estación",
+    "MIA Mover":
+      "MIA Mover",
     "The Metrorail links Dadeland, South Miami, Coral Gables, Coconut Grove, Brickell, Downtown and the airport.":
       "El Metrorail conecta Dadeland, South Miami, Coral Gables, Coconut Grove, Brickell, Downtown y el aeropuerto.",
     "Show":
