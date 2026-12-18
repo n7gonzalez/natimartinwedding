@@ -176,7 +176,7 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .atlas .tie{stroke:#7b7458;stroke-width:1;opacity:.55}.atlas .dot{fill:#3b3022;opacity:.6}
 .atlas .rose circle{fill:#fbf8ef;stroke:#a89a6f}.atlas .rose path{fill:#cdbf98}.atlas .rose .n{fill:#6e1430}.atlas .rose text{font-size:11px;fill:#3b3022}
 .gl,.gl path{fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.mark .gl path,.key .gl path{fill:#fff;stroke:none}.mark.air .gl path,.key li.air .gl path{fill:none;stroke:#fff;stroke-width:2}
+.mark .gl path,.key .gl path{fill:#fff;stroke:none}.mark.air .gl path,.key li.air .gl path{fill:#fff;stroke:none}
 .pin{cursor:pointer;outline:none}.pin circle:not(.halo){stroke:#fbf8ef;stroke-width:2.5;transition:r .15s}
 .pin .halo{fill:transparent}.pin:hover .halo,.pin:focus-visible .halo,.pin.on .halo{fill:rgba(255,255,255,.75)}
 .pin.on circle:not(.halo){r:15}.pin.off{opacity:.12;pointer-events:none}
@@ -216,11 +216,29 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .key .rail{border-top:4px solid #e08a2c}.key .rail.g{border-top-color:#4f8a3c}
 .key i.stn{display:inline-block;width:10px;height:10px;border-radius:50%;background:#fbf8ef;border:1.5px solid #3b3022}
 .pin[data-kind=stay] .gl path{fill:#fff;stroke:none}
-.drag{display:none}
+.pan{overflow:auto;max-height:min(560px,70vh);overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab}.pan::-webkit-scrollbar{display:none}.pan.dragging{cursor:grabbing;user-select:none}
+.pan .atlas{width:160%;max-width:none}
+.drag{display:block;margin:8px 0 0;font-size:14px;font-style:italic;color:#7b7458}
+.gl path.htl{fill:#fff;stroke:none;fill-rule:evenodd}
 @media (max-width:600px){
- .pan{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}.pan::-webkit-scrollbar{display:none}
- .pan .atlas{width:165%;max-width:none}
- .drag{display:block;margin:8px 0 0;font-size:14px;font-style:italic;color:#7b7458}
  .pop .go a{min-height:40px}.kind .go a{min-height:36px}
 }
 @media (max-width:600px){.pop.top{top:8px!important;bottom:auto}}
+/* cute illustrated map */
+.atlas .shore{fill:none;stroke:#fff;stroke-width:10;stroke-linejoin:round;opacity:.75}
+.atlas .land{fill:#fdf6e3;stroke:#7cc4bd;stroke-width:2;stroke-linejoin:round}
+.atlas .road0{fill:none;stroke:#e6dcc0;stroke-width:7;stroke-linecap:round}
+.atlas .road{fill:none;stroke:#fff;stroke-width:4;stroke-dasharray:none;stroke-linecap:round}
+.atlas .doo{pointer-events:none}
+.atlas .hc,.atlas .hs,.atlas .tag,.atlas .title{paint-order:stroke;stroke:#fdf6e3;stroke-width:4.5px;stroke-linejoin:round;pointer-events:none}
+.atlas .hc{font:700 12.5px Karla,system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase}
+.atlas .hs{font:italic 600 18px 'Cormorant Garamond',Georgia,serif;letter-spacing:.01em}
+.atlas .sea{font:italic 600 24px 'Cormorant Garamond',Georgia,serif;fill:#2f7f86;letter-spacing:.06em}
+.atlas .area{font:italic 600 26px 'Cormorant Garamond',Georgia,serif;fill:#5f7a2a;letter-spacing:.1em;text-transform:none}
+.atlas .title{font:400 22px 'Pinyon Script',cursive;fill:#6e1430;stroke:none}
+.atlas .metro .gr{stroke-width:5.5}.atlas .metro .or{stroke-width:2.6}.atlas .metro .or.solo{stroke-width:4.4}
+.atlas .rose circle{fill:#fffaf0}
+.atlas .tag{font-size:17px}
+.metro-note{margin:6px 0 0;font-size:14px;line-height:1.45;color:#3b3022}
+.pan .atlas{width:240%}
+@media (max-width:600px){.pan .atlas{width:330%}}

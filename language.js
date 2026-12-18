@@ -320,10 +320,20 @@
       "Bahía de Biscayne",
     "Atlantic Ocean":
       "Océano Atlántico",
-    "Miami":
-      "Miami",
     "Homestead":
       "Homestead",
+    "Dadeland":
+      "Dadeland",
+    "Pinecrest":
+      "Pinecrest",
+    "South Miami":
+      "South Miami",
+    "Downtown":
+      "Downtown",
+    "Miami Beach":
+      "Miami Beach",
+    "South Florida":
+      "Sur de la Florida",
     "Secret Gardens, the wedding":
       "Secret Gardens, la boda",
     "Secret Gardens":
@@ -340,6 +350,8 @@
       "Línea verde",
     "Station":
       "Estación",
+    "The Metrorail links Dadeland, South Miami, Coral Gables, Coconut Grove, Brickell, Downtown and the airport.":
+      "El Metrorail conecta Dadeland, South Miami, Coral Gables, Coconut Grove, Brickell, Downtown y el aeropuerto.",
     "Show":
       "Mostrar",
     "All":
@@ -368,8 +380,8 @@
       "Más pequeño e informal, con piscina.",
     "Close":
       "Cerrar",
-    "Drag the map sideways to see more.":
-      "Deslicen el mapa hacia los lados para ver más.",
+    "Drag the map to see more.":
+      "Arrastren el mapa para ver más.",
     "Travel | Natalia & Martin":
       "Viaje | Natalia & Martin",
     "← Back to the website":
