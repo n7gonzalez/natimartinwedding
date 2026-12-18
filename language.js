@@ -140,6 +140,10 @@
     "Flying in": "En avión",
     "Book early": "Reserven con tiempo",
     "Getting around": "Cómo moverse",
+    "Where to Stay": "Dónde quedarse",
+    "Getting Around": "Cómo moverse",
+    "Eat and Explore": "Comer y explorar",
+    "Thanksgiving Weekend": "Fin de semana de Acción de Gracias",
 
     // Travel page (travel.html) and hotel cards (hotel.js)
     "An airplane wing against a pink and gold sunset":
@@ -150,8 +154,8 @@
       "Un tren del Metrorail llegando a la estación del aeropuerto de Miami",
     "From MIA to our partner hotels":
       "Del aeropuerto (MIA) a los hoteles",
-    "About 30 min by rideshare, or take the Orange Line to Dadeland. On weekends and holidays, change at Earlington Heights.":
-      "Unos 30 min en Uber, o la línea naranja hasta Dadeland. Los fines de semana y feriados, cambien en Earlington Heights.",
+    "To Dadeland: about 30 min by rideshare, or take the Orange Line. On weekends and holidays, change at Earlington Heights. To the TownePlace Suites: about 40 min by car.":
+      "A Dadeland: unos 30 min en Uber, o la línea naranja. Los fines de semana y feriados, cambien en Earlington Heights. Al TownePlace Suites: unos 40 min en carro.",
     "A Metrorail train pulling into Coconut Grove station at dusk":
       "Un tren del Metrorail entrando a la estación Coconut Grove al anochecer",
     "Riding the Metrorail":
@@ -416,6 +420,10 @@
       "Con todos los servicios: restaurante, bar y piscina.",
     "Smaller and more casual, with a pool.":
       "Más pequeño e informal, con piscina.",
+    "Airport: 20 mi, 40 min · Venue: 12 mi, 30 min":
+      "Aeropuerto: 20 mi, 40 min · Boda: 12 mi, 30 min",
+    "All suites, with a kitchen in every room. Closer to the wedding; you’ll need a car.":
+      "Todo suites, con cocina en cada habitación. Más cerca de la boda; van a necesitar carro.",
     "Close":
       "Cerrar",
     "Tap a pin for details.":
@@ -428,8 +436,8 @@
       "← Volver al sitio",
     "Your guide to Miami":
       "Su guía de Miami",
-    "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25, and stay through Sunday, November 28, 2027 if you’d like to explore Miami.":
-      "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre, y quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami.",
+    "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25. Stay through Sunday, November 28, 2027 if you’d like to explore Miami!":
+      "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre. ¡Quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami!",
     "Where to Stay":
       "Dónde quedarse",
     "Getting Around":
@@ -438,10 +446,10 @@
       "Comer y explorar",
     "Thanksgiving Weekend":
       "Fin de semana de Acción de Gracias",
-    "We arranged special rates at these hotels near Dadeland Mall. Please book with the “Book a room” button under the hotel of your choice.":
-      "Conseguimos tarifas especiales en estos hoteles cerca de Dadeland Mall. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
-    "From our partner hotels, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 to 18 miles), and Miami airport about 30 min (12 miles). All of them are within walking distance of the Metrorail, so they’re a great base for exploring Miami.":
-      "Desde nuestros hoteles aliados, Secret Gardens queda a unos 45 a 50 min en carro una tarde entre semana (17 a 18 millas), y el aeropuerto de Miami a unos 30 min (12 millas). Todos quedan a poca distancia a pie del Metrorail, así que son una gran base para conocer Miami.",
+    "We arranged special rates at these hotels. Three are in Dadeland, within walking distance of the southernmost Metrorail station. The TownePlace Suites is in Kendall West, closer to the wedding, so you’ll want a car. Please book with the “Book a room” button under the hotel of your choice.":
+      "Conseguimos tarifas especiales en estos hoteles. Tres están en Dadeland, a poca distancia a pie de la estación del Metrorail más al sur. El TownePlace Suites está en Kendall West, más cerca de la boda, así que les conviene tener carro. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
+    "From the three Dadeland hotels, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 to 18 miles), and Miami airport about 30 min (12 miles). They’re within walking distance of the Metrorail, so they’re a great base for exploring Miami. From the TownePlace Suites, Secret Gardens is about 30 min (12 miles) and the airport about 40 min (20 miles), and you’ll need a car to get around.":
+      "Desde los tres hoteles de Dadeland, Secret Gardens queda a unos 45 a 50 min en carro una tarde entre semana (17 a 18 millas), y el aeropuerto de Miami a unos 30 min (12 millas). Quedan a poca distancia a pie del Metrorail, así que son una gran base para conocer Miami. Desde el TownePlace Suites, Secret Gardens queda a unos 30 min (12 millas) y el aeropuerto a unos 40 min (20 millas), y van a necesitar carro para moverse.",
     "Airbnbs and other stays":
       "Airbnb y otras opciones",
     "Already in Florida?":
@@ -452,10 +460,10 @@
       "Ver su ruta",
     "Eat and explore":
       "Comer y explorar",
-    "Many restaurants close or offer a set menu on Thanksgiving Day, so reserve early if you plan to eat out that day.":
-      "Muchos restaurantes cierran o tienen un menú fijo el Día de Acción de Gracias, así que reserven con tiempo si piensan comer fuera ese día.",
-    "Check hours and prices before you go. Tap a pin for details and links.":
-      "Revisen horarios y precios antes de ir. Toquen un marcador para ver detalles y enlaces.",
+    "Many restaurants close on Thanksgiving Day, so be sure to check hours before you go.":
+      "Muchos restaurantes cierran el Día de Acción de Gracias, así que revisen los horarios antes de ir.",
+    "Tap a pin for details and links.":
+      "Toquen un marcador para ver detalles y enlaces.",
     "It’s one of the busiest travel weekends of the year.":
       "Es uno de los fines de semana con más viajeros del año.",
     "Thursday, November 25":
@@ -478,6 +486,18 @@
       "The Wall Street Journal",
     "Most photos are from Wikimedia Commons, cropped to fit.":
       "La mayoría de las fotos son de Wikimedia Commons, recortadas para ajustarlas.",
+    "Studio, king bed and sofa bed":
+      "Estudio, cama king y sofá cama",
+    "Two queen beds":
+      "Dos camas queen",
+    "Total per night, with tax, about":
+      "Total por noche, con impuestos, aprox.",
+    "$225 and $236":
+      "$225 y $236",
+    "Group code":
+      "Código de grupo",
+    "Miami airport":
+      "Aeropuerto de Miami",
     "Breakfast":
       "Desayuno",
     "Parking":
@@ -492,8 +512,8 @@
       "Metrorail, estación Dadeland South",
     "We’re arranging a group rate here. Please wait for the details before you book.":
       "Estamos gestionando una tarifa de grupo aquí. Por favor, esperen los detalles antes de reservar.",
-    "Our partner hotels are all around Dadeland Mall, 17 to 18 miles from Secret Gardens.":
-      "Nuestros hoteles aliados están alrededor de Dadeland Mall, a unas 17 o 18 millas de Secret Gardens.",
+    "Three of our partner hotels are in Dadeland, within walking distance of the southernmost Metrorail station and 17 to 18 miles from Secret Gardens. The TownePlace Suites in Kendall West is closer, about 12 miles away.":
+      "Tres de nuestros hoteles aliados están en Dadeland, a poca distancia a pie de la estación del Metrorail más al sur y a unas 17 o 18 millas de Secret Gardens. El TownePlace Suites, en Kendall West, queda más cerca, a unas 12 millas.",
     "Click below to view our full travel guide for detailed information on how to get around, where to eat and what to see.":
       "Hagan clic abajo para ver nuestra guía de viaje completa, con información detallada sobre cómo moverse, dónde comer y qué ver.",
     "Total per night, with tax":

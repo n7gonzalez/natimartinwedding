@@ -41,6 +41,17 @@ const HOTELS = [
     facts: [['Breakfast', 'For a fee'], ['Parking', 'Valet, for a fee'], ['Metrorail, Dadeland South', '4 min walk'], ['Dadeland Mall', '6 min walk']],
     map: 'Courtyard+by+Marriott+Miami+Dadeland&query_place_id=ChIJ61UTy6XH2YgRkDQcQ7UKwW8',
     art: '<path class="f" d="M12 26h14v32H12zM46 26h14v32H46z"/><path d="M12 58V26h14v32M46 58V26h14v32M8 58h56M17 34h4M17 42h4M51 34h4M51 42h4M36 58V42M36 42c-3-6-8-6-11-2 4-1 8 0 11 2zM36 42c3-6 8-6 11-2-4-1-8 0-11 2zM36 42c-2-6 0-10 3-12 1 5 0 9-3 12z"/><path class="g" d="M36 14c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'
+  },
+  {
+    name: 'TownePlace Suites Miami Kendall West', show: true, google: '4.4',
+    link: '', rate: '', total: '', nights: 'November 25–27, 2027', bookBy: 'October 25, 2027', code: 'GON',
+    rates: [['Studio, king bed and sofa bed', '$199'], ['Two queen beds', '$209']], totalNote: '$225 and $236',
+
+    address: '9055 SW 162nd Ave W, Miami, FL 33196',
+    about: 'All suites, with a kitchen in every room. Closer to the wedding; you’ll need a car.',
+    facts: [['Breakfast', 'Free'], ['Parking', 'Free'], ['Secret Gardens', '12 miles, about 30 min'], ['Miami airport', '20 miles, about 40 min']],
+    map: 'TownePlace+Suites+by+Marriott+Miami+Kendall+West',
+    art: '<path class="f" d="M14 24h44v34H14z"/><path d="M14 58V24h44v34M8 58h56M14 24l22-12 22 12M20 32h6M30 32h6M40 32h6M50 32h2M20 41h6M30 41h6M40 41h6M32 58V49h8v9"/><path class="g" d="M58 8c-2 3-1 6 2 7-3-3-2-6-2-7z"/>'
   }
 ];
 
@@ -50,10 +61,12 @@ const HOTELS = [
   const stars = (g) => g ? `<p class="rating"><span class="stars" style="--r: ${parseFloat(g)}" aria-hidden="true"><i></i></span> <b>${g}</b> <span>on Google</span></p>` : '';
   const card = (h) => {
     const link = /^https:\/\//.test(h.link.trim()) ? h.link.trim().replace(/"/g, '%22') : '';
-    const deal = h.rate
+    const deal = h.rates
+      ? `<dl class="deal">${h.rates.map(([t, r]) => row(t, r + ' per night + tax')).join('')}${line('Total per night, with tax, about', h.totalNote)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}${h.code ? row('Group code', h.code) : ''}</dl>`
+      : h.rate
       ? `<dl class="deal">${line('Our group rate', h.rate, h.rate + ' per night + tax')}${line('Total per night, with tax', h.total)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}</dl>`
       : '<p class="wait">We’re arranging a group rate here. Please wait for the details before you book.</p>';
-    const book = link ? `<a class="book" href="${link}" target="_blank" rel="noopener">Book a room</a>` : h.rate ? '<span class="book">Booking link coming soon</span>' : '';
+    const book = link ? `<a class="book" href="${link}" target="_blank" rel="noopener">Book a room</a>` : (h.rate || h.rates) ? '<span class="book">Booking link coming soon</span>' : '';
     const photo = h.photo ? `<img class="hotel-photo" src="${h.photo}" alt="${h.photoAlt || h.name}" loading="lazy">` : '';
     return `<li class="spot hotel">${photo}<div class="pic"><svg viewBox="0 0 72 66" aria-hidden="true">${h.art}</svg></div><div class="say">
 <h4>${h.name}</h4>${stars(h.google)}<p class="when">${h.address}</p><p>${h.about}</p>
