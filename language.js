@@ -322,16 +322,44 @@
       "Océano Atlántico",
     "Homestead":
       "Homestead",
+    "Mid-Beach":
+      "Mid-Beach",
+    "North Beach":
+      "North Beach",
+    "Surfside":
+      "Surfside",
+    "Sunny Isles Beach":
+      "Sunny Isles Beach",
+    "Aventura":
+      "Aventura",
+    "Miami Shores":
+      "Miami Shores",
+    "Little Haiti":
+      "Little Haiti",
+    "Downtown":
+      "Downtown",
+    "South Miami":
+      "South Miami",
     "Dadeland":
       "Dadeland",
     "Pinecrest":
       "Pinecrest",
-    "South Miami":
-      "South Miami",
-    "Downtown":
-      "Downtown",
-    "Miami Beach":
-      "Miami Beach",
+    "Palmetto Bay":
+      "Palmetto Bay",
+    "Cutler Bay":
+      "Cutler Bay",
+    "Doral":
+      "Doral",
+    "Hialeah":
+      "Hialeah",
+    "Kendall":
+      "Kendall",
+    "Design District":
+      "Design District",
+    "Virginia Key":
+      "Virginia Key",
+    "Bal Harbour":
+      "Bal Harbour",
     "South Florida":
       "Sur de la Florida",
     "Secret Gardens, the wedding":

@@ -242,3 +242,5 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .metro-note{margin:6px 0 0;font-size:14px;line-height:1.45;color:#3b3022}
 .pan .atlas{width:240%}
 @media (max-width:600px){.pan .atlas{width:330%}}
+.atlas .road0{stroke:#e2d3b0;stroke-width:6;opacity:.9}.atlas .road{stroke:#fffaf0;stroke-width:3.4}
+.atlas .shield rect{fill:#fffaf0;stroke:#a89a6f;stroke-width:1.2}.atlas .shield text{font:700 11px Karla,system-ui,sans-serif;fill:#5b4d33;text-anchor:middle}
