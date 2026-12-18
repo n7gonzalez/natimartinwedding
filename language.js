@@ -202,6 +202,10 @@
       "Estación Government Center, 22 min",
     "Bayside and the museums, on the free Metromover.":
       "Bayside y los museos, en el Metromover gratis.",
+    "10 min from the hotels":
+      "10 min desde los hoteles",
+    "Shady paths, a lake, a mini zoo and a Sunday farmers market. $5 entry.":
+      "Senderos con sombra, un lago, un minizoológico y un mercado de agricultores los domingos. Entrada: $5.",
     "Fairchild Tropical Botanic Garden":
       "Jardín botánico Fairchild",
     "15 min from the hotels":
