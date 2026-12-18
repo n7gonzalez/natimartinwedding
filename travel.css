@@ -259,3 +259,6 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .key .rail.m{border-top:3px dotted #6b6b6b}
 .atlas .mover .bus{filter:drop-shadow(0 1px 1.5px rgba(40,34,20,.3))}
 .explore>*{min-width:0}.mapbox,.pan{max-width:100%}
+.kind .rating,.pop .rating{margin:2px 0 0;font-size:13px}.kind .rating .stars,.pop .rating .stars{font-size:14px}
+.kind .nm+.rating{display:inline-flex;vertical-align:middle;margin:0 8px 0 0}
+.kind .rating>span:last-child{margin-left:4px}
