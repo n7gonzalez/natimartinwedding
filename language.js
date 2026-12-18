@@ -258,6 +258,10 @@
       "De 15 a 19 millas del lugar de la boda",
     "Near our partner hotels, shops and the train.":
       "Cerca de nuestros hoteles aliados, las tiendas y el tren.",
+    "Airbnb":
+      "Airbnb",
+    "VRBO":
+      "VRBO",
     "Colorful shopfronts on a street in Coral Gables":
       "Fachadas de colores en una calle de Coral Gables",
     "About 23 miles from the venue":
