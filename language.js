@@ -370,8 +370,8 @@
       "Paradas en el camino",
     "Rates and booking":
       "Tarifas y reservas",
-    "Our group rate hotel":
-      "Hotel con tarifa de grupo",
+    "Airport: 12 mi, 30 min · Venue: 17–18 mi, 45–50 min":
+      "Aeropuerto: 12 mi, 30 min · Boda: 17–18 mi, 45–50 min",
     "Good value, with an outdoor pool.":
       "A buen precio, con piscina al aire libre.",
     "Full service, with a restaurant, bar and pool.":
