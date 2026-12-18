@@ -172,14 +172,21 @@
   pan.addEventListener('dragstart', (e) => e.preventDefault());
   // zoom: pinch on a trackpad or phone, or the wheel on a mouse
   const atlas = pan.querySelector('.atlas'); let z = 1, base = 1, pinch = null, gest = null;
-  const measure = () => { atlas.style.width = ''; base = atlas.getBoundingClientRect().width || 1; z = lim(z); atlas.style.width = base * z + 'px'; };
+  let measure = () => { atlas.style.width = ''; base = atlas.getBoundingClientRect().width || 1; z = lim(z); atlas.style.width = base * z + 'px'; };
   const lim = (v) => Math.min(4, Math.max(pan.clientWidth / base, v));
-  const zoomTo = (nz, cx, cy, fx, fy) => {
+  let zoomTo = (nz, cx, cy, fx, fy) => {
     const r = pan.getBoundingClientRect(), px = cx - r.left, py = cy - r.top;
     if (fx == null) { fx = (pan.scrollLeft + px) / (base * z); fy = (pan.scrollTop + py) / atlas.getBoundingClientRect().height; }
     z = lim(nz); atlas.style.width = base * z + 'px';
     pan.scrollLeft = fx * base * z - px; pan.scrollTop = fy * atlas.getBoundingClientRect().height - py;
   };
+  // pins, the airport, the venue and the little bus keep their size on screen as the map zooms in
+  const icons = [...atlas.querySelectorAll('.pin>g, .mark>g, .mover .bus')].map((g) => [g, g.getAttribute('transform') + ' scale(', '']);
+  [['.tag.venue', '.mark.venue>g'], ['.tag.air', '.mark.air>g']].forEach(([s, m]) => { const t = atlas.querySelector(s), g = atlas.querySelector(m); if (!t || !g) return; const c = g.getAttribute('transform').match(/translate\(([^)]*)\)/)[1].trim(); icons.push([t, 'translate(' + c + ') scale(', ') translate(' + c.split(/[ ,]+/).map((v) => -v).join(' ') + ')']); });
+  const size = () => { const k = Math.min(1, 1 / z).toFixed(3); icons.forEach(([g, a, b]) => g.setAttribute('transform', a + k + (b || ')'))); };
+  const _measure = measure, _zoomTo = zoomTo;
+  measure = () => { _measure(); size(); };
+  zoomTo = (...a) => { _zoomTo(...a); size(); };
   measure(); addEventListener('resize', measure);
   pan.addEventListener('wheel', (e) => {
     const dy = e.deltaY * (e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? 400 : 1);
