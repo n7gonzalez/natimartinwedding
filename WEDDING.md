@@ -380,3 +380,8 @@ Story photos are set in `index.html` near the bottom: add `img: "photos/first-da
 - Dish photos are typical examples, not from the restaurants. Versailles and the Knaus Berry Farm rolls are the real thing.
 - All three hotel photos: from the hotels' own galleries (credited, with a link, under Photo credits; set `photoCredit` in `hotel.js`). Hotel cards take a photo: put it in `photos/hotels/` and set `photo` in `hotel.js`. Ask each hotel's sales contact for one we may use.
 - Only the hotel cards, Airbnb areas and Getting around have photos. Where to eat and What to see use drawings, so the page loads faster.
+
+## Travel map (Eat and explore)
+- Built by /home/claude/travel: explore.py (pins, labels, Metrorail, MIA Mover, roads), doodles.py (drawings), watercolor.py (paints wedding-media/map-watercolor.webp), geoprep.py (geo.json).
+- Coastline and roads: Natural Earth 1:10m (public domain). Neighborhood outlines: community-drawn Miami-Dade neighborhoods (dimroc/urbanevents; Wynwood from click_that_hood). Edges are approximate.
+- Map drags, zooms (pinch, wheel), pins keep their size when zoomed.

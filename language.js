@@ -370,16 +370,16 @@
       "Secret Gardens",
     "MIA":
       "MIA",
-    "The wedding":
-      "La boda",
+    "Wedding Venue":
+      "Lugar de la boda",
     "Airport":
       "Aeropuerto",
     "Metrorail Orange Line":
       "Metrorail, línea naranja",
-    "Green Line":
-      "Línea verde",
-    "Station":
-      "Estación",
+    "Metrorail Green Line":
+      "Metrorail, línea verde",
+    "Metrorail Station":
+      "Estación del Metrorail",
     "MIA Mover":
       "MIA Mover",
     "The Metrorail links Dadeland, South Miami, Coral Gables, Coconut Grove, Brickell, Downtown and the airport.":
