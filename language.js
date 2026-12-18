@@ -430,9 +430,13 @@
       "Su guía de Miami",
     "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25, and stay through Sunday, November 28, 2027 if you’d like to explore Miami.":
       "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre, y quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami.",
-    "Eat and explore":
+    "Where to Stay":
+      "Dónde quedarse",
+    "Getting Around":
+      "Cómo moverse",
+    "Eat and Explore":
       "Comer y explorar",
-    "Thanksgiving weekend":
+    "Thanksgiving Weekend":
       "Fin de semana de Acción de Gracias",
     "We arranged special rates at these hotels near Dadeland Mall. Please book with the “Book a room” button under the hotel of your choice.":
       "Conseguimos tarifas especiales en estos hoteles cerca de Dadeland Mall. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
@@ -446,6 +450,8 @@
       "La llegada es a las 4:00 p. m., con valet, y la recepción termina a las 10:30 p. m.",
     "See your route":
       "Ver su ruta",
+    "Eat and explore":
+      "Comer y explorar",
     "Many restaurants close or offer a set menu on Thanksgiving Day, so reserve early if you plan to eat out that day.":
       "Muchos restaurantes cierran o tienen un menú fijo el Día de Acción de Gracias, así que reserven con tiempo si piensan comer fuera ese día.",
     "Check hours and prices before you go. Tap a pin for details and links.":
