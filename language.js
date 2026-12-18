@@ -430,8 +430,8 @@
       "Estamos gestionando una tarifa de grupo aquí. Por favor, esperen los detalles antes de reservar.",
     "Our partner hotels are all around Dadeland Mall, 17 to 18 miles from Secret Gardens.":
       "Nuestros hoteles aliados están alrededor de Dadeland Mall, a unas 17 o 18 millas de Secret Gardens.",
-    "Staying in an Airbnb, or already live in Florida? Our travel guide is for you too, with how to get around, where to eat and what to see.":
-      "¿Se quedan en un Airbnb o ya viven en Florida? Nuestra guía de viaje también es para ustedes: cómo moverse, dónde comer y qué ver.",
+    "Click below to view our full travel guide for detailed information on how to get around, where to eat and what to see.":
+      "Hagan clic abajo para ver nuestra guía de viaje completa, con información detallada sobre cómo moverse, dónde comer y qué ver.",
     "Total per night, with tax":
       "Total por noche, con impuestos",
     "See the full travel guide":

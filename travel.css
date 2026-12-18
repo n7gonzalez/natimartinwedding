@@ -14,7 +14,7 @@
 .stay-go a.map{color:#4f5634}.stay-go a.map:hover{background:#4f5634;color:#fbf8ef}
 [data-hotels="2"]{grid-template-columns:repeat(2,1fr)!important}[data-hotels="1"]{grid-template-columns:minmax(0,560px)!important;justify-content:center}
 .more{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
-.more p{margin:0;max-width:560px;font:italic 400 24px/1.35 'Cormorant Garamond',serif;color:#4f5634}
+.more p{margin:0;max-width:640px;text-wrap:pretty;font:italic 400 24px/1.35 'Cormorant Garamond',serif;color:#4f5634}
 .more a{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:999px;background:#4f5634;color:#fbf8ef;text-decoration:none;font:600 15px Karla,sans-serif}
 .more a:hover{background:#3a3f28;color:#fbf8ef}
 
@@ -160,3 +160,4 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .guide .shot .say,.guide .spots:not(.hotels) .spot:not(.shot) .say{padding-top:12px}
 @media (max-width:640px){.guide .spots:not(.hotels) .spot:not(.shot){flex-direction:row}.guide .spots:not(.hotels) .spot:not(.shot) .pic{width:112px;height:auto;min-height:112px;align-items:center;padding:0}
 .guide .spots:not(.hotels) .spot:not(.shot) .pic svg{width:62px;height:57px}.guide .spots:not(.hotels) .spot:not(.shot) .say{min-width:0;padding:10px 14px 4px}.guide .spots:not(.hotels) .spot:not(.shot) .go a{min-height:40px}}
+.more p{max-width:640px;text-wrap:pretty}
