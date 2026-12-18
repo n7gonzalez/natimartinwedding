@@ -438,14 +438,6 @@
       "Su guía de Miami",
     "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25. Stay through Sunday, November 28, 2027 if you’d like to explore Miami!":
       "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre. ¡Quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami!",
-    "Where to Stay":
-      "Dónde quedarse",
-    "Getting Around":
-      "Cómo moverse",
-    "Eat and Explore":
-      "Comer y explorar",
-    "Thanksgiving Weekend":
-      "Fin de semana de Acción de Gracias",
     "We arranged special rates at these hotels. Three are in Dadeland, within walking distance of the southernmost Metrorail station. The TownePlace Suites is in Kendall West, closer to the wedding, so you’ll want a car. Please book with the “Book a room” button under the hotel of your choice.":
       "Conseguimos tarifas especiales en estos hoteles. Tres están en Dadeland, a poca distancia a pie de la estación del Metrorail más al sur. El TownePlace Suites está en Kendall West, más cerca de la boda, así que les conviene tener carro. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
     "From the three Dadeland hotels, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 to 18 miles), and Miami airport about 30 min (12 miles). They’re within walking distance of the Metrorail, so they’re a great base for exploring Miami. From the TownePlace Suites, Secret Gardens is about 30 min (12 miles) and the airport about 40 min (20 miles), and you’ll need a car to get around.":

@@ -152,6 +152,8 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .stars i{position:absolute;inset:0 auto 0 0;width:calc(var(--r) / 5 * 100%);overflow:hidden;white-space:nowrap;color:#b8862b}
 .stars i::before{content:"★★★★★"}
 .hotel .hotel-photo{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+/* tablet widths: cards with a photo stack the photo above the words, so the photo keeps its shape */
+@media (min-width:641px) and (max-width:980px){.spot.hotel{flex-direction:column}.hotel .hotel-photo{flex:none;height:auto}}
 /* Cards with a drawing match the photo cards beside them */
 .guide .spots:not(.hotels) .spot:not(.shot) .pic{height:112px}.guide .spots:not(.hotels) .spot:not(.shot) .pic svg{width:72px;height:66px}
 .guide .spots:not(.hotels) .spot:not(.shot) .say{padding:8px 16px 10px}.guide .spots:not(.hotels) .spot:not(.shot) h4{font-size:21px;margin-bottom:2px}
