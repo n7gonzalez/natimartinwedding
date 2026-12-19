@@ -273,3 +273,5 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .pin[data-kind=beach] circle:not(.halo){fill:#5a8db3}.chips button[data-kind=beach],.kind[data-kind=beach]{--c:#5a8db3!important}
 .pin[data-kind=farm] circle:not(.halo){fill:#946240}.chips button[data-kind=farm],.kind[data-kind=farm]{--c:#946240!important}
 .hotel .how{margin:8px 0 0;font-size:14px;font-style:italic;line-height:1.45;color:#5b2234}
+#travel .stay-intro{max-width:none}
+.hotel .near{margin:0;padding:10px 16px;background:#4f5634;color:#fbf8ef;text-align:center;text-wrap:balance;font:italic 500 20px/1.25 'Cormorant Garamond',serif}

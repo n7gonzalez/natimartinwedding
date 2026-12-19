@@ -516,8 +516,12 @@
       "Metrorail, estación Dadeland South",
     "We’re arranging a group rate here. Please wait for the details before you book.":
       "Estamos gestionando una tarifa de grupo aquí. Por favor, esperen los detalles antes de reservar.",
-    "We have room blocks at two hotels. The Hampton Inn in Dadeland is a 10 min walk from the Metrorail and about 17 miles from Secret Gardens, so it’s the easier base for exploring Miami. The TownePlace Suites in Kendall West is closer to the venue, about 12 miles away, and you’ll want a car there.":
-      "Tenemos bloques de habitaciones en dos hoteles. El Hampton Inn, en Dadeland, está a 10 min a pie del Metrorail y a unas 17 millas de Secret Gardens, así que es la mejor base para conocer Miami. El TownePlace Suites, en Kendall West, queda más cerca de la boda, a unas 12 millas, y ahí les conviene tener carro.",
+    "We have room blocks at two hotels, and rooms are limited. You’re also welcome to stay at any other hotel or rental you prefer; just book early, since it’s Thanksgiving weekend.":
+      "Tenemos bloques de habitaciones en dos hoteles, y hay pocas habitaciones. También pueden quedarse en cualquier otro hotel o alquiler que prefieran; solo reserven con tiempo, porque es el fin de semana de Acción de Gracias.",
+    "Closer to Metrorail, airport and Miami attractions":
+      "Más cerca del Metrorail, el aeropuerto y las atracciones de Miami",
+    "Closer to the venue":
+      "Más cerca de la boda",
     "Click below to view our full travel guide for detailed information on how to get around, where to eat and what to see.":
       "Hagan clic abajo para ver nuestra guía de viaje completa, con información detallada sobre cómo moverse, dónde comer y qué ver.",
     "Total per night, with tax":

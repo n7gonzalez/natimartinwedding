@@ -15,7 +15,7 @@
      photo    a photo of the hotel, like 'photos/hotels/hampton.webp' (leave empty for none)  */
 const HOTELS = [
   {
-    name: 'Hampton Inn Miami Dadeland', show: true, photo: 'photos/hotels/hampton-inn.webp', photoAlt: 'The front of the Hampton Inn Miami Dadeland, with its covered entrance and palm trees', photoCredit: ['Hilton', 'https://www.hilton.com/en/hotels/miadlhx-hampton-miami-dadeland/gallery/'], google: '4.2',
+    name: 'Hampton Inn Miami Dadeland', show: true, near: 'Closer to Metrorail, airport and Miami attractions', photo: 'photos/hotels/hampton-inn.webp', photoAlt: 'The front of the Hampton Inn Miami Dadeland, with its covered entrance and palm trees', photoCredit: ['Hilton', 'https://www.hilton.com/en/hotels/miadlhx-hampton-miami-dadeland/gallery/'], google: '4.2',
     link: '', phone: '(305) 269-0072', rate: '$189', total: '$213.57', nights: 'November 25–27, 2027', bookBy: 'November 11, 2027', cancel: 'Up to 24 hours before arrival',
 
     address: '8200 SW 70th Ave, Miami, FL 33143',
@@ -25,7 +25,7 @@ const HOTELS = [
     art: '<path class="f" d="M16 20h26v38H16z"/><path d="M16 58V20h26v38M42 32h16v26M10 58h52M23 28h4M31 28h4M23 36h4M31 36h4M48 40h4M48 48h4M25 58V47h8v11"/><path class="g" d="M29 11c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'
   },
   {
-    name: 'TownePlace Suites Miami Kendall West', show: true, photo: 'photos/hotels/towneplace.webp', photoAlt: 'The front of the TownePlace Suites Miami Kendall West, with its round drive and palm trees', photoCredit: ['Marriott', 'https://www.marriott.com/en-us/hotels/miasw-towneplace-suites-miami-kendall-west/photos/'], google: '4.4',
+    name: 'TownePlace Suites Miami Kendall West', show: true, near: 'Closer to the venue', photo: 'photos/hotels/towneplace.webp', photoAlt: 'The front of the TownePlace Suites Miami Kendall West, with its round drive and palm trees', photoCredit: ['Marriott', 'https://www.marriott.com/en-us/hotels/miasw-towneplace-suites-miami-kendall-west/photos/'], google: '4.4',
     link: 'https://app.marriott.com/resview2?id=1797634861924&key=GRP&app=resvlink', rate: '', total: '', nights: 'November 25–27, 2027', bookBy: 'October 26, 2027', code: 'GON', cancel: 'Up to 48 hours before arrival',
     rates: [['Studio, king bed and sofa bed', '$199'], ['Two queen beds', '$209']], totalNote: '$224.87 and $236.17',
 
@@ -51,7 +51,7 @@ const HOTELS = [
     const tel = h.phone ? h.phone.replace(/[^0-9]/g, '') : '';
     const book = link ? `<a class="book" href="${link}" target="_blank" rel="noopener">Book a room</a>` : tel ? `<a class="book" href="tel:+1${tel}">Call to book</a>` : (h.rate || h.rates) ? '<span class="book">Booking link coming soon</span>' : '';
     const photo = h.photo ? `<img class="hotel-photo" src="${h.photo}" alt="${h.photoAlt || h.name}" loading="lazy">` : '';
-    return `<li class="spot hotel">${photo}<div class="pic"><svg viewBox="0 0 72 66" aria-hidden="true">${h.art}</svg></div><div class="say">
+    return `<li class="spot hotel">${h.near ? `<p class="near">${h.near}</p>` : ''}${photo}<div class="pic"><svg viewBox="0 0 72 66" aria-hidden="true">${h.art}</svg></div><div class="say">
 <h4>${h.name}</h4>${stars(h.google)}<p class="when">${h.address}</p><p>${h.about}</p>
 <dl>${h.facts.map(([a, b]) => row(a, b)).join('')}</dl>
 ${deal}${tel && !link ? '<p class="how">Call the hotel and ask for the Natalia &amp; Martin wedding rate.</p>' : ''}
