@@ -25,7 +25,7 @@ const HOTELS = [
     art: '<path class="f" d="M16 20h26v38H16z"/><path d="M16 58V20h26v38M42 32h16v26M10 58h52M23 28h4M31 28h4M23 36h4M31 36h4M48 40h4M48 48h4M25 58V47h8v11"/><path class="g" d="M29 11c-2-3-6-1-5 2 1 2 3 4 5 6 2-2 4-4 5-6 1-3-3-5-5-2z"/>'
   },
   {
-    name: 'TownePlace Suites Miami Kendall West', show: true, google: '4.4',
+    name: 'TownePlace Suites Miami Kendall West', show: true, photo: 'photos/hotels/towneplace.webp', photoAlt: 'The front of the TownePlace Suites Miami Kendall West, with its round drive and palm trees', photoCredit: ['Marriott', 'https://www.marriott.com/en-us/hotels/miasw-towneplace-suites-miami-kendall-west/photos/'], google: '4.4',
     link: 'https://app.marriott.com/resview2?id=1797634861924&key=GRP&app=resvlink', rate: '', total: '', nights: 'November 25–27, 2027', bookBy: 'October 26, 2027', code: 'GON', cancel: 'Up to 48 hours before arrival',
     rates: [['Studio, king bed and sofa bed', '$199'], ['Two queen beds', '$209']], totalNote: '$224.87 and $236.17',
 
@@ -44,7 +44,7 @@ const HOTELS = [
   const card = (h) => {
     const link = /^https:\/\//.test(h.link.trim()) ? h.link.trim().replace(/"/g, '%22') : '';
     const deal = h.rates
-      ? `<dl class="deal">${h.rates.map(([t, r]) => row(t, r + ' per night + tax')).join('')}${line('Total per night, with tax, about', h.totalNote)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}${h.code ? row('Group code', h.code) : ''}${h.cancel ? row('Free cancellation', h.cancel) : ''}</dl>`
+      ? `<dl class="deal">${h.rates.map(([t, r]) => row(t, r + ' per night + tax')).join('')}${line('Total per night, with tax', h.totalNote)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}${h.code ? row('Group code', h.code) : ''}${h.cancel ? row('Free cancellation', h.cancel) : ''}</dl>`
       : h.rate
       ? `<dl class="deal">${line('Our group rate', h.rate, h.rate + ' per night + tax')}${line('Total per night, with tax', h.total)}${line('Nights at this rate', h.nights)}${line('Book by', h.bookBy)}${h.phone ? row('Phone', h.phone) : ''}${h.cancel ? row('Free cancellation', h.cancel) : ''}</dl>`
       : '<p class="wait">We’re arranging a group rate here. Please wait for the details before you book.</p>';

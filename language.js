@@ -478,8 +478,6 @@
       "Estudio, cama king y sofá cama",
     "Two queen beds":
       "Dos camas queen",
-    "Total per night, with tax, about":
-      "Total por noche, con impuestos, aprox.",
     "$224.87 and $236.17":
       "$224.87 y $236.17",
     "Free cancellation":
