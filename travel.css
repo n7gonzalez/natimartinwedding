@@ -272,3 +272,4 @@ body.guide{margin:0;font:17px/1.65 Karla,system-ui,sans-serif;color:#2f3320;back
 .pin[data-kind=green] circle:not(.halo){fill:#5e8c3a}.chips button[data-kind=green],.kind[data-kind=green]{--c:#5e8c3a!important}
 .pin[data-kind=beach] circle:not(.halo){fill:#5a8db3}.chips button[data-kind=beach],.kind[data-kind=beach]{--c:#5a8db3!important}
 .pin[data-kind=farm] circle:not(.halo){fill:#946240}.chips button[data-kind=farm],.kind[data-kind=farm]{--c:#946240!important}
+.hotel .how{margin:8px 0 0;font-size:14px;font-style:italic;line-height:1.45;color:#5b2234}

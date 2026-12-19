@@ -154,8 +154,8 @@
       "Un tren del Metrorail llegando a la estación del aeropuerto de Miami",
     "From MIA to our partner hotels":
       "Del aeropuerto (MIA) a los hoteles",
-    "To Dadeland: about 30 min by rideshare, or take the Orange Line. On weekends and holidays, change at Earlington Heights. To the TownePlace Suites: about 40 min by car.":
-      "A Dadeland: unos 30 min en Uber, o la línea naranja. Los fines de semana y feriados, cambien en Earlington Heights. Al TownePlace Suites: unos 40 min en carro.",
+    "To the Hampton Inn: about 30 min by rideshare, or take the Orange Line to Dadeland North. On weekends and holidays, change at Earlington Heights. To the TownePlace Suites: about 40 min by car.":
+      "Al Hampton Inn: unos 30 min en Uber, o la línea naranja hasta Dadeland North. Los fines de semana y feriados, cambien en Earlington Heights. Al TownePlace Suites: unos 40 min en carro.",
     "A Metrorail train pulling into Coconut Grove station at dusk":
       "Un tren del Metrorail entrando a la estación Coconut Grove al anochecer",
     "Riding the Metrorail":
@@ -170,14 +170,14 @@
       "Cómo llegar a la boda",
     "Secret Gardens is in Homestead, so plan to drive or share a ride. Valet parking at the venue is complimentary.":
       "Secret Gardens está en Homestead: vayan en carro o en Uber. El valet en el lugar es gratis.",
-    "6 to 10 min walk from the hotels":
-      "De 6 a 10 min a pie de los hoteles",
+    "10 min walk from the Hampton Inn":
+      "A 10 min a pie del Hampton Inn",
     "Macy’s, Nordstrom, Saks and plenty of food.":
       "Macy’s, Nordstrom, Saks y mucha comida.",
     "Map":
       "Mapa",
-    "Steps from our partner hotels":
-      "A pasos de nuestros hoteles aliados",
+    "Near the Hampton Inn":
+      "Cerca del Hampton Inn",
     "Casual restaurants, cafes and bars.":
       "Restaurantes informales, cafés y bares.",
     "Douglas Road station, 10 min":
@@ -260,8 +260,8 @@
       "Dadeland, Pinecrest y South Miami",
     "15 to 19 miles from the venue":
       "De 15 a 19 millas del lugar de la boda",
-    "Near our partner hotels, shops and the train.":
-      "Cerca de nuestros hoteles aliados, las tiendas y el tren.",
+    "Near the Hampton Inn, shops and the train.":
+      "Cerca del Hampton Inn, las tiendas y el tren.",
     "Airbnb":
       "Airbnb",
     "VRBO":
@@ -412,14 +412,10 @@
       "Tarifas y reservas",
     "on Google":
       "en Google",
-    "Airport: 12 mi, 30 min · Venue: 17–18 mi, 45–50 min":
-      "Aeropuerto: 12 mi, 30 min · Boda: 17–18 mi, 45–50 min",
+    "Airport: 12 mi, 30 min · Venue: 17 mi, 45–50 min · Metrorail: 10 min walk":
+      "Aeropuerto: 12 mi, 30 min · Boda: 17 mi, 45–50 min · Metrorail: 10 min a pie",
     "Good value, with an outdoor pool.":
       "A buen precio, con piscina al aire libre.",
-    "Full service, with a restaurant, bar and pool.":
-      "Con todos los servicios: restaurante, bar y piscina.",
-    "Smaller and more casual, with a pool.":
-      "Más pequeño e informal, con piscina.",
     "Airport: 20 mi, 40 min · Venue: 12 mi, 30 min":
       "Aeropuerto: 20 mi, 40 min · Boda: 12 mi, 30 min",
     "All suites, with a kitchen in every room. Closer to the wedding; you’ll need a car.":
@@ -438,10 +434,10 @@
       "Su guía de Miami",
     "Where to stay, eat and explore. If you’re traveling, plan to arrive by Thursday, November 25. Stay through Sunday, November 28, 2027 if you’d like to explore Miami!":
       "Dónde quedarse, comer y pasear. Si viajan, planeen llegar a más tardar el jueves 25 de noviembre. ¡Quédense hasta el domingo 28 de noviembre de 2027 si quieren conocer Miami!",
-    "We arranged special rates at these hotels. Three are in Dadeland, within walking distance of the southernmost Metrorail station. The TownePlace Suites is in Kendall West, closer to the wedding, so you’ll want a car. Please book with the “Book a room” button under the hotel of your choice.":
-      "Conseguimos tarifas especiales en estos hoteles. Tres están en Dadeland, a poca distancia a pie de la estación del Metrorail más al sur. El TownePlace Suites está en Kendall West, más cerca de la boda, así que les conviene tener carro. Por favor, reserven con el botón “Reservar habitación” del hotel que prefieran.",
-    "From the three Dadeland hotels, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 to 18 miles), and Miami airport about 30 min (12 miles). They’re within walking distance of the Metrorail, so they’re a great base for exploring Miami. From the TownePlace Suites, Secret Gardens is about 30 min (12 miles) and the airport about 40 min (20 miles), and you’ll need a car to get around.":
-      "Desde los tres hoteles de Dadeland, Secret Gardens queda a unos 45 a 50 min en carro una tarde entre semana (17 a 18 millas), y el aeropuerto de Miami a unos 30 min (12 millas). Quedan a poca distancia a pie del Metrorail, así que son una gran base para conocer Miami. Desde el TownePlace Suites, Secret Gardens queda a unos 30 min (12 millas) y el aeropuerto a unos 40 min (20 millas), y van a necesitar carro para moverse.",
+    "We have room blocks at two hotels. The Hampton Inn is in Dadeland, a 10 min walk from the Metrorail, so it’s the easier base for exploring Miami without a car. The TownePlace Suites is in Kendall West, closer to the wedding, and you’ll want a car there. Rooms are limited, so please book early.":
+      "Tenemos bloques de habitaciones en dos hoteles. El Hampton Inn está en Dadeland, a 10 min a pie del Metrorail, así que es la mejor base para conocer Miami sin carro. El TownePlace Suites está en Kendall West, más cerca de la boda, y ahí les conviene tener carro. Hay pocas habitaciones, así que reserven pronto.",
+    "From the Hampton Inn, Secret Gardens is about 45 to 50 min by car on a weekday afternoon (17 miles), and Miami airport about 30 min (12 miles). From the TownePlace Suites, Secret Gardens is about 30 min (12 miles) and the airport about 40 min (20 miles).":
+      "Desde el Hampton Inn, Secret Gardens queda a unos 45 a 50 min en carro una tarde entre semana (17 millas), y el aeropuerto de Miami a unos 30 min (12 millas). Desde el TownePlace Suites, Secret Gardens queda a unos 30 min (12 millas) y el aeropuerto a unos 40 min (20 millas).",
     "Airbnbs and other stays":
       "Airbnb y otras opciones",
     "Already in Florida?":
@@ -484,12 +480,30 @@
       "Dos camas queen",
     "Total per night, with tax, about":
       "Total por noche, con impuestos, aprox.",
-    "$225 and $236":
-      "$225 y $236",
+    "$224.87 and $236.17":
+      "$224.87 y $236.17",
+    "Free cancellation":
+      "Cancelación gratis",
+    "Up to 24 hours before arrival":
+      "Hasta 24 horas antes de llegar",
+    "Up to 48 hours before arrival":
+      "Hasta 48 horas antes de llegar",
+    "Call to book":
+      "Llamar para reservar",
+    "Call the hotel and ask for the Natalia & Martin wedding rate.":
+      "Llamen al hotel y pidan la tarifa de la boda de Natalia y Martin.",
+    "Phone":
+      "Teléfono",
+    "Good value, with an outdoor pool. A 10 min walk from the Metrorail, so it’s a good base for exploring Miami.":
+      "A buen precio, con piscina al aire libre. A 10 min a pie del Metrorail, una buena base para conocer Miami.",
     "Group code":
       "Código de grupo",
     "Miami airport":
       "Aeropuerto de Miami",
+    "Full service, with a restaurant, bar and pool.":
+      "Con todos los servicios: restaurante, bar y piscina.",
+    "Smaller and more casual, with a pool.":
+      "Más pequeño e informal, con piscina.",
     "Breakfast":
       "Desayuno",
     "Parking":
@@ -504,8 +518,8 @@
       "Metrorail, estación Dadeland South",
     "We’re arranging a group rate here. Please wait for the details before you book.":
       "Estamos gestionando una tarifa de grupo aquí. Por favor, esperen los detalles antes de reservar.",
-    "Three of our partner hotels are in Dadeland, within walking distance of the southernmost Metrorail station and 17 to 18 miles from Secret Gardens. The TownePlace Suites in Kendall West is closer, about 12 miles away.":
-      "Tres de nuestros hoteles aliados están en Dadeland, a poca distancia a pie de la estación del Metrorail más al sur y a unas 17 o 18 millas de Secret Gardens. El TownePlace Suites, en Kendall West, queda más cerca, a unas 12 millas.",
+    "We have room blocks at two hotels. The Hampton Inn in Dadeland is a 10 min walk from the Metrorail and about 17 miles from Secret Gardens, so it’s the easier base for exploring Miami. The TownePlace Suites in Kendall West is closer to the venue, about 12 miles away, and you’ll want a car there.":
+      "Tenemos bloques de habitaciones en dos hoteles. El Hampton Inn, en Dadeland, está a 10 min a pie del Metrorail y a unas 17 millas de Secret Gardens, así que es la mejor base para conocer Miami. El TownePlace Suites, en Kendall West, queda más cerca de la boda, a unas 12 millas, y ahí les conviene tener carro.",
     "Click below to view our full travel guide for detailed information on how to get around, where to eat and what to see.":
       "Hagan clic abajo para ver nuestra guía de viaje completa, con información detallada sobre cómo moverse, dónde comer y qué ver.",
     "Total per night, with tax":
