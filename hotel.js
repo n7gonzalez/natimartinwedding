@@ -44,7 +44,7 @@ const HOTELS = [
   },
   {
     name: 'TownePlace Suites Miami Kendall West', show: true, google: '4.4',
-    link: '', rate: '', total: '', nights: 'November 25–27, 2027', bookBy: 'October 25, 2027', code: 'GON',
+    link: 'https://app.marriott.com/resview2?id=1797634861924&key=GRP&app=resvlink', rate: '', total: '', nights: 'November 25–27, 2027', bookBy: 'October 25, 2027', code: 'GON',
     rates: [['Studio, king bed and sofa bed', '$199'], ['Two queen beds', '$209']], totalNote: '$225 and $236',
 
     address: '9055 SW 162nd Ave W, Miami, FL 33196',
